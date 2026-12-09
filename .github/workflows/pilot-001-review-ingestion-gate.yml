@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   review-ingestion-gate:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 30
     env:
       PYTHONPATH: .
@@ -43,6 +43,9 @@ jobs:
           sudo apt-get install -y ffmpeg
           python -m pip install --upgrade pip
           python -m pip install pillow==11.3.0
+          ffmpeg -version | head -n 1
+          ffprobe -version | head -n 1
+          python -c 'import PIL; print(PIL.__version__)'
 
       - name: Unit-test review ingestion and frozen-package binding
         run: |
