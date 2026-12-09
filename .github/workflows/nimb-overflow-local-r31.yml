@@ -1,0 +1,14 @@
+name: NIMB repository-local overflow R3.1
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/nimb-overflow-local-r31.yml']
+  schedule:
+    - cron: '19 2 * * *'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  buffer:
+    uses: Hawkar-usls/Demi_Head/.github/workflows/nimb-overflow-cache-r31.yml@1b7a04e5c5010fc4250d5cea8b2e8b5a629696
