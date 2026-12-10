@@ -1,0 +1,1730 @@
+{
+  "batch_id": "5d4913c22c536fd121e0",
+  "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
+  "fragment_count": 1,
+  "fragment_index": 1,
+  "items": [
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "5ea448a07b7065e501e1c145",
+      "context_id": "d413432f725d281e8d48ec0c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "verification"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "arxiv",
+      "source_context_sha256": "1805611eb1e7a163a5cadf50e1a5f8a7e64192b0d753f749dfbd8c1b2ce89113",
+      "source_published": "2026-12-08T08:31:15Z",
+      "source_updated": "2026-12-08T08:31:15Z",
+      "summary": "Recursive self-improvement (RSI) enables agents to improve their own capabilities, yet how agents organize and collaborate in existing multi-agent systems (MAS) remains largely determined by external manual or query-specific designs. We introduce the Agent System Gödel Machine (ASGM), a paradigm that makes a complete MAS the unit of open-ended self-improvement. Guided by execution feedback and experience shared across evolutionary lineages, ASGM enables a MAS to dynamically modify its role composition, coordination policies, and individual agent capabilities. Experiments across three benchmarks and three model backbones show that ASGM consistently improves upon its initial system, with performance gains of up to 65.4%. The evolved MAS autonomously discovers new specialized roles and reorganize collaboration patterns, reducing coordination and task-verification failures. Ablations confirm that allowing organizational evolutions accounts for the largest share of the gains, and some acquired improvements can further generalize across models and benchmarks. These findings highlight organizational structure as a promosing dimension for RSI, extending the scope of agentic evolution to collective intelligence.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "ASGM: Agent System Gödel Machine",
+      "url": "https://arxiv.org/abs/2612.12732v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "fe04d9889c3abae9957482ab",
+      "context_id": "66d04ab0e247ec6601a22f90",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "failure mode"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "arxiv",
+      "source_context_sha256": "b2f0c2ec98e47e669d9139f0b4ac6ac06ff6d98ba752577280a883ba01521405",
+      "source_published": "2026-08-21T17:13:45Z",
+      "source_updated": "2026-10-09T16:52:12Z",
+      "summary": "Automated microservice root cause analysis (RCA) is usually evaluated by whether the final answer localizes the fault source. This is insufficient for on-call site reliability engineers (SREs), who need the evidence and reasoning behind the fault. Evaluating the process is hard because agent trajectories interleave free-form reasoning with heterogeneous tool calls and telemetry results, making it difficult to assess agents' behavior. To assess how well RCA agents ground diagnoses in evidence, we propose a trajectory-analysis methodology that characterizes evidence navigation and utilization, SRE-oriented diagnostic intent, and recurring failure modes. Our key insight is that fault-propagation paths give a causal reference for where agents investigate and how they use evidence. With it, we analyze 5,000 trajectories from ten framework-backbone configurations (nine agent frameworks, two backbone models) on RCABench. Correct localization can hide deficiencies in causal reconstruction. Successful investigations use retrieved evidence to guide later queries, consider broader diagnostic intents, and investigate more deeply. Failed investigations drift toward unrelated services or repeat shallow queries; recurring failures arise from omitted evidence, misinterpreted evidence, and unsupported reasoning. To test whether these patterns can guide improvement, we build a lightweight defense prototype targeting the three failure families. Across two held-out benchmarks, two backbone models, and six diagnostic frameworks, the failure patterns recur; the prototype reduces their prevalence and raises Acc@1 by 3.5-35.1 percentage points in every configuration, suggesting that the mined failures generalize and are actionable. Our findings motivate a process-level view of automated RCA, in which trajectories reveal whether a diagnosis is correct, well-grounded, and open to improvement.",
+      "tags": [
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Beyond Fault Localization: A Trajectory-Level Study of LLM Agents for Microservice Root Cause Analysis",
+      "url": "https://arxiv.org/abs/2608.21310v2"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "eab4ea10f51f755d9d457d0d",
+      "context_id": "4fda87ed2edd1e9651f8f297",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "verification"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "arxiv",
+      "source_context_sha256": "cd3ddc6098448ace1b21ac6747372ea12bc7461b3baed2992e585b555606024e",
+      "source_published": "2026-08-17T18:11:55Z",
+      "source_updated": "2026-08-17T18:11:55Z",
+      "summary": "Microservice failures are often diagnosed from operational telemetry. However, automated program repair systems usually start from issue reports, localized code context, or failing tests. This mismatch leaves a gap between telemetry-based diagnosis and patch generation. We present ORCA, an observability-grounded APR pipeline for microservice incidents. ORCA first distills the differences in paired failure and reference telemetry into a fault signature, then uses the signature to identify candidate code and deployment-configuration locations. Repair graph agents and an Exploration agent generate unified-diff patch candidates from these locations. ORCA evaluates generated patches with a Telemetry-Grounded Patch Verifier that separates patch validity, syntactic and semantic correctness, test-oracle integrity, and telemetry replay. On a 575-case benchmark, ORCA outperforms all evaluated baselines in terms of cost-effectiveness. Results show that operational telemetry can be transformed from diagnostic evidence into actionable repair context: paired telemetry supports repair-oriented localization, while repair graph agents convert localized code and configuration evidence into constrained patch-generation context for the LLM. Telemetry-grounded verification then exposes repair outcomes that issue- or test-only evaluation would miss.",
+      "tags": [
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "ORCA: Observability-Grounded Program Repair for Microservice Incidents",
+      "url": "https://arxiv.org/abs/2608.17018v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "928d9e59135f8bca17ae0d26",
+      "context_id": "1fdd5fb177fad28fa772356b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "rup"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.4167,
+      "source": "arxiv",
+      "source_context_sha256": "e1c7c190c841f7be01f244489665b596afb82691f90be48b3f43e5e88a9ff9ac",
+      "source_published": "2026-10-20T05:06:00Z",
+      "source_updated": "2026-11-30T00:13:31Z",
+      "summary": "When executing long-horizon tasks in dynamic operating system environments, Computer-Using Agents (CUAs) inevitably commit policy-induced errors. In realistic cross-application workflows, early mistakes propagate silently across applications over dozens of steps, inducing a spatio-temporal decoupling between the upstream root cause (evicted from the visual context window) and the downstream symptom. Trained primarily on clean trajectories, existing CUAs are ill-equipped for such failures: they rarely notice latent mistakes on their own, struggle to localize root causes buried in extended histories or evicted from working memory, and often settle for superficial \"symptom patching\" on screen instead of backtracking to repair corrupted states. To systematically diagnose these breakdowns, we introduce OS-RecoveryEval, built from 619 natural failure trajectories of six mainstream models across 184 MyPCBench tasks. It curates 2,250 controlled takeover states spanning depths inside and outside the visual window ($d_0$--$d_{25}$) under three-tier diagnostic prompting. Our diagnosis reveals that high-level semantic mistakes fail silently without triggering unprompted awareness, that backward fault localization is the primary diagnostic bottleneck while state repair still fails on over half of frontier runs, and that unaided recovery collapses completely into downstream symptom patching once root-cause evidence leaves working memory. Finally, OS-RecoveryTrain, synthesized by ReRail chaining OSWorld seed tasks through executable gold lineages, boosts in-window recovery ($d \\le 15$) of Qwen3.5-35B-A3B, raising overall recovery by 9.98 percentage points and improving clean-start scores on three benchmarks, while post-eviction repair at $d \\ge 20$ remains an open challenge. The project repository is available at https://github.com/xu-hu-2002/os-recovery.",
+      "tags": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Latent Failure, Distant Repair: Benchmarking and Data Synthesis for Error Recovery of Computer-Use Agents in Long-Horizon Cross-Application Workflows",
+      "url": "https://arxiv.org/abs/2610.27645v2"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "a26935b202b79f148ad1c6d7",
+      "context_id": "dfc680d4714a906e25b75d71",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2917,
+      "source": "arxiv",
+      "source_context_sha256": "1a7646161a141f28b28c52151f625e90e3e8aca04cb83022dd08fc4c7b2d9984",
+      "source_published": "2026-09-01T07:48:51Z",
+      "source_updated": "2026-09-01T07:48:51Z",
+      "summary": "Fault localization can focus a code model's repair on the statements a failing test implicates, but a targeted edit may succeed merely because it is small, and a second model call may succeed without using the failure at all. We separate these explanations with three arms applied to the same failed candidate: blind whole-solution resampling, spectrum-based localization followed by suspect-span infilling, and same-length infilling at a disjoint random code span. Across three frozen 26-32B models, three benchmarks and 488 failing candidates, plus a separately declared 24B fourth model from a third family, three results follow. First, localization is rarely available: only 9.0% of failing candidates expose a failing public test with a usable spectrum. Second, among the 177 candidates localizable from a strong suite, localized infilling loses decisively to blind resampling at a matched attempt count (3:40, p = 3.0 x 10^-9), opposite to our hypothesis; the loss replicates in a third family at -11.3 points (95% CI [-16.6, -6.8]), and widening the edit does not rescue it. Third, against the random-span placebo localized infilling leads pooled (11:1, Holm-adjusted p = .019), but that lead resolves in no individual model under the analysis our shipped plan designates primary (best Holm p = .087), so we report the location effect as suggestive rather than established. Re-pricing attempts as tokens narrows but does not overturn this: a span attempt spends 21.7 generated tokens against 371.1, yet 16 localized attempts reach 6.8% while one blind attempt already reaches 10.1%. Infilling reproduces the removed span verbatim in 48.9% of attempts, which is why more budget does not help. We restrict every localization conclusion to the 24-32B models tested.",
+      "tags": [
+        "cs.SE",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Does Fault Localization Beat a Fresh Attempt? A Placebo-Controlled Study of Test-Guided Code Repair",
+      "url": "https://arxiv.org/abs/2609.00854v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "e4a37c4652777032666e9636",
+      "context_id": "be356ac200eae81f9e54e7aa",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2917,
+      "source": "zenodo",
+      "source_context_sha256": "18b8b9288eb1b2fedd34662c42a5f251c3ddb479b7d54fc6055ef955b0179acf",
+      "source_published": "2026-12-10",
+      "source_updated": "",
+      "summary": "First public release of CKM Risk Check, an open, browser-based calculator for cardiovascular-kidney-metabolic risk. AHA PREVENT equations (base, UACR, HbA1c and full models; includes the October 2026 HbA1c correction), 10- and 30-year risk, with 2026 ACC/AHA risk tiers 4-variable Kidney Failure Risk Equation (North American calibration) with KDIGO 2024 referral cues Shows what a urine albumin (UACR) test would change; never imputes UACR Verified against preventr v0.12.2 test cases and 600 reference profiles (GitHub Action: Verify equations) Includes the NHANES 2017–2023 application notebook and results Live calculator: https://jaswantsaxena-lang.github.io/ckm-risk-check/",
+      "tags": [
+        "cardiovascular-kidney-metabolic syndrome",
+        "PREVENT equations",
+        "kidney failure risk equation",
+        "urine albumin-to-creatinine ratio",
+        "risk prediction",
+        "clinical decision support",
+        "NHANES"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "CKM Risk Check: an open, browser-based calculator for cardiovascular-kidney-metabolic risk using the PREVENT equations and the Kidney Failure Risk Equation",
+      "url": "https://zenodo.org/records/25026960"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "7e25fac08f56f2137240991d",
+      "context_id": "b5b09f7fdee7c3f98802e9b9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2917,
+      "source": "arxiv",
+      "source_context_sha256": "4cfa836350de64ed9145af349d4be11926de8c986e97ff47f6ea68bb2d2d5a8c",
+      "source_published": "2026-11-04T01:10:04Z",
+      "source_updated": "2026-11-05T22:47:05Z",
+      "summary": "LLM-based coding agents are primarily evaluated by their solve rates. However, this metric does not reveal how difficult the solved tasks are or account for differences in task difficulty across benchmarks. Determining the difficulty of individual tasks by repeatedly running multiple agents is costly, while a predicted difficulty score alone provides limited guidance on what support an agent needs. To address these challenges, we propose DARE (Difficulty Analysis for Repair Enhancement), which integrates repair-task difficulty measurement, prediction, feature-group contribution analysis, and task-specific repair support. We define continuous task difficulty as the observed failure rate across multiple coding agents. The DARE difficulty model predicts this difficulty using 151 static features extracted from benchmark artifacts. The framework also analyzes the contributions of seven Repair-Task Feature Groups to identify the characteristics most salient to each task and uses this information to select task-specific agent support. We evaluate DARE on four benchmark partitions comprising 2,594 tasks. The difficulty model's aligned predictions achieve Spearman's $ρ$ = .476-.621 on held-out partitions, and the most salient Feature Groups vary across tasks and benchmarks. Furthermore, coding-agent experiments show that matching support to each task's salient Feature Group raises repair success from 54.7% to 79.6% on nine high-difficulty tasks. These findings demonstrate that difficulty prediction and interpretation can lead to practical improvements in automated program repair (APR), while also providing a basis for difficulty-stratified agent evaluation, cross-benchmark comparisons, and identifying areas of repair capability that warrant further improvement.",
+      "tags": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "DARE: Difficulty Analysis for Repair Enhancement",
+      "url": "https://arxiv.org/abs/2611.05797v2"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "c48f63fe7828d237de9b81de",
+      "context_id": "60df28bcd1326b4386276729",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2917,
+      "source": "arxiv",
+      "source_context_sha256": "d97f8bb542a924ace979b5777bc79c7bdc1e26363ce1d2a2353ad8e2d0c54e7d",
+      "source_published": "2026-04-19T14:27:27Z",
+      "source_updated": "2026-04-19T14:27:27Z",
+      "summary": "The transition from neural machine translation to agentic workflows has revolutionized Automated Program Repair (APR). However, existing agents, despite their advanced reasoning capabilities, frequently suffer from the ``Intent Gap'' -- the misalignment between the generated patch and the developer's original intent. Current solutions relying on natural language summaries or adversarial sampling often fail to provide the deterministic constraints required for surgical repairs. In this paper, we introduce \\textsc{Prometheus}, a novel framework that bridges this gap by prioritizing \\textit{Specification Inference} over code generation. We employ Behavior-Driven Development (BDD) as an executable contract, utilizing a multi-agent architecture to reverse-engineer Gherkin specifications from runtime failure reports. To resolve the ``Hallucination of Intent,'' we propose a \\textbf{Requirement Quality Assurance (RQA) Loop}, a mechanism that leverages ground-truth code as a proxy oracle to validate inferred specifications. We evaluated \\textsc{Prometheus} on 680 defects from the Defects4J benchmark. The results are transformative: our framework achieved a total correct patch rate of \\textbf{93.97\\%} (639/680). More significantly, it demonstrated a \\textbf{Rescue Rate of 74.4\\%}, successfully repairing 119 complex bugs that a strong blind agent failed to resolve. Qualitative analysis reveals that explicit intent guides agents away from structurally invasive over-engineering toward precise, minimal corrections. Our findings suggest that the future of APR lies not in larger models, but in the capability to align code with verified, \\textbf{Executable Specifications} -- whether pre-existing or reverse-engineered.",
+      "tags": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Project Prometheus: Bridging the Intent Gap in Agentic Program Repair via Reverse-Engineered Executable Specifications",
+      "url": "https://arxiv.org/abs/2604.17464v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "7662bacb8843fc228ac43be6",
+      "context_id": "bf724beee57eb7a35501f74e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "verification"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 1.5,
+      "source": "arxiv",
+      "source_context_sha256": "19753e41baf1f33a1773c7028ff26bc4efd0db21950f96cf0d1773f23ddc5158",
+      "source_published": "2026-10-21T09:14:12Z",
+      "source_updated": "2026-10-21T09:14:12Z",
+      "summary": "Policy-as-Code (PaC) has emerged as a foundational paradigm in cloud-native systems. However, repairing Rego policies remains challenging due to their strict syntax, declarative semantics, and specific verification requirements. Existing automated program repair (APR) methods are mainly designed for mainstream languages and struggle to accommodate the unique policy logic and repair workflows of Rego. Thus, Rego policy repair remains a manual process driven by trial and error. To address this, we introduce RegoBench, the first automated Rego policy benchmark comprising 1,159 real-world defects, and propose RegoMender, a feedback-guided multi-agent framework. Collaborating via a shared blackboard and an atomic toolkit, RegoMender dynamically executes patching, rewriting, or rolling back, to resolve complex repair scenarios. Evaluated on RegoBench, RegoMender achieves syntactic and test-based semantic success rates of 82.9\\% and 77.9\\%, respectively, outperforming the strongest baseline by 13.4\\%. Unlike other approaches whose performance drops in complex scenarios, RegoMender maintains effectiveness across single-step and chained repair tasks. Furthermore, it generalizes strongly across HCL and SQL and achieves an 86.4\\% repair rate on 132 real-world CVE vulnerabilities, proving its robustness and practical utility for security.",
+      "tags": [
+        "cs.SE",
+        "cs.AI",
+        "cs.PL"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "RegoMender: A Multi-agent Framework for Automated Rego Policy Repair",
+      "url": "https://arxiv.org/abs/2610.29456v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "c30f1147cf45bffc2adfa501",
+      "context_id": "70d117214079418fae23a217",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "verification"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 1.5,
+      "source": "zenodo",
+      "source_context_sha256": "bddfb52c62e5774165da83dfb193e95077dbe2b0bf322a9c784e445e9668d3cd",
+      "source_published": "2026-12-09",
+      "source_updated": "",
+      "summary": "Version 3.1 (December 2026). This version adds a Lean 4.33.1 proof of the fixed-k bound f(3) ≥ 3.00859489450096930894 (that is, 300859489450096930894 / 10 20 ), obtained from an explicit finite set of positive integers with no three-term arithmetic progression. Here f(3) is the supremum of the reciprocal sums of sets of positive integers with no three-term arithmetic progression (Erdős Problem 169 at k = 3). The two final theorems are in F3BridgeOMA.lean . They are stated with the Left to Solve definition OMA.S_erdos_169.f : erdos_169_f3_ge_30085948945 : f(3) ≥ 30085948945 / 10 10 . erdos_169_f3_113stage_exact_floor : f(3) ≥ 300859489450096930894 / 10 20 . Verification. The author completed the full Lean 4.33.1 kernel replay of the package on a MacBook. The included replay-113.log and final-axioms.log are the output of that run. Both final theorems depend only on propext , Classical.choice and Quot.sound ; neither depends on sorryAx . The replay log has no error lines. It records four warnings: one, declaration uses sorry at OMAStatements/S_erdos_169.lean:40:8 , on the board's placeholder for its open main theorem, and three style warnings ( Table.lean:18:2 , Table.lean:21:0 , F3MixedRadix16.lean:8:20 ). The toolchain is leanprover/lean4:v4.33.1 , and the Lake manifest pins Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474 . Separately, an independent arithmetic audit outside Lean reproduced all 135 window contributions and the total 300859489450096930894. Partial Lean re-checks were made in other environments; a second complete kernel replay in an independent environment has not been completed. The witness. The set is the Szekeres head (65,536 integers) followed by 113 stages of mixed-radix Behrend blocks in 134 windows, 135 windows in all. All 135 window specifications are in TableDefs.lean . They are the witness v3_mixed_radix/champion_A_113stages.json at commit 9da2783aa7a9f174bb35196058fcbbaae4e4ed02 (tag v3.1) of the GitHub repository darbybailey/f3-lower-bound. The proved bound is an exact floor in the following sense: the reciprocal sum is bounded below group by group (the head element by element, then 21,542 groups), each contributing a downward-rounded integer numerator at scale 10 20 , and these numerators are added inside Lean. So 300859489450096930894 / 10 20 is a certified lower bound for the reciprocal sum of the constructed set, not its exact value. The exact-arithmetic verifier audit_champion.py at the same commit computes lower bounds for that sum; it does not check the upper value recorded in the JSON file. The Lean package. The file erdos-169-f3-113stage-lean4-checked.tar.gz , SHA-256 f57c515c8cd71d1b170122bf4d34dfe1b151d1e6ac5c105db0f4043784f322ff , holds 55 files and no .lake folder. Its SHA256SUMS.txt has 54 entries. One file, OMAStatements/S_erdos_169.lean , is the Left to Solve board's statement file, included unchanged. The same 55 files are on GitHub at commit 3dee893752cfa5e183beb11c0caa25a55ad38ee1 : darbybailey/f3-lower-bound, v3_mixed_radix/lean_113_stages . That commit is later than tag v3.1, so the tag itself does not contain the Lean files. The paper file. The PDF in this record, Improved_Computational_Lower_Bound_f3_v3.0.pdf , is the unchanged version 3.0 paper (version 3.0 of this record, DOI 10.5281/zenodo.24927092 ). Its Theorem 4 is the twenty-stage bound f(3) ≥ 3.0085748053179328135. Its paragraph on formal status was written before this Lean proof existed and says that the bound of Kiichi, Shiori and Rin is the strongest machine-checked bound known to the author. The Lean proof in this version gives a larger machine-checked bound. Earlier work. The head is the Szekeres head used by Wróblewski (1984). The windows are glued by the window-separation condition (W) of Kiichi, Shiori and Rin (2026). Their bound, machine-checked in Lean 4, is f(3) ≥ 3.0085385. Version 3.0 of this record gave f(3) ≥ 3.0085748053179328135 in exact arithmetic, without a Lean proof. A sixteen-stage Lean proof by",
+      "tags": [
+        "additive combinatorics",
+        "arithmetic progressions",
+        "harmonic sums",
+        "certified computation",
+        "Behrend construction",
+        "Wróblewski pairing",
+        "mixed-radix Behrend blocks",
+        "window separation",
+        "exact rational certificate",
+        "f(3)",
+        "Lean 4",
+        "Erdős 169"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Improved Computational Lower Bounds for f(3): Wróblewski Pairing and Mixed-Radix Behrend Blocks",
+      "url": "https://zenodo.org/records/25026158"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "e324c90eca29552d25435c43",
+      "context_id": "8be729e0fbd80bb648e4128a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "limitation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 1.4167,
+      "source": "arxiv",
+      "source_context_sha256": "8846d21e3f946acf1d74940608a44fa0b36975a684bbcaa4d47a536101f63853",
+      "source_published": "2026-08-18T12:16:54Z",
+      "source_updated": "2026-08-18T12:16:54Z",
+      "summary": "Autoencoders are commonly used for unsupervised data-driven fault detection in nonlinear dynamical systems. Despite their widespread success and often favorable performance compared with traditional approaches, most applications rely on heuristic reconstruction of measured data using features learned from nominal training data, without explicit insight into the underlying nonlinear dynamics. This lack of interpretability limits the extension of autoencoder-based fault detection methods to higher levels of fault diagnosis, e.g., fault localization and quantification, and confines their use largely to application-oriented studies. To address this limitation, we propose a strategy for detecting parametric faults in nonlinear stochastic mechanical systems. A mathematical representation of the output data is developed using Koopman operator theory, which motivates their embedding on a manifold and its subsequent approximation with a two-stage autoencoder. Fault detection is formulated within a hypothesis-testing framework, in which new data are tested for consistency with a neighborhood of the manifold identified from nominal observations. The proposed method is validated through Monte Carlo simulations of a toy mechanical system with two types of nonlinearity and applied to two well-known real benchmarks, where it provides favorable fault-detection performance compared with standard autoencoders.",
+      "tags": [
+        "eess.SY"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Fault detection on manifolds of nonlinear dynamical systems with dual autoencoders",
+      "url": "https://arxiv.org/abs/2608.17698v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "cca2e117686cccf105fb7a72",
+      "context_id": "cbaabafe1df2aba47e7c55f4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 1.1667,
+      "source": "arxiv",
+      "source_context_sha256": "172c56a496662b3c98cdd35db5c243f2cd120322a393fb5c508f569b2e33bd33",
+      "source_published": "2026-12-07T13:18:14Z",
+      "source_updated": "2026-12-08T10:45:22Z",
+      "summary": "Academic methodology diagrams are essential for illustrating model architectures and algorithmic workflows. However, existing generation methods typically produce non-editable raster images and rely on iterative refinement. Direct SVG generation also suffers from globally coupled coordinates, leading to layout errors and disconnected elements. We introduce PaperAvocado, a framework for single-pass generation of editable academic diagrams from methodology descriptions. PaperAvocado adopts a Port-Contracted Container-Tree representation that enables local layout modeling and deterministic connector compilation. To optimize visual quality beyond geometric validity, we propose the Centered Visual True-False Margin, which converts visual preferences from a frozen vision-language judge into rewards while mitigating prompt-specific affirmation bias through group-wise centering. We construct Text2SVG-11K, comprising 11,511 methodology-to-SVG pairs, and Text2SVG-Bench, containing 500 held-out academic diagrams. On Text2SVG-Bench, PaperAvocado-9B achieves an overall score of 54.56, outperforming the strongest closed-source zero-shot baseline at 42.58, while improving port attachment from 2.24% to 100%. On PaperBananaBench, PaperAvocado achieves an overall score of 65.8, surpassing multi-agent PaperBanana at 60.2, with 97.95% render success. Controlled ablations further demonstrate that the improvements arise from centered visual preference optimization rather than simply introducing a visual judge.",
+      "tags": [
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "PaperAvocado: Text-to-SVG Generation for Academic Illustrations",
+      "url": "https://arxiv.org/abs/2612.11037v2"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "7662bacb8843fc228ac43be6",
+      "context_id": "e255d0b08397c9793cf684d9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "verification"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.2083,
+      "source": "arxiv",
+      "source_context_sha256": "3ae636b2fc6f86432d8f43ac0c0b513311f98945d5c56636478408c19edf7434",
+      "source_published": "2026-10-21T09:14:12Z",
+      "source_updated": "2026-10-21T09:14:12Z",
+      "summary": "Policy-as-Code (PaC) has emerged as a foundational paradigm in cloud-native systems. However, repairing Rego policies remains challenging due to their strict syntax, declarative semantics, and specific verification requirements. Existing automated program repair (APR) methods are mainly designed for mainstream languages and struggle to accommodate the unique policy logic and repair workflows of Rego. Thus, Rego policy repair remains a manual process driven by trial and error. To address this, we introduce RegoBench, the first automated Rego policy benchmark comprising 1,159 real-world defects, and propose RegoMender, a feedback-guided multi-agent framework. Collaborating via a shared blackboard and an atomic toolkit, RegoMender dynamically executes patching, rewriting, or rolling back, to resolve complex repair scenarios. Evaluated on RegoBench, RegoMender achieves syntactic and test-based semantic success rates of 82.9\\% and 77.9\\%, respectively, outperforming the strongest baseline by 13.4\\%. Unlike other approaches whose performance drops in complex scenarios, RegoMender maintains effectiveness across single-step and chained repair tasks. Furthermore, it generalizes strongly across HCL and SQL and achieves an 86.4\\% repair rate on 132 real-world CVE vulnerabilities, proving its robustness and practical utility for security.",
+      "tags": [
+        "cs.SE",
+        "cs.AI",
+        "cs.PL"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "RegoMender: A Multi-agent Framework for Automated Rego Policy Repair",
+      "url": "https://arxiv.org/abs/2610.29456v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "eab4ea10f51f755d9d457d0d",
+      "context_id": "9344a9721f68b58797ca1204",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "verification"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.2083,
+      "source": "arxiv",
+      "source_context_sha256": "610a2c83bd6ba8be32eaf063ac6e1569dbd66c606b024f2c29def20cc22ef982",
+      "source_published": "2026-08-17T18:11:55Z",
+      "source_updated": "2026-08-17T18:11:55Z",
+      "summary": "Microservice failures are often diagnosed from operational telemetry. However, automated program repair systems usually start from issue reports, localized code context, or failing tests. This mismatch leaves a gap between telemetry-based diagnosis and patch generation. We present ORCA, an observability-grounded APR pipeline for microservice incidents. ORCA first distills the differences in paired failure and reference telemetry into a fault signature, then uses the signature to identify candidate code and deployment-configuration locations. Repair graph agents and an Exploration agent generate unified-diff patch candidates from these locations. ORCA evaluates generated patches with a Telemetry-Grounded Patch Verifier that separates patch validity, syntactic and semantic correctness, test-oracle integrity, and telemetry replay. On a 575-case benchmark, ORCA outperforms all evaluated baselines in terms of cost-effectiveness. Results show that operational telemetry can be transformed from diagnostic evidence into actionable repair context: paired telemetry supports repair-oriented localization, while repair graph agents convert localized code and configuration evidence into constrained patch-generation context for the LLM. Telemetry-grounded verification then exposes repair outcomes that issue- or test-only evaluation would miss.",
+      "tags": [
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "ORCA: Observability-Grounded Program Repair for Microservice Incidents",
+      "url": "https://arxiv.org/abs/2608.17018v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "cca2e117686cccf105fb7a72",
+      "context_id": "a3b2d259de69f0e1a98f6488",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.9583,
+      "source": "arxiv",
+      "source_context_sha256": "48ef5baf9eb675d72beb617ec2bb38f2e1e57716db7d38837acd1aaed38b05a4",
+      "source_published": "2026-12-07T13:18:14Z",
+      "source_updated": "2026-12-08T10:45:22Z",
+      "summary": "Academic methodology diagrams are essential for illustrating model architectures and algorithmic workflows. However, existing generation methods typically produce non-editable raster images and rely on iterative refinement. Direct SVG generation also suffers from globally coupled coordinates, leading to layout errors and disconnected elements. We introduce PaperAvocado, a framework for single-pass generation of editable academic diagrams from methodology descriptions. PaperAvocado adopts a Port-Contracted Container-Tree representation that enables local layout modeling and deterministic connector compilation. To optimize visual quality beyond geometric validity, we propose the Centered Visual True-False Margin, which converts visual preferences from a frozen vision-language judge into rewards while mitigating prompt-specific affirmation bias through group-wise centering. We construct Text2SVG-11K, comprising 11,511 methodology-to-SVG pairs, and Text2SVG-Bench, containing 500 held-out academic diagrams. On Text2SVG-Bench, PaperAvocado-9B achieves an overall score of 54.56, outperforming the strongest closed-source zero-shot baseline at 42.58, while improving port attachment from 2.24% to 100%. On PaperBananaBench, PaperAvocado achieves an overall score of 65.8, surpassing multi-agent PaperBanana at 60.2, with 97.95% render success. Controlled ablations further demonstrate that the improvements arise from centered visual preference optimization rather than simply introducing a visual judge.",
+      "tags": [
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "PaperAvocado: Text-to-SVG Generation for Academic Illustrations",
+      "url": "https://arxiv.org/abs/2612.11037v2"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "928d9e59135f8bca17ae0d26",
+      "context_id": "5965457b84b269e61a6a8b9f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "rup"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.7917,
+      "source": "arxiv",
+      "source_context_sha256": "438b0c93a841043f0f892f950ec70998ec1a841465763af34fe8f61505e0a75f",
+      "source_published": "2026-10-20T05:06:00Z",
+      "source_updated": "2026-11-30T00:13:31Z",
+      "summary": "When executing long-horizon tasks in dynamic operating system environments, Computer-Using Agents (CUAs) inevitably commit policy-induced errors. In realistic cross-application workflows, early mistakes propagate silently across applications over dozens of steps, inducing a spatio-temporal decoupling between the upstream root cause (evicted from the visual context window) and the downstream symptom. Trained primarily on clean trajectories, existing CUAs are ill-equipped for such failures: they rarely notice latent mistakes on their own, struggle to localize root causes buried in extended histories or evicted from working memory, and often settle for superficial \"symptom patching\" on screen instead of backtracking to repair corrupted states. To systematically diagnose these breakdowns, we introduce OS-RecoveryEval, built from 619 natural failure trajectories of six mainstream models across 184 MyPCBench tasks. It curates 2,250 controlled takeover states spanning depths inside and outside the visual window ($d_0$--$d_{25}$) under three-tier diagnostic prompting. Our diagnosis reveals that high-level semantic mistakes fail silently without triggering unprompted awareness, that backward fault localization is the primary diagnostic bottleneck while state repair still fails on over half of frontier runs, and that unaided recovery collapses completely into downstream symptom patching once root-cause evidence leaves working memory. Finally, OS-RecoveryTrain, synthesized by ReRail chaining OSWorld seed tasks through executable gold lineages, boosts in-window recovery ($d \\le 15$) of Qwen3.5-35B-A3B, raising overall recovery by 9.98 percentage points and improving clean-start scores on three benchmarks, while post-eviction repair at $d \\ge 20$ remains an open challenge. The project repository is available at https://github.com/xu-hu-2002/os-recovery.",
+      "tags": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Latent Failure, Distant Repair: Benchmarking and Data Synthesis for Error Recovery of Computer-Use Agents in Long-Horizon Cross-Application Workflows",
+      "url": "https://arxiv.org/abs/2610.27645v2"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "5c6fa2c37776fcccd8de1e39",
+      "context_id": "56fa8bb7ec89c786b52cedea",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "arxiv",
+      "source_context_sha256": "03dbb6a4f5199935ac9b607a9e3d7e7fb6bb670688390aeb345a68baaecad4b4",
+      "source_published": "2026-11-07T16:30:54Z",
+      "source_updated": "2026-11-07T16:30:54Z",
+      "summary": "Tests guide automated program repair and determine which candidate patches are reported as successful. Repository-level coding agents extend this feedback loop by generating tests and revising code after observing execution results. This technical report introduces a five-dimensional evidence profile and reporting protocol to audit how test observations support patch-correctness claims across classical repair systems and coding agents. We assemble an audit dataset of 39 benchmark and evaluation artifacts: 32 primary empirical studies, one institutional technical audit, and six prior taxonomic baselines. We code the 33 primary contributions along five dimensions: test provenance and exposure, behavioral scope, oracle basis and dependence, execution integrity, and label adjudication. The central distinction separates checks visible during repair search from evidence reserved for final assessment. Four worked comparative audits show how changed candidate populations, oracle rules, or execution budgets alter reported detection rates. Additional tests can expose missed faults while rejecting valid alternatives or reducing correct-repair yield under a fixed budget. Repository-level audits separate issue reproduction from candidate-patch discrimination and distinguish automated discrepancy detection from requirements-based adjudication. An evidence matrix links each coded decision to supporting passages and records shared benchmark ancestry. We specify a reporting protocol for repair benchmarks and maintenance pipelines that retains uncertain judgments and records validation cost alongside fault detection and valid-patch retention.",
+      "tags": [
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Patch correctness in automated program repair: A five-dimensional evidence framework and cross-benchmark audit from classical repair to coding agents",
+      "url": "https://arxiv.org/abs/2611.10837v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "a26935b202b79f148ad1c6d7",
+      "context_id": "758a33de4098a16149914dc1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "arxiv",
+      "source_context_sha256": "70b99803c9c4e3aca3552ec36710321afa2edd010d2d46f388de949c8b575fbc",
+      "source_published": "2026-09-01T07:48:51Z",
+      "source_updated": "2026-09-01T07:48:51Z",
+      "summary": "Fault localization can focus a code model's repair on the statements a failing test implicates, but a targeted edit may succeed merely because it is small, and a second model call may succeed without using the failure at all. We separate these explanations with three arms applied to the same failed candidate: blind whole-solution resampling, spectrum-based localization followed by suspect-span infilling, and same-length infilling at a disjoint random code span. Across three frozen 26-32B models, three benchmarks and 488 failing candidates, plus a separately declared 24B fourth model from a third family, three results follow. First, localization is rarely available: only 9.0% of failing candidates expose a failing public test with a usable spectrum. Second, among the 177 candidates localizable from a strong suite, localized infilling loses decisively to blind resampling at a matched attempt count (3:40, p = 3.0 x 10^-9), opposite to our hypothesis; the loss replicates in a third family at -11.3 points (95% CI [-16.6, -6.8]), and widening the edit does not rescue it. Third, against the random-span placebo localized infilling leads pooled (11:1, Holm-adjusted p = .019), but that lead resolves in no individual model under the analysis our shipped plan designates primary (best Holm p = .087), so we report the location effect as suggestive rather than established. Re-pricing attempts as tokens narrows but does not overturn this: a span attempt spends 21.7 generated tokens against 371.1, yet 16 localized attempts reach 6.8% while one blind attempt already reaches 10.1%. Infilling reproduces the removed span verbatim in 48.9% of attempts, which is why more budget does not help. We restrict every localization conclusion to the 24-32B models tested.",
+      "tags": [
+        "cs.SE",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Does Fault Localization Beat a Fresh Attempt? A Placebo-Controlled Study of Test-Guided Code Repair",
+      "url": "https://arxiv.org/abs/2609.00854v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "4f4b71f83e93fa56cd966b91",
+      "context_id": "2d3600f5301b59c1e64e6d73",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "zenodo",
+      "source_context_sha256": "01ce7a13f1b813e5642b185b062fa8cb87bd93cbbc13b059e52be21afb5d4f6a",
+      "source_published": "2026-12-10",
+      "source_updated": "",
+      "summary": "Data behind every table and figure of R. Pan and J. Wu, \"Analytical direct correlation functions in classical density-functional theory: FFT-separable FMSA kernels and periodic-cell approximations for mixture adsorption\" (in preparation), with the scripts that turn the data into the published tables and figures and the inputs and drivers of the reference grand-canonical Monte Carlo (GCMC) simulations. &nbsp; Contents, grouped by benchmark (see README.md): - 00_cross_benchmark: density profiles of all benchmarks; plot data of Fig. 1; controls shared by several benchmarks - 01_bulk: uniform-fluid kernel and the bulk Monte Carlo reference - 02_hard_wall: hard wall at T* = 1.5 (cDFT results, GCMC inputs and analyses) - 03_hard_slit: hard-wall slits at T* = 2.5, Lennard-Jones and two-Yukawa fluids - 04_p3_site: attractive site P3 at 313.15 K - 05_irmof1: IRMOF-1 with CH4 + CO2 at 313.15 K: isotherms of every method, controls, density fields at 24.91 bar, GCMC inputs - 06_cost: CPU time and instruction counts - 07_numerical_controls: identity tests of the engine; free-energy tables against the closed form (SI Table S5) - 08_theory: results of the scRDA certificates cited in the Supporting Information - scripts: plotting and analysis scripts (Python 3 with NumPy and Matplotlib); every figure of the paper and SI is regenerated pixel-identically from this record &nbsp; SOURCES.tsv gives the origin of every item; SHA256SUMS lists the checksums of all files. &nbsp; The cDFT programs, and the reports, SymPy checks and Lean proofs behind the Supporting Information, are released separately: https://github.com/prttt26/cDFT_kWDA_release (Zenodo, doi:10.5281/zenodo.25023815). &nbsp; Licenses: data CC BY 4.0; scripts (scripts/) Apache License 2.0.",
+      "tags": [
+        "classical density functional theory",
+        "weighed density approximation"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Data and analysis scripts for: Analytical direct correlation functions in classical density-functional theory: FFT-separable FMSA kernels and periodic-cell approximations for mixture adsorption",
+      "url": "https://zenodo.org/records/25026756"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "5ea448a07b7065e501e1c145",
+      "context_id": "6a71092cf6520560be97d00e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "benchmark",
+        "verification"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.2083,
+      "source": "arxiv",
+      "source_context_sha256": "1e2cfd8cc1d3f66f33f097cfeb21bc9b7bd2c0566c25be01cb8408d3d8d2c622",
+      "source_published": "2026-12-08T08:31:15Z",
+      "source_updated": "2026-12-08T08:31:15Z",
+      "summary": "Recursive self-improvement (RSI) enables agents to improve their own capabilities, yet how agents organize and collaborate in existing multi-agent systems (MAS) remains largely determined by external manual or query-specific designs. We introduce the Agent System Gödel Machine (ASGM), a paradigm that makes a complete MAS the unit of open-ended self-improvement. Guided by execution feedback and experience shared across evolutionary lineages, ASGM enables a MAS to dynamically modify its role composition, coordination policies, and individual agent capabilities. Experiments across three benchmarks and three model backbones show that ASGM consistently improves upon its initial system, with performance gains of up to 65.4%. The evolved MAS autonomously discovers new specialized roles and reorganize collaboration patterns, reducing coordination and task-verification failures. Ablations confirm that allowing organizational evolutions accounts for the largest share of the gains, and some acquired improvements can further generalize across models and benchmarks. These findings highlight organizational structure as a promosing dimension for RSI, extending the scope of agentic evolution to collective intelligence.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "ASGM: Agent System Gödel Machine",
+      "url": "https://arxiv.org/abs/2612.12732v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "343286f6d9499d470b5dae3d",
+      "context_id": "52d6f352c3389fe22c9f288f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "zenodo",
+      "source_context_sha256": "446992e59a6b333b4dafd91a51fc72be5ca6eec0b2502292e98ace51e53f153a",
+      "source_published": "2026-12-09",
+      "source_updated": "",
+      "summary": "Code, simulation outputs and scripts that reproduce every table, figure and reported number in the article \"Small-Group Penalties Without Targeting: Strain, Exposure, and Capacity in a Model of Residential Sorting and Arrest\" and its online supplement. Includes the agent-based model (Python/Numba), a line-by-line port of the 2010 NetLogo model and its NetLogo 6.4 conversion, the 178 runs of the original 2010 study, the pre-specified robustness-suite design, and a single script (reproduce.sh) that rebuilds all results. See README.md.",
+      "tags": [
+        "agent-based-model",
+        "residential segregation",
+        "policing",
+        "minority threat",
+        "vacancy chains",
+        "replication"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Replication package: Small-Group Penalties Without Targeting: Strain, Exposure, and Capacity in a Model of Residential Sorting and Arrest",
+      "url": "https://zenodo.org/records/25024884"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "e596b607d589d580247e266d",
+      "context_id": "0d4a313e487dbedb90e08ba9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "zenodo",
+      "source_context_sha256": "fbb0301b16042aaa1b08aa3ff40882c9613112c62bdf87d357b82544c56e82ba",
+      "source_published": "2026-12-09",
+      "source_updated": "",
+      "summary": "Replication package for the paper: Detecting Deprecated PyPI Packages from Metadata: The Inactivity Heuristic Fails on Recent Deprecations K. X. Colquehuanca Zapana. Submitted to Informatica (2026). Version 1.1.0, revised after peer review. Code and derived results for a study on whether package-level deprecation in PyPI can be inferred from metadata alone, once the GitHub archive flag is removed. That flag coincides with 94.0% of all positive labels in the source dataset, so the analysis is restricted to the 1,885 labelled packages whose repositories are not archived: 547 deprecated, 1,338 not. The principal finding of the revision concerns announcement recency. Among deprecated packages, the Spearman correlation between announcement date and days since last commit is -0.867, so recently deprecated packages still look active. On the recent half of the positive class the inactivity heuristic reaches an AUC of 0.371, below chance, while the supervised model falls only from 0.884 to 0.729. This package does not redistribute the underlying dataset, which is available at https://doi.org/10.5281/zenodo.13335360 See README.md for setup, the order in which to run the scripts, the expected output of each, and a table mapping every result in the paper to the script that produces it. Fixed seed 42 throughout; requirements.txt pins all library versions.",
+      "tags": [
+        "software deprecation",
+        "PyPI",
+        "software ecosystems",
+        "machine learning",
+        "package maintenance",
+        "software supply chain"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Replication package for \"Detecting Deprecated PyPI Packages from Metadata: The Inactivity Heuristic Fails on Recent Deprecations\"",
+      "url": "https://zenodo.org/records/25026181"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "e324c90eca29552d25435c43",
+      "context_id": "eb45ae452880544da9ff5b6d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "arxiv",
+      "source_context_sha256": "4aaa634f277cf9707c6922cd360476492a0e010f1504a3bcc108abfc201278fd",
+      "source_published": "2026-08-18T12:16:54Z",
+      "source_updated": "2026-08-18T12:16:54Z",
+      "summary": "Autoencoders are commonly used for unsupervised data-driven fault detection in nonlinear dynamical systems. Despite their widespread success and often favorable performance compared with traditional approaches, most applications rely on heuristic reconstruction of measured data using features learned from nominal training data, without explicit insight into the underlying nonlinear dynamics. This lack of interpretability limits the extension of autoencoder-based fault detection methods to higher levels of fault diagnosis, e.g., fault localization and quantification, and confines their use largely to application-oriented studies. To address this limitation, we propose a strategy for detecting parametric faults in nonlinear stochastic mechanical systems. A mathematical representation of the output data is developed using Koopman operator theory, which motivates their embedding on a manifold and its subsequent approximation with a two-stage autoencoder. Fault detection is formulated within a hypothesis-testing framework, in which new data are tested for consistency with a neighborhood of the manifold identified from nominal observations. The proposed method is validated through Monte Carlo simulations of a toy mechanical system with two types of nonlinearity and applied to two well-known real benchmarks, where it provides favorable fault-detection performance compared with standard autoencoders.",
+      "tags": [
+        "eess.SY"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Fault detection on manifolds of nonlinear dynamical systems with dual autoencoders",
+      "url": "https://arxiv.org/abs/2608.17698v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "7e25fac08f56f2137240991d",
+      "context_id": "d8fe1e9a87c014c8936e24bc",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "arxiv",
+      "source_context_sha256": "88ec96a35fc0f6d1d039c76f58edcc0ebf19c3a01f31c18ce45a837e88693f24",
+      "source_published": "2026-11-04T01:10:04Z",
+      "source_updated": "2026-11-05T22:47:05Z",
+      "summary": "LLM-based coding agents are primarily evaluated by their solve rates. However, this metric does not reveal how difficult the solved tasks are or account for differences in task difficulty across benchmarks. Determining the difficulty of individual tasks by repeatedly running multiple agents is costly, while a predicted difficulty score alone provides limited guidance on what support an agent needs. To address these challenges, we propose DARE (Difficulty Analysis for Repair Enhancement), which integrates repair-task difficulty measurement, prediction, feature-group contribution analysis, and task-specific repair support. We define continuous task difficulty as the observed failure rate across multiple coding agents. The DARE difficulty model predicts this difficulty using 151 static features extracted from benchmark artifacts. The framework also analyzes the contributions of seven Repair-Task Feature Groups to identify the characteristics most salient to each task and uses this information to select task-specific agent support. We evaluate DARE on four benchmark partitions comprising 2,594 tasks. The difficulty model's aligned predictions achieve Spearman's $ρ$ = .476-.621 on held-out partitions, and the most salient Feature Groups vary across tasks and benchmarks. Furthermore, coding-agent experiments show that matching support to each task's salient Feature Group raises repair success from 54.7% to 79.6% on nine high-difficulty tasks. These findings demonstrate that difficulty prediction and interpretation can lead to practical improvements in automated program repair (APR), while also providing a basis for difficulty-stratified agent evaluation, cross-benchmark comparisons, and identifying areas of repair capability that warrant further improvement.",
+      "tags": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "DARE: Difficulty Analysis for Repair Enhancement",
+      "url": "https://arxiv.org/abs/2611.05797v2"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "3ccc7929901dd9146356f376",
+      "context_id": "b550a53016ec950b81b17089",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "arxiv",
+      "source_context_sha256": "d05d3a5dfc59c4f23b1534ced561124d3f321181fb798cd0dc127a3c0f117abc",
+      "source_published": "2026-11-11T02:41:51Z",
+      "source_updated": "2026-11-13T02:06:20Z",
+      "summary": "Curated datasets of real-world software bugs support empirical research in software testing, debugging, and automated program repair. However, exploring heterogeneous bug collections, comparing fault characteristics across projects, and constructing research-specific subsets often require manual inspection and custom scripts. We present TSBugs Explorer, an interactive visual analytics platform built upon our previously-published dataset of 633 bugs from 16 open-source TypeScript repositories, classified into 11 fault categories. The platform integrates bug records, repository characteristics, dependency information, and taxonomy guidance through coordinated visualizations, interactive filtering, and detailed bug inspection. It supports alternative aggregation and normalization of fault distributions, pairwise repository comparisons, and analysis of differences in observed fault profiles. An integrated benchmark builder allows researchers to select bug subsets using multiple criteria, inspect their composition, and export records in CSV or JSON format. We demonstrate the platform through three research workflows: fault characterization, cross-repository comparison, and task-specific benchmark construction. Functional validation by two authors confirmed selection correctness, visualization consistency, export integrity, and reproducibility across the tested workflows. By making the existing corpus easier to explore, compare, and reuse, TSBugs Explorer facilitates systematic, research-specific selection and export of TypeScript bug records.",
+      "tags": [
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "TSBugs Explorer: Exploring and Benchmarking TypeScript Bugs",
+      "url": "https://arxiv.org/abs/2611.14940v2"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "282beabd9d8dc7a1d40af903",
+      "context_id": "a7720f2fb2b39a4cfc0d9b3d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "arxiv",
+      "source_context_sha256": "8da556d50252c5ebe840143f132f134d472d7462f6db69185ea669ec5aa58df3",
+      "source_published": "2026-04-28T14:27:02Z",
+      "source_updated": "2026-05-13T09:39:44Z",
+      "summary": "Software quality assurance remains a major challenge in industrial environments, where large-scale and long-lived systems inevitably accumulate defects. Identifying the location of a fault is often time-consuming and costly, particularly during maintenance phases when developers must rely primarily on textual bug reports rather than complete runtime or code-level context. In this study, we investigated if artificial intelligence can support fault localization using only the natural-language content of bug reports. By relying only on textual information, our approach requires no access to source code, execution traces, or static analysis artifacts, making it directly deployable within existing industrial maintenance workflows. We framed fault localization as a supervised text classification problem and evaluated three traditional machine learning models (Logistic Regression, Support Vector Machine, and Random Forest) and two fine-tuned transformer-based language models (RoBERTa-Base and Distil-RoBERTa). Our evaluation used proprietary data from ABB Robotics in Sweden, comprising five years of resolved industrial bug reports, each linked to its verified code fix. This setting allowed us to assess model effectiveness under realistic industrial constraints. Our results showed that traditional models using term frequency-inverse document features consistently outperformed the fine-tuned language models on this dataset, while data augmentation improved Random Forest performance. These findings challenge the assumption that transformer-based models universally outperform classical approaches in industrial contexts with domain-specific data. We demonstrated that historical bug reports can be systematically used for text-based, artificial intelligence-assisted fault localization, providing a scalable, low-cost, and empirically grounded complement to common debugging practices in industry.",
+      "tags": [
+        "cs.SE",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Bug-Report-Driven Fault Localization: Industrial Benchmarking and Lesson Learned at ABB Robotics",
+      "url": "https://arxiv.org/abs/2604.25700v2"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "c48f63fe7828d237de9b81de",
+      "context_id": "41eedd288f245ba38d706ae9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "arxiv",
+      "source_context_sha256": "435792867d379b5b8ea1de9d2cc6831fc0c0ffb091d5e1da08c0b12594cce622",
+      "source_published": "2026-04-19T14:27:27Z",
+      "source_updated": "2026-04-19T14:27:27Z",
+      "summary": "The transition from neural machine translation to agentic workflows has revolutionized Automated Program Repair (APR). However, existing agents, despite their advanced reasoning capabilities, frequently suffer from the ``Intent Gap'' -- the misalignment between the generated patch and the developer's original intent. Current solutions relying on natural language summaries or adversarial sampling often fail to provide the deterministic constraints required for surgical repairs. In this paper, we introduce \\textsc{Prometheus}, a novel framework that bridges this gap by prioritizing \\textit{Specification Inference} over code generation. We employ Behavior-Driven Development (BDD) as an executable contract, utilizing a multi-agent architecture to reverse-engineer Gherkin specifications from runtime failure reports. To resolve the ``Hallucination of Intent,'' we propose a \\textbf{Requirement Quality Assurance (RQA) Loop}, a mechanism that leverages ground-truth code as a proxy oracle to validate inferred specifications. We evaluated \\textsc{Prometheus} on 680 defects from the Defects4J benchmark. The results are transformative: our framework achieved a total correct patch rate of \\textbf{93.97\\%} (639/680). More significantly, it demonstrated a \\textbf{Rescue Rate of 74.4\\%}, successfully repairing 119 complex bugs that a strong blind agent failed to resolve. Qualitative analysis reveals that explicit intent guides agents away from structurally invasive over-engineering toward precise, minimal corrections. Our findings suggest that the future of APR lies not in larger models, but in the capability to align code with verified, \\textbf{Executable Specifications} -- whether pre-existing or reverse-engineered.",
+      "tags": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Project Prometheus: Bridging the Intent Gap in Agentic Program Repair via Reverse-Engineered Executable Specifications",
+      "url": "https://arxiv.org/abs/2604.17464v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "99affcf183e9cfb91ee3b112",
+      "context_id": "19f6819dd05c6194bc65f3e0",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "arxiv",
+      "source_context_sha256": "8c5f3d8473a351b9db23378ab45c9f54cb7b8b7f77d2a0880eeeada0e7aed951",
+      "source_published": "2024-12-25T02:48:53Z",
+      "source_updated": "2025-09-26T19:33:14Z",
+      "summary": "Large Language Models (LLMs) show great promise in software engineering tasks like Fault Localization (FL) and Automatic Program Repair (APR). This study investigates the impact of input order and context size on LLM performance in FL, a crucial step for many downstream software engineering tasks. We test different orders for methods using Kendall Tau distances, including \"perfect\" (where ground truths come first) and \"worst\" (where ground truths come last), using two benchmarks that consist of both Java and Python projects. Our results indicate a significant bias in order; Top-1 FL accuracy in Java projects drops from 57% to 20%, while in Python projects, it decreases from 38% to approximately 3% when we reverse the code order. Breaking down inputs into smaller contexts helps reduce this bias, narrowing the performance gap in FL from 22% to 6% and then to just 1% on both benchmarks. We then investigated whether the bias in order was caused by data leakage by renaming the method names with more meaningful alternatives. Our findings indicated that the trend remained consistent, suggesting that the bias was not due to data leakage. We also look at ordering methods based on traditional FL techniques and metrics. Ordering using DepGraph's ranking achieves 48% Top-1 accuracy, which is better than more straightforward ordering approaches like CallGraphDFS. These findings underscore the importance of how we structure inputs, manage contexts, and choose ordering methods to improve LLM performance in FL and other software engineering tasks.",
+      "tags": [
+        "cs.SE",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Order Matters! An Empirical Study on Large Language Models' Input Order Bias in Software Fault Localization",
+      "url": "https://arxiv.org/abs/2412.18750v4"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "0fecf702befa09bb04f96b68",
+      "context_id": "1755f6f0f9de0d21a4359382",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "arxiv",
+      "source_context_sha256": "7b41c1992de279b5ba391b910ae402d7d9c24c194d6c961dde8c87bfb9b65edd",
+      "source_published": "2026-09-16T01:26:07Z",
+      "source_updated": "2026-09-16T01:26:07Z",
+      "summary": "Evaluations of automated program repair (APR) systems commonly report the benchmark, the number of repaired defects, and the tests used for final patch validation, but these items no longer fully specify the repair task presented to a system. Recent LLM-based systems differ in the information supplied before repair, the repository and testing operations permitted during repair, and the feedback returned after unsuccessful attempts, allowing the same benchmark to instantiate substantially different repair tasks ranging from localized patch generation to repository-level diagnosis and iterative repair. We present a framework for explicitly specifying the experimental settings associated with reported APR results. We analyze reported experimental settings from systems evaluated on Defects4J and SWE-bench and characterize each result by its task unit, fault-localization assumptions, initial input, tool access, repair-time feedback, final validation, and resource budget. Our analysis shows that benchmark identity alone is insufficient to reconstruct the evaluated task or determine the appropriate scope of comparison across reported repair rates. We therefore introduce a machine-readable schema for specifying each experimental setting to improve reproducibility and make the scope of cross-system comparisons explicit.",
+      "tags": [
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Experimental Settings in LLM-Based Program Repair: A Study of Inputs, Tool Access, Feedback, and Validation",
+      "url": "https://arxiv.org/abs/2609.17993v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "94e944424e38709550dfa902",
+      "context_id": "0f80dc0175bc615465ddf7e9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "arxiv",
+      "source_context_sha256": "df837e388a335768fe054b47bdc04596e5ab9c36780ce7c2e165050dc5a48aff",
+      "source_published": "2026-12-08T17:24:48Z",
+      "source_updated": "2026-12-08T17:24:48Z",
+      "summary": "LLMs have become increasingly capable of solving difficult problems, with much of this progress driven by scaling test-time compute through chain-of-thought (CoT) reasoning. However, we find that as generated CoT grows longer, an increasing fraction of computation is spent developing and refining approaches already pursued earlier in the same CoT, rather than exploring new directions. We call this phenomenon exploration contraction. Multi-agent orchestration offers a promising way to sustain further exploration: an orchestrator explicitly reasons about which directions to explore, while separate agents execute these directions in parallel. However, we find that existing LLMs struggle to orchestrate exploration effectively. They often spend substantial compute solving problems themselves, propose redundant directions, and terminate exploration prematurely, and these pathologies do not reduce as we scale model size. Consequently, multi-agent orchestration with existing LLMs yields only minor improvements over simple CoTs. To address this, we introduce LOrE (Learning to Orchestrate Exploration), a two-stage procedure for training an orchestrator LLM to coordinate multi-agent exploration. We first midtrain the model on synthetic rollouts designed to instill effective orchestration behaviors. We then optimize the orchestrator via multi-turn RL, combining downstream task rewards with an exploration bonus. Our 9B and 27B orchestrators trained with LOrE sustain broader exploration and continue improving performance as test-time compute scales beyond 1M tokens on research-level benchmarks in computer science, mathematics, and the natural sciences.",
+      "tags": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Training Language Models to Orchestrate Their Own Exploration",
+      "url": "https://arxiv.org/abs/2612.13552v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "1fda5e094b02cf52a107bc3e",
+      "context_id": "0cc361e5143ec9e35701d8d0",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "zenodo",
+      "source_context_sha256": "fe85bff0f3d7807b1a0c43e852ce89758449cd300e14a15190eef412ded120e0",
+      "source_published": "2026-12-09",
+      "source_updated": "",
+      "summary": "",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Temporal and Spatial Generalization of Serious/Fatal Injury Prediction in Pennsylvania Crash Data: A Benchmark of Seven Tuned Models and Four Ensembles",
+      "url": "https://zenodo.org/records/25026038"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "fe04d9889c3abae9957482ab",
+      "context_id": "050ec96882051447fa5f4680",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "arxiv",
+      "source_context_sha256": "8a53b13fdeec1a56363e79349a58aaa8958c8857843db0fced9e6ee537de2ad0",
+      "source_published": "2026-08-21T17:13:45Z",
+      "source_updated": "2026-10-09T16:52:12Z",
+      "summary": "Automated microservice root cause analysis (RCA) is usually evaluated by whether the final answer localizes the fault source. This is insufficient for on-call site reliability engineers (SREs), who need the evidence and reasoning behind the fault. Evaluating the process is hard because agent trajectories interleave free-form reasoning with heterogeneous tool calls and telemetry results, making it difficult to assess agents' behavior. To assess how well RCA agents ground diagnoses in evidence, we propose a trajectory-analysis methodology that characterizes evidence navigation and utilization, SRE-oriented diagnostic intent, and recurring failure modes. Our key insight is that fault-propagation paths give a causal reference for where agents investigate and how they use evidence. With it, we analyze 5,000 trajectories from ten framework-backbone configurations (nine agent frameworks, two backbone models) on RCABench. Correct localization can hide deficiencies in causal reconstruction. Successful investigations use retrieved evidence to guide later queries, consider broader diagnostic intents, and investigate more deeply. Failed investigations drift toward unrelated services or repeat shallow queries; recurring failures arise from omitted evidence, misinterpreted evidence, and unsupported reasoning. To test whether these patterns can guide improvement, we build a lightweight defense prototype targeting the three failure families. Across two held-out benchmarks, two backbone models, and six diagnostic frameworks, the failure patterns recur; the prototype reduces their prevalence and raises Acc@1 by 3.5-35.1 percentage points in every configuration, suggesting that the mined failures generalize and are actionable. Our findings motivate a process-level view of automated RCA, in which trajectories reveal whether a diagnosis is correct, well-grounded, and open to improvement.",
+      "tags": [
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Beyond Fault Localization: A Trajectory-Level Study of LLM Agents for Microservice Root Cause Analysis",
+      "url": "https://arxiv.org/abs/2608.21310v2"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "740dcc894fc4d11d104b2795",
+      "context_id": "d5047b7c716d6ca17b11befa",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.3333,
+      "source": "arxiv",
+      "source_context_sha256": "357b8bc63d9d2fcb75c0ba13468fac77eb3b0e49c562d4796c77206c39a3290c",
+      "source_published": "2026-10-26T18:34:31Z",
+      "source_updated": "2026-10-26T18:34:31Z",
+      "summary": "Comparisons of automated program repair (APR) techniques depend on knowing which patches are correct, but many patches are never checked and some archived test results are wrong. We propose reporting each comparison as decided or open. For two techniques that each pick one patch per bug, we compute the full range of the difference in their success rates over every possible value of the unknown labels, and we call the comparison decided when that range excludes zero. Because a test can only show that a patch is wrong, more testing can move this range in one direction only. This lets us tell, before any test runs, which open comparisons testing could never settle. We study eight settings, including 55,466 candidate patches for Defects4J bugs. The labels already in the archive decide 12 of 16 comparisons between a learned patch selector and its baselines, and adding further evidence decides all 16. In a campaign whose predictions we published in advance, all eight predictions held. We also show that copies of the developer's fix, which must pass, are recorded as failing for 33.5% of GPT-4's copies but for only 2.5% of the RepairLLaMA model's, so the reliability of archived test results differs between models. With these checks, researchers can see which comparisons need more evidence and which kind of evidence can help.",
+      "tags": [
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Decided or Open? Comparing Program Repair Techniques When Patch Correctness Is Unknown",
+      "url": "https://arxiv.org/abs/2611.23287v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "ebe6a18b043dc596ed63d6ac",
+      "context_id": "d4264e60f330e13c74ef132a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.3333,
+      "source": "zenodo",
+      "source_context_sha256": "ffdffc460e91bfcf32073aac4d6b79837de9189d8ccdb6b69dfe3ac39637efed",
+      "source_published": "2026-12-09",
+      "source_updated": "",
+      "summary": "This repository provides the datasets supporting the paper: &ldquo;Agricultural restructuring and forest-sink uncertainty shape land-based mitigation in Czechia.&rdquo; Submitted to npj Climate Action . The repository contains the datasets supporting the analysis of greenhouse gas emissions and removals from agriculture, forestry and other land use (AFOLU) in Czechia under alternative socioeconomic, climate and dietary scenarios. The datasets are designed to assess the robustness of land-based mitigation pathways under climate change, accounting for agricultural restructuring, forest carbon dynamics, land-use change, food consumption and international trade. The datasets combine historical greenhouse gas inventory data and outputs from an integrated modelling framework linking climate-sensitive agricultural production, land use, forest carbon dynamics, food demand and international trade. The modelling framework integrates the Global Biosphere Management Model (GLOBIOM-Czechia), the Carbon Budget Model of the Canadian Forest Sector (CBM-CFS3), and regional climate projections derived from the Coupled Model Intercomparison Project Phase 6 (CMIP6). The analysis includes historical greenhouse gas emissions and removals from 1990 to 2024 and projections up to 2070 under three socioeconomic&ndash;climate pathways (SSP1&ndash;2.6, SSP3&ndash;7.0 and SSP5&ndash;8.5). Additional simulations explore the implications of dietary transitions towards the EAT&ndash;Lancet diet and the contributions of socioeconomic development and climate change to agricultural production and greenhouse gas emissions. The repository is organized into two groups of datasets: Main figure datasets: Processed historical data and model outputs supporting the six main figures of the manuscript. These datasets include agricultural and LULUCF greenhouse gas emissions and removals, agricultural production and land-use dynamics, forest growth, wood-product trade, forest carbon balances, consumption- and production-based agricultural emissions, and food supply. Where applicable, projected results are provided as ensemble means and minimum&ndash;maximum ranges across three global climate models (GCMs). Supplementary figure datasets: Disaggregated model outputs and additional analytical results supporting the nine supplementary figures. These datasets include individual climate-model projections, crop-production decomposition, forest harvesting and disturbance dynamics, forest ecosystem carbon balances, sequential decomposition of agricultural emissions, and climate-model characterization based on temperature and precipitation projections. The datasets are provided as CSV files organized according to the corresponding figure in the manuscript. Each file contains the numerical results used to generate the associated figure, including scenario identifiers, temporal information, model-specific or ensemble results, and relevant analytical indicators. Data description General characteristics Socioeconomic&ndash;climate pathways SSP1&ndash;2.6 SSP3&ndash;7.0 SSP5&ndash;8.5 Global climate models (GCMs) The main agricultural and forest mitigation analyses are based on three GCMs: GFDL-ESM4 IPSL-CM6A-LR UKESM1-0-LL The climate characterization presented in Supplementary Figures 8 and 9 additionally includes: MPI-ESM1-2-HR Dietary scenarios SSP reference diet EAT&ndash;Lancet diet Climate-change assumptions Climate change (CC) No climate change (noCC) Temporal coverage Historical greenhouse gas inventory: 1990&ndash;2024 Model baseline: 2020 Main projection years: 2030, 2040, 2050, 2060 and 2070 Dietary scenario assessment: 2050 Annual climate trajectories: 2015&ndash;2070 Climate-change reference period: 2015&ndash;2024 Climate-change assessment periods: 2030&ndash;2050 and 2051&ndash;2070 Spatial coverage Czechia (national level) NUTS3 regions (climate characterization) Units Mt CO₂ eq yr⁻&sup1; &mdash; greenhouse gas emissions and removals Mt CO₂ yr⁻&sup1; &mdash; forest carbo",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Data for: Agricultural restructuring and forest-sink uncertainty shape land-based mitigation in Czechia",
+      "url": "https://zenodo.org/records/25005706"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "a1eec56c8acbd8e4774dda83",
+      "context_id": "e0bb05954c763d781fa0b500",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2917,
+      "source": "zenodo",
+      "source_context_sha256": "be4553151f00d882d171cb14502ec87d1969d79ce4794a80b2b228dc1b7825b0",
+      "source_published": "2026-12-09",
+      "source_updated": "",
+      "summary": "Version 1.1.0: the same 36 original trained checkpoints as version 1.0.0, with nine author-supplied descriptive filename changes. No model bytes or scientific outcomes changed. The manifest retains original provenance and experiment descriptions. E1/E2 are not included. Archive of 36 original trained PyTorch checkpoints accompanying the v4.5 working draft of Geodesic Midpoints Without Search: Width-Dependent Frontiers of Looped Transformers on the 2×2×2 Rubik's Cube. Includes completed-paper runs and retained earlier/control experiment models, a SHA-256 manifest, provenance mapping, and CC BY 4.0 license. E1 (second width-1024 seed) and E2 (width-512 curriculum replay) are not included. Code, experiment catalog and evaluation instructions are available in the linked GitHub repository. This is a checkpoint/data archive, not peer-reviewed publication of the paper. The author conducted the research independently and paid for compute. ASU is the author's student affiliation and did not fund or sponsor the work.",
+      "tags": [
+        "looped transformers",
+        "Rubik cube",
+        "geodesic midpoints",
+        "trained checkpoints",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "midcube2x2: Original Trained Checkpoints for Geodesic Midpoints Without Search",
+      "url": "https://zenodo.org/records/25026270"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "c30f1147cf45bffc2adfa501",
+      "context_id": "e7a8d763dcd718aa53f478a7",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "verification"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 1.5,
+      "source": "zenodo",
+      "source_context_sha256": "1967bf36131566db5b943b801ea0696017e91950a9813893a31c8d400e51373c",
+      "source_published": "2026-12-09",
+      "source_updated": "",
+      "summary": "Version 3.1 (December 2026). This version adds a Lean 4.33.1 proof of the fixed-k bound f(3) ≥ 3.00859489450096930894 (that is, 300859489450096930894 / 10 20 ), obtained from an explicit finite set of positive integers with no three-term arithmetic progression. Here f(3) is the supremum of the reciprocal sums of sets of positive integers with no three-term arithmetic progression (Erdős Problem 169 at k = 3). The two final theorems are in F3BridgeOMA.lean . They are stated with the Left to Solve definition OMA.S_erdos_169.f : erdos_169_f3_ge_30085948945 : f(3) ≥ 30085948945 / 10 10 . erdos_169_f3_113stage_exact_floor : f(3) ≥ 300859489450096930894 / 10 20 . Verification. The author completed the full Lean 4.33.1 kernel replay of the package on a MacBook. The included replay-113.log and final-axioms.log are the output of that run. Both final theorems depend only on propext , Classical.choice and Quot.sound ; neither depends on sorryAx . The replay log has no error lines. It records four warnings: one, declaration uses sorry at OMAStatements/S_erdos_169.lean:40:8 , on the board's placeholder for its open main theorem, and three style warnings ( Table.lean:18:2 , Table.lean:21:0 , F3MixedRadix16.lean:8:20 ). The toolchain is leanprover/lean4:v4.33.1 , and the Lake manifest pins Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474 . Separately, an independent arithmetic audit outside Lean reproduced all 135 window contributions and the total 300859489450096930894. Partial Lean re-checks were made in other environments; a second complete kernel replay in an independent environment has not been completed. The witness. The set is the Szekeres head (65,536 integers) followed by 113 stages of mixed-radix Behrend blocks in 134 windows, 135 windows in all. All 135 window specifications are in TableDefs.lean . They are the witness v3_mixed_radix/champion_A_113stages.json at commit 9da2783aa7a9f174bb35196058fcbbaae4e4ed02 (tag v3.1) of the GitHub repository darbybailey/f3-lower-bound. The proved bound is an exact floor in the following sense: the reciprocal sum is bounded below group by group (the head element by element, then 21,542 groups), each contributing a downward-rounded integer numerator at scale 10 20 , and these numerators are added inside Lean. So 300859489450096930894 / 10 20 is a certified lower bound for the reciprocal sum of the constructed set, not its exact value. The exact-arithmetic verifier audit_champion.py at the same commit computes lower bounds for that sum; it does not check the upper value recorded in the JSON file. The Lean package. The file erdos-169-f3-113stage-lean4-checked.tar.gz , SHA-256 f57c515c8cd71d1b170122bf4d34dfe1b151d1e6ac5c105db0f4043784f322ff , holds 55 files and no .lake folder. Its SHA256SUMS.txt has 54 entries. One file, OMAStatements/S_erdos_169.lean , is the Left to Solve board's statement file, included unchanged. The same 55 files are on GitHub at commit 3dee893752cfa5e183beb11c0caa25a55ad38ee1 : darbybailey/f3-lower-bound, v3_mixed_radix/lean_113_stages . That commit is later than tag v3.1, so the tag itself does not contain the Lean files. The paper file. The PDF in this record, Improved_Computational_Lower_Bound_f3_v3.0.pdf , is the unchanged version 3.0 paper (version 3.0 of this record, DOI 10.5281/zenodo.24927092 ). Its Theorem 4 is the twenty-stage bound f(3) ≥ 3.0085748053179328135. Its paragraph on formal status was written before this Lean proof existed and says that the bound of Kiichi, Shiori and Rin is the strongest machine-checked bound known to the author. The Lean proof in this version gives a larger machine-checked bound. Earlier work. The head is the Szekeres head used by Wróblewski (1984). The windows are glued by the window-separation condition (W) of Kiichi, Shiori and Rin (2026). Their bound, machine-checked in Lean 4, is f(3) ≥ 3.0085385. Version 3.0 of this record gave f(3) ≥ 3.0085748053179328135 in exact arithmetic, without a Lean proof. A sixteen-stage Lean proof by",
+      "tags": [
+        "additive combinatorics",
+        "arithmetic progressions",
+        "harmonic sums",
+        "certified computation",
+        "Behrend construction",
+        "Wróblewski pairing",
+        "mixed-radix Behrend blocks",
+        "window separation",
+        "exact rational certificate",
+        "f(3)",
+        "Lean 4",
+        "Erdős 169"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Improved Computational Lower Bounds for f(3): Wróblewski Pairing and Mixed-Radix Behrend Blocks",
+      "url": "https://zenodo.org/records/25026158"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "e4a37c4652777032666e9636",
+      "context_id": "fc95856da10805c5a6d592ad",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "calibration"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 1.4583,
+      "source": "zenodo",
+      "source_context_sha256": "3ef153fdb3999a07ec5a199a954c2766d11fab61849d0ece5071284e809da491",
+      "source_published": "2026-12-10",
+      "source_updated": "",
+      "summary": "First public release of CKM Risk Check, an open, browser-based calculator for cardiovascular-kidney-metabolic risk. AHA PREVENT equations (base, UACR, HbA1c and full models; includes the October 2026 HbA1c correction), 10- and 30-year risk, with 2026 ACC/AHA risk tiers 4-variable Kidney Failure Risk Equation (North American calibration) with KDIGO 2024 referral cues Shows what a urine albumin (UACR) test would change; never imputes UACR Verified against preventr v0.12.2 test cases and 600 reference profiles (GitHub Action: Verify equations) Includes the NHANES 2017–2023 application notebook and results Live calculator: https://jaswantsaxena-lang.github.io/ckm-risk-check/",
+      "tags": [
+        "cardiovascular-kidney-metabolic syndrome",
+        "PREVENT equations",
+        "kidney failure risk equation",
+        "urine albumin-to-creatinine ratio",
+        "risk prediction",
+        "clinical decision support",
+        "NHANES"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "CKM Risk Check: an open, browser-based calculator for cardiovascular-kidney-metabolic risk using the PREVENT equations and the Kidney Failure Risk Equation",
+      "url": "https://zenodo.org/records/25026960"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "99affcf183e9cfb91ee3b112",
+      "context_id": "b734da7198a0e3328068255b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 1.1667,
+      "source": "arxiv",
+      "source_context_sha256": "7d5dda8e432a4093efef2588e88b1545bb3371c1bf7b08f58fd5520b31ba179a",
+      "source_published": "2024-12-25T02:48:53Z",
+      "source_updated": "2025-09-26T19:33:14Z",
+      "summary": "Large Language Models (LLMs) show great promise in software engineering tasks like Fault Localization (FL) and Automatic Program Repair (APR). This study investigates the impact of input order and context size on LLM performance in FL, a crucial step for many downstream software engineering tasks. We test different orders for methods using Kendall Tau distances, including \"perfect\" (where ground truths come first) and \"worst\" (where ground truths come last), using two benchmarks that consist of both Java and Python projects. Our results indicate a significant bias in order; Top-1 FL accuracy in Java projects drops from 57% to 20%, while in Python projects, it decreases from 38% to approximately 3% when we reverse the code order. Breaking down inputs into smaller contexts helps reduce this bias, narrowing the performance gap in FL from 22% to 6% and then to just 1% on both benchmarks. We then investigated whether the bias in order was caused by data leakage by renaming the method names with more meaningful alternatives. Our findings indicated that the trend remained consistent, suggesting that the bias was not due to data leakage. We also look at ordering methods based on traditional FL techniques and metrics. Ordering using DepGraph's ranking achieves 48% Top-1 accuracy, which is better than more straightforward ordering approaches like CallGraphDFS. These findings underscore the importance of how we structure inputs, manage contexts, and choose ordering methods to improve LLM performance in FL and other software engineering tasks.",
+      "tags": [
+        "cs.SE",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Order Matters! An Empirical Study on Large Language Models' Input Order Bias in Software Fault Localization",
+      "url": "https://arxiv.org/abs/2412.18750v4"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "9bc57950a795aee007ff888d",
+      "context_id": "a1f49c59f965dafd75f80e9e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 1.1667,
+      "source": "zenodo",
+      "source_context_sha256": "82774565d1e7ceddd39843353c503feda16309396ae1e362a59bd7d75b72c494",
+      "source_published": "2026-12-09",
+      "source_updated": "",
+      "summary": "&nbsp; ABSTRACT Pest management and its associated technologies and services, including those delivered via a variety of chemical spraying modes, integrated pest management (IPM) systems, and certified spray service delivery schemes, have increasingly been commercialized, and are being delivered increasingly via market, or cost-sharing arrangements rather than free public goods. As such, assessing farmers' willingness to pay for their provision of this service is a fundamental requirement for devising efficient subsidy, payment and delivery models. This paper reviews and organizes the methodology/literature on estimating farmers&rsquo; willingness to pay (WTP) for pest management technologies and services. This literature is organized according to three broad families of methods: (1) those drawing on stated preferences, comprising primarily open-ended; and bounded -single-bounded dichotomous choice (SBDC) and double-bounded dichotomous choice (DBDC) contingent valuation; and choice experiments; (2) revealed preference, or experimental auction-based methods, notably including the Becker-DeGroot-Marschak (BDM) auction; (3) hybrid methods that integrate both and may allow a partial overcoming of hypothetical bias. The paper also reviews the socioeconomic, institutional and behavioral determinants of WTP that have been identified across the various studies. Selected pest-focused case studies covering cotton, maize, vegetables, and livestock in Africa and Asia are compared to highlight how method choice may result in varying estimates of farmers' WTP. Methodological conclusions are made for future research on estimation of farmers' WTP for such interventions in smallholder farming systems and particularly for cases such as Nigeria, wherein services like certified spray provision and other bundled services are now coming to the attention of policymakers.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "APPROACHES TO ESTIMATING FARMERS' WILLINGNESS TO PAY FOR PEST MANAGEMENT TECHNOLOGIES AND SERVICES: EVIDENCE, DETERMINANTS, AND LESSONS FROM THE LITERATURE",
+      "url": "https://zenodo.org/records/25025970"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "4a90fec75dbf75aadcf4791a",
+      "context_id": "dc77cd08d7f172d5dd22eac1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "sat"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 1.125,
+      "source": "zenodo",
+      "source_context_sha256": "96fb9e9e4e4b21642d7edde42477f7c3ddab71ac24f59060f869ff13445444f0",
+      "source_published": "2026-12-09",
+      "source_updated": "",
+      "summary": "The diurnal cycle of land surface temperature (LST) reflects how the surface partitions available energy among sensible heat, latent heat and heat storage. Under comparable radiative forcing, water stress can limit transpiration and lead to anomalously high daytime surface temperatures. Therefore, warming rates provide a constraint on evapotranspiration estimates (Anderson et al., 2007), and diurnal temperature contrasts can indicate water stress (Jia et al., 2025). With meteorological measurements, hourly LST helps relate the timing of surface cooling to canopy conductance and carbon uptake (Xiao et al., 2021). Nevertheless, clouds obscure the surface in thermal infrared observations, and individual polar-orbiting satellites sample each location only a few times per day (Jia et al., 2024). Global Hourly All-sky Land Surface Temperature (GHA-LST) provides hourly estimates on a global grid at a nominal resolution of 5 km (Jia et al., 2023). The reconstruction combines clear-sky retrievals from four geostationary satellites in the Copernicus Land Monitoring Service (CLMS) archive (Freitas et al., 2013) with Terra and Aqua MODIS Collection 6.1 swath observations (Hulley and Hook, 2021a, 2021b). The record uses the 5 km CLMS archive for 2011&ndash;2017 and the 3 km archive from 2018. The product assimilates satellite retrievals into a temperature background to reconstruct clear-sky trajectories (Jia, Liang, and Wang, 2026). It accounts for cloud effects through a surface energy-balance correction (Jia et al., 2021, 2022) driven by hourly surface radiative fluxes from Clouds and the Earth&rsquo;s Radiant Energy System (CERES) (Rutan et al., 2015). Version 2.0 updates the satellite inputs and improves the data assimilation and cloud correction algorithms. The v2 root-mean-square error (RMSE) was 2.44 K under all-sky conditions, 2.26 K under clear skies and 2.40 K under clouds. On the paired samples, these values were 0.50, 0.51 and 0.26 K lower than v1, respectively (Figure 1). Hourly LST and meteorological data can be used to estimate diurnal changes in canopy conductance. These estimates help identify when stomata respond to water stress and provide a basis for studying how the timing of stomatal regulation relates to transpiration, carbon uptake and daily biological rhythms. Updates are planned approximately three months after observation, subject to upstream data availability. The full dataset is available at https://zenodo.org/records/7487284 .",
+      "tags": [
+        "Land surface temperature",
+        "Remote sensing",
+        "All-sky",
+        "Geostationary satellites",
+        "Diurnal temperature cycle",
+        "Water stress",
+        "Ecohydrology"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "GHA-LST v2: Global Hourly, 5 km, All-Sky Land Surface Temperature (2013 Q2)",
+      "url": "https://zenodo.org/records/25026603"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "4a90fec75dbf75aadcf4791a",
+      "context_id": "882e37060d7ae327e7b1baaa",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "sat"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 1.125,
+      "source": "zenodo",
+      "source_context_sha256": "21acadcc995ee5ed48308b1a320f6a40bc4b62f4f66b99a5389942b5bd05db28",
+      "source_published": "2026-12-09",
+      "source_updated": "",
+      "summary": "The diurnal cycle of land surface temperature (LST) reflects how the surface partitions available energy among sensible heat, latent heat and heat storage. Under comparable radiative forcing, water stress can limit transpiration and lead to anomalously high daytime surface temperatures. Therefore, warming rates provide a constraint on evapotranspiration estimates (Anderson et al., 2007), and diurnal temperature contrasts can indicate water stress (Jia et al., 2025). With meteorological measurements, hourly LST helps relate the timing of surface cooling to canopy conductance and carbon uptake (Xiao et al., 2021). Nevertheless, clouds obscure the surface in thermal infrared observations, and individual polar-orbiting satellites sample each location only a few times per day (Jia et al., 2024). Global Hourly All-sky Land Surface Temperature (GHA-LST) provides hourly estimates on a global grid at a nominal resolution of 5 km (Jia et al., 2023). The reconstruction combines clear-sky retrievals from four geostationary satellites in the Copernicus Land Monitoring Service (CLMS) archive (Freitas et al., 2013) with Terra and Aqua MODIS Collection 6.1 swath observations (Hulley and Hook, 2021a, 2021b). The record uses the 5 km CLMS archive for 2011&ndash;2017 and the 3 km archive from 2018. The product assimilates satellite retrievals into a temperature background to reconstruct clear-sky trajectories (Jia, Liang, and Wang, 2026). It accounts for cloud effects through a surface energy-balance correction (Jia et al., 2021, 2022) driven by hourly surface radiative fluxes from Clouds and the Earth&rsquo;s Radiant Energy System (CERES) (Rutan et al., 2015). Version 2.0 updates the satellite inputs and improves the data assimilation and cloud correction algorithms. The v2 root-mean-square error (RMSE) was 2.44 K under all-sky conditions, 2.26 K under clear skies and 2.40 K under clouds. On the paired samples, these values were 0.50, 0.51 and 0.26 K lower than v1, respectively (Figure 1). Hourly LST and meteorological data can be used to estimate diurnal changes in canopy conductance. These estimates help identify when stomata respond to water stress and provide a basis for studying how the timing of stomatal regulation relates to transpiration, carbon uptake and daily biological rhythms. Updates are planned approximately three months after observation, subject to upstream data availability. The full dataset is available at https://zenodo.org/records/7487284 .",
+      "tags": [
+        "Land surface temperature",
+        "Remote sensing",
+        "All-sky",
+        "Geostationary satellites",
+        "Diurnal temperature cycle",
+        "Water stress",
+        "Ecohydrology"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "GHA-LST v2: Global Hourly, 5 km, All-Sky Land Surface Temperature (2013 Q2)",
+      "url": "https://zenodo.org/records/25026603"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "cc458203b19a16b55bed5b5f",
+      "context_id": "81f64cd6bdd2db5e71acbf2e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "sat"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 1.125,
+      "source": "arxiv",
+      "source_context_sha256": "4bcb1ffb29cac7c779c8fc3075277d13a6a0164216a96e0f2286fb1ccd82118e",
+      "source_published": "2026-12-08T12:25:23Z",
+      "source_updated": "2026-12-08T12:25:23Z",
+      "summary": "This letter proposes a distributed multi-agent reinforcement learning framework for backhaul-aware user association in mmWave integrated access and backhaul (IAB) networks. Each UE operates as an independent Dueling DDQN agent, while a centralized reward computed at the donor BS coordinates learning under coupled access, backhaul, and mobility constraints. This distributed-centralized hybrid design enables low-overhead local decision making while preserving global constraint satisfaction. To improve training efficiency, a two-stage curriculum is introduced to guide agents from static to mobile environments, and transfer learning is employed to scale the framework to larger UE densities with minimal retraining. Simulation results are presented to verify the performance gain of the proposed scheme over conventional user association techniques.",
+      "tags": [
+        "eess.SY"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Multi-Agent DDDQN Framework for Robust User Association under Backhaul and Mobility Constraints in mmWave IAB Networks",
+      "url": "https://arxiv.org/abs/2612.13065v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "9608dc8b7d772d156b70edcf",
+      "context_id": "6388c91f1e017c3aab2b2c88",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "sat"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 1.125,
+      "source": "zenodo",
+      "source_context_sha256": "209c7cee8eff6c64e996d4eaa4401c91946535c45d0cd7a31ed94c630429f2a6",
+      "source_published": "2026-12-10",
+      "source_updated": "",
+      "summary": "The diurnal cycle of land surface temperature (LST) reflects how the surface partitions available energy among sensible heat, latent heat and heat storage. Under comparable radiative forcing, water stress can limit transpiration and lead to anomalously high daytime surface temperatures. Therefore, warming rates provide a constraint on evapotranspiration estimates (Anderson et al., 2007), and diurnal temperature contrasts can indicate water stress (Jia et al., 2025). With meteorological measurements, hourly LST helps relate the timing of surface cooling to canopy conductance and carbon uptake (Xiao et al., 2021). Nevertheless, clouds obscure the surface in thermal infrared observations, and individual polar-orbiting satellites sample each location only a few times per day (Jia et al., 2024). Global Hourly All-sky Land Surface Temperature (GHA-LST) provides hourly estimates on a global grid at a nominal resolution of 5 km (Jia et al., 2023). The reconstruction combines clear-sky retrievals from four geostationary satellites in the Copernicus Land Monitoring Service (CLMS) archive (Freitas et al., 2013) with Terra and Aqua MODIS Collection 6.1 swath observations (Hulley and Hook, 2021a, 2021b). The record uses the 5 km CLMS archive for 2011&ndash;2017 and the 3 km archive from 2018. The product assimilates satellite retrievals into a temperature background to reconstruct clear-sky trajectories (Jia, Liang, and Wang, 2026). It accounts for cloud effects through a surface energy-balance correction (Jia et al., 2021, 2022) driven by hourly surface radiative fluxes from Clouds and the Earth&rsquo;s Radiant Energy System (CERES) (Rutan et al., 2015). Version 2.0 updates the satellite inputs and improves the data assimilation and cloud correction algorithms. The v2 root-mean-square error (RMSE) was 2.44 K under all-sky conditions, 2.26 K under clear skies and 2.40 K under clouds. On the paired samples, these values were 0.50, 0.51 and 0.26 K lower than v1, respectively (Figure 1). Hourly LST and meteorological data can be used to estimate diurnal changes in canopy conductance. These estimates help identify when stomata respond to water stress and provide a basis for studying how the timing of stomatal regulation relates to transpiration, carbon uptake and daily biological rhythms. Updates are planned approximately three months after observation, subject to upstream data availability. The full dataset is available at https://zenodo.org/records/7487284 .",
+      "tags": [
+        "Land surface temperature",
+        "Remote sensing",
+        "All-sky",
+        "Geostationary satellites",
+        "Diurnal temperature cycle",
+        "Water stress",
+        "Ecohydrology"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "GHA-LST v2: Global Hourly, 5 km, All-Sky Land Surface Temperature (2013 Q3)",
+      "url": "https://zenodo.org/records/25026722"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "21b055471de3cf0434cd07bb",
+      "context_id": "59b0512c790dddcfc90516e3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "sat"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 1.125,
+      "source": "zenodo",
+      "source_context_sha256": "761bc2abd6537fd4f1d71d71a775eaf763c498cfa49ef12300a01bc00e0ce2ec",
+      "source_published": "2026-12-09",
+      "source_updated": "",
+      "summary": "The diurnal cycle of land surface temperature (LST) reflects how the surface partitions available energy among sensible heat, latent heat and heat storage. Under comparable radiative forcing, water stress can limit transpiration and lead to anomalously high daytime surface temperatures. Therefore, warming rates provide a constraint on evapotranspiration estimates (Anderson et al., 2007), and diurnal temperature contrasts can indicate water stress (Jia et al., 2025). With meteorological measurements, hourly LST helps relate the timing of surface cooling to canopy conductance and carbon uptake (Xiao et al., 2021). Nevertheless, clouds obscure the surface in thermal infrared observations, and individual polar-orbiting satellites sample each location only a few times per day (Jia et al., 2024). Global Hourly All-sky Land Surface Temperature (GHA-LST) provides hourly estimates on a global grid at a nominal resolution of 5 km (Jia et al., 2023). The reconstruction combines clear-sky retrievals from four geostationary satellites in the Copernicus Land Monitoring Service (CLMS) archive (Freitas et al., 2013) with Terra and Aqua MODIS Collection 6.1 swath observations (Hulley and Hook, 2021a, 2021b). The record uses the 5 km CLMS archive for 2011&ndash;2017 and the 3 km archive from 2018. The product assimilates satellite retrievals into a temperature background to reconstruct clear-sky trajectories (Jia, Liang, and Wang, 2026). It accounts for cloud effects through a surface energy-balance correction (Jia et al., 2021, 2022) driven by hourly surface radiative fluxes from Clouds and the Earth&rsquo;s Radiant Energy System (CERES) (Rutan et al., 2015). Version 2.0 updates the satellite inputs and improves the data assimilation and cloud correction algorithms. The v2 root-mean-square error (RMSE) was 2.44 K under all-sky conditions, 2.26 K under clear skies and 2.40 K under clouds. On the paired samples, these values were 0.50, 0.51 and 0.26 K lower than v1, respectively (Figure 1). Hourly LST and meteorological data can be used to estimate diurnal changes in canopy conductance. These estimates help identify when stomata respond to water stress and provide a basis for studying how the timing of stomatal regulation relates to transpiration, carbon uptake and daily biological rhythms. Updates are planned approximately three months after observation, subject to upstream data availability. The full dataset is available at https://zenodo.org/records/7487284 .",
+      "tags": [
+        "Land surface temperature",
+        "Remote sensing",
+        "All-sky",
+        "Geostationary satellites",
+        "Diurnal temperature cycle",
+        "Water stress",
+        "Ecohydrology"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "GHA-LST v2: Global Hourly, 5 km, All-Sky Land Surface Temperature (2013 Q1)",
+      "url": "https://zenodo.org/records/25026138"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "9608dc8b7d772d156b70edcf",
+      "context_id": "58d7d6026754f7db3bf9dfab",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "sat"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 1.125,
+      "source": "zenodo",
+      "source_context_sha256": "5f7381baaf6a4386e5de919bd6dd4f925805bf46a4bb877a7ac24db11b69af76",
+      "source_published": "2026-12-10",
+      "source_updated": "",
+      "summary": "The diurnal cycle of land surface temperature (LST) reflects how the surface partitions available energy among sensible heat, latent heat and heat storage. Under comparable radiative forcing, water stress can limit transpiration and lead to anomalously high daytime surface temperatures. Therefore, warming rates provide a constraint on evapotranspiration estimates (Anderson et al., 2007), and diurnal temperature contrasts can indicate water stress (Jia et al., 2025). With meteorological measurements, hourly LST helps relate the timing of surface cooling to canopy conductance and carbon uptake (Xiao et al., 2021). Nevertheless, clouds obscure the surface in thermal infrared observations, and individual polar-orbiting satellites sample each location only a few times per day (Jia et al., 2024). Global Hourly All-sky Land Surface Temperature (GHA-LST) provides hourly estimates on a global grid at a nominal resolution of 5 km (Jia et al., 2023). The reconstruction combines clear-sky retrievals from four geostationary satellites in the Copernicus Land Monitoring Service (CLMS) archive (Freitas et al., 2013) with Terra and Aqua MODIS Collection 6.1 swath observations (Hulley and Hook, 2021a, 2021b). The record uses the 5 km CLMS archive for 2011&ndash;2017 and the 3 km archive from 2018. The product assimilates satellite retrievals into a temperature background to reconstruct clear-sky trajectories (Jia, Liang, and Wang, 2026). It accounts for cloud effects through a surface energy-balance correction (Jia et al., 2021, 2022) driven by hourly surface radiative fluxes from Clouds and the Earth&rsquo;s Radiant Energy System (CERES) (Rutan et al., 2015). Version 2.0 updates the satellite inputs and improves the data assimilation and cloud correction algorithms. The v2 root-mean-square error (RMSE) was 2.44 K under all-sky conditions, 2.26 K under clear skies and 2.40 K under clouds. On the paired samples, these values were 0.50, 0.51 and 0.26 K lower than v1, respectively (Figure 1). Hourly LST and meteorological data can be used to estimate diurnal changes in canopy conductance. These estimates help identify when stomata respond to water stress and provide a basis for studying how the timing of stomatal regulation relates to transpiration, carbon uptake and daily biological rhythms. Updates are planned approximately three months after observation, subject to upstream data availability. The full dataset is available at https://zenodo.org/records/7487284 .",
+      "tags": [
+        "Land surface temperature",
+        "Remote sensing",
+        "All-sky",
+        "Geostationary satellites",
+        "Diurnal temperature cycle",
+        "Water stress",
+        "Ecohydrology"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "GHA-LST v2: Global Hourly, 5 km, All-Sky Land Surface Temperature (2013 Q3)",
+      "url": "https://zenodo.org/records/25026722"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "21b055471de3cf0434cd07bb",
+      "context_id": "4469979b0d0d03ce1d2877bd",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "sat"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 1.125,
+      "source": "zenodo",
+      "source_context_sha256": "31e3431e2e68310dcdc2eb6f4fbe0d356fdac9814ad3b894e70b2599129e0903",
+      "source_published": "2026-12-09",
+      "source_updated": "",
+      "summary": "The diurnal cycle of land surface temperature (LST) reflects how the surface partitions available energy among sensible heat, latent heat and heat storage. Under comparable radiative forcing, water stress can limit transpiration and lead to anomalously high daytime surface temperatures. Therefore, warming rates provide a constraint on evapotranspiration estimates (Anderson et al., 2007), and diurnal temperature contrasts can indicate water stress (Jia et al., 2025). With meteorological measurements, hourly LST helps relate the timing of surface cooling to canopy conductance and carbon uptake (Xiao et al., 2021). Nevertheless, clouds obscure the surface in thermal infrared observations, and individual polar-orbiting satellites sample each location only a few times per day (Jia et al., 2024). Global Hourly All-sky Land Surface Temperature (GHA-LST) provides hourly estimates on a global grid at a nominal resolution of 5 km (Jia et al., 2023). The reconstruction combines clear-sky retrievals from four geostationary satellites in the Copernicus Land Monitoring Service (CLMS) archive (Freitas et al., 2013) with Terra and Aqua MODIS Collection 6.1 swath observations (Hulley and Hook, 2021a, 2021b). The record uses the 5 km CLMS archive for 2011&ndash;2017 and the 3 km archive from 2018. The product assimilates satellite retrievals into a temperature background to reconstruct clear-sky trajectories (Jia, Liang, and Wang, 2026). It accounts for cloud effects through a surface energy-balance correction (Jia et al., 2021, 2022) driven by hourly surface radiative fluxes from Clouds and the Earth&rsquo;s Radiant Energy System (CERES) (Rutan et al., 2015). Version 2.0 updates the satellite inputs and improves the data assimilation and cloud correction algorithms. The v2 root-mean-square error (RMSE) was 2.44 K under all-sky conditions, 2.26 K under clear skies and 2.40 K under clouds. On the paired samples, these values were 0.50, 0.51 and 0.26 K lower than v1, respectively (Figure 1). Hourly LST and meteorological data can be used to estimate diurnal changes in canopy conductance. These estimates help identify when stomata respond to water stress and provide a basis for studying how the timing of stomatal regulation relates to transpiration, carbon uptake and daily biological rhythms. Updates are planned approximately three months after observation, subject to upstream data availability. The full dataset is available at https://zenodo.org/records/7487284 .",
+      "tags": [
+        "Land surface temperature",
+        "Remote sensing",
+        "All-sky",
+        "Geostationary satellites",
+        "Diurnal temperature cycle",
+        "Water stress",
+        "Ecohydrology"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "GHA-LST v2: Global Hourly, 5 km, All-Sky Land Surface Temperature (2013 Q1)",
+      "url": "https://zenodo.org/records/25026138"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "cc458203b19a16b55bed5b5f",
+      "context_id": "22444b5e5640ec2e784c53e2",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "sat"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 1.125,
+      "source": "arxiv",
+      "source_context_sha256": "8cfecf5191c4a4e846123dbc23ed88c1b01ec1810644f3d8a13760a83f09fa2d",
+      "source_published": "2026-12-08T12:25:23Z",
+      "source_updated": "2026-12-08T12:25:23Z",
+      "summary": "This letter proposes a distributed multi-agent reinforcement learning framework for backhaul-aware user association in mmWave integrated access and backhaul (IAB) networks. Each UE operates as an independent Dueling DDQN agent, while a centralized reward computed at the donor BS coordinates learning under coupled access, backhaul, and mobility constraints. This distributed-centralized hybrid design enables low-overhead local decision making while preserving global constraint satisfaction. To improve training efficiency, a two-stage curriculum is introduced to guide agents from static to mobile environments, and transfer learning is employed to scale the framework to larger UE densities with minimal retraining. Simulation results are presented to verify the performance gain of the proposed scheme over conventional user association techniques.",
+      "tags": [
+        "eess.SY"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Multi-Agent DDDQN Framework for Robust User Association under Backhaul and Mobility Constraints in mmWave IAB Networks",
+      "url": "https://arxiv.org/abs/2612.13065v1"
+    }
+  ],
+  "schema": "janus.beetle.repo_memory_batch.v1",
+  "selection": "BALANCED_LENS_ROLLING_TOP",
+  "snapshot_cap": 48,
+  "snapshot_items_total": 47,
+  "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan"
+}
