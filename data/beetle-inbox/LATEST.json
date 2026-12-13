@@ -1,9 +1,47 @@
 {
-  "batch_id": "87ee7733b0418dda715d",
+  "batch_id": "c6f60cedc453ec9fe8c1",
   "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
   "fragment_count": 1,
   "fragment_index": 1,
   "items": [
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "5e845ca4018dec8634e47487",
+      "context_id": "62a297b0d88eacbf8db9f2d9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "3362e1580ad615566975e39a2029673a790795f08e006ee26f74c79bcffc5431",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "An irreducible simultaneous Parikh transformation need not separate ordinary ME classes. A ten-letter counterexample gives both a short explicit path and exact minimality, resolving the conjecture at its smallest possible scale. On the ordered alphabet a&lt;b&lt;c, ordinary ME equivalence is generated in any context by E1: ac↔ca, and E2: \\(\\alpha b x b\\alpha\\leftrightarrow b\\alpha x\\alpha b\\), where α∈{a,c} and x uses only α,b. In the simultaneous convention, reducibility of a (2·2) step means a decomposition into two (2·1) steps; it is distinct from irreducibility defined through shortest paths in Salomaa's larger rewrite graph. The length-10 words \\(w=\\mathtt{cbbaacbcab}\\) and \\(v=\\mathtt{bcabaccbba}\\) are related by an irreducible simultaneous \\((2\\cdot2)\\) transformation, but they are ME-equivalent. This disproves the proposed separation between irreducible simultaneous transformations and ordinary ME equivalence. Length 10 is the smallest possible counterexample, and the shortest ME path between this pair has ten steps. The simultaneous transformation exchanges the four disjoint adjacent pairs beginning at positions \\(1,3,7,9\\). The two paired operations change the \\(abc\\) count by \\(-2,+2\\), so their combined action preserves the matrix. A reduction to two separate matrix-preserving paired steps is impossible: eight changed positions force precisely these supports, and each relevant interior contains the third letter. Nevertheless the following legal ME path exists: \\[\\begin{aligned} \\mathtt{cbbaacbcab}&amp;\\to\\mathtt{cbbacabcab}\\to\\mathtt{cbbcaabcab}\\to\\mathtt{bccbaabcab}\\\\ &amp;\\to\\mathtt{bccabbacab}\\to\\mathtt{bcacbbacab}\\to\\mathtt{bcacbbcaab}\\\\ &amp;\\to\\mathtt{bcabccbaab}\\to\\mathtt{bcabccabba}\\to\\mathtt{bcabcacbba}\\to\\mathtt{bcabaccbba}. \\end{aligned}\\] It contains six adjacent \\(ac\\) swaps and four ordinary paired swaps with empty interiors. Four disjoint adjacent pairs require at least eight positions. The exact finite enumeration leaves 4 ordered candidates at length 8 and 44 at length 9 after necessary matrix and two-step-reducibility filters; exact ME reachability excludes all of them. Breadth-first distance is 10 for the displayed pair. These two minimality assertions use the exhaustive finite certificate, while the negative answer and arbitrary-context extension already follow from the explicit proof and path. Arbitrary identical left and right contexts preserve this counterexample and its legal path; shortestness is asserted only for the displayed pair and the global minimum counterexample length. Ordinary ME equivalence allows a single adjacent \\(ac\\) swap. It is therefore distinct from strong elementary equivalence, where every step is a paired swap. Teh–Atanasiu Theorem 5.6 already excludes replacement using only paired E2 transformations. The counterexample exploits the additional E1 moves admitted by ordinary ME equivalence and therefore does not contradict that theorem. This addresses Teh–Atanasiu Conjecture 6.1: are irreducible simultaneous (2·2) transformations never ME-equivalent? .",
+      "tags": [
+        "Parikh matrices",
+        "ME equivalence",
+        "counterexample",
+        "simultaneous transformations",
+        "minimality"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "A shortest irreducible double transformation within an ME class",
+      "url": "https://zenodo.org/records/25141337"
+    },
     {
       "base_direction_id": "formal_proof_verification",
       "candidate_id": "999c51f44cbef53e7479a110",
@@ -81,6 +119,44 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
+      "candidate_id": "9a2c1e53e4da719c67ee0224",
+      "context_id": "0385ed120d3b7ca36f1d8812",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "29217da1d85c5d8755802554d69f22f09eb1396a197c2f7feb4d2d383ec14bdb",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "The published power-graph reconstruction routine has mixed behaviour on inputs outside its promise: some non-power graphs are reconstructed, while others are not. This answers Cameron's March 2026 question under \"Reconstructing directions\" . Reconstruction means that the returned digraph has the supplied undirected graph as its shadow; it does not require a group realising that digraph. For every \\(n\\ge3\\), the routine of Bubboloni–Pinzauti, Algorithms 1, 3 and 4 succeeds on the star \\(K_{1,n-1}\\). Each leaf is a singleton closed-neighbourhood class, and the algorithm outputs exactly the arcs from leaves to the universal centre. A star is a finite-group power graph precisely when its order is a power of two: every nonidentity group element must be an involution, so the group is elementary Abelian. Thus every other star order supplies a successful non-power input, beginning with \\(P_3\\). In contrast, for \\[ \\Gamma_n=K_2\\vee\\overline{K_{n-2}},\\qquad n\\ge5, \\] there are exactly two universal vertices. The routine selects its generalised-quaternion branch. If \\(n\\) is not a power of two, that group does not exist. If \\(n=2^k\\ge8\\), the quaternion power graph contains adjacent non-universal inverse elements, whereas the non-universal part of \\(\\Gamma_n\\) is independent. Hence the returned shadow is wrong in every remaining case. These inputs are themselves non-power graphs. The behaviour can also depend on traversal order. For the cone \\(K_1\\vee P_4\\), label the path vertices \\(a,b,d,e\\) in path order. Traversals \\((a,b,d,e)\\) and \\((a,d,b,e)\\) yield respectively a nontransitive and a transitive orientation, both with the correct shadow. Each path edge points from its earlier to its later vertex, and every path vertex points to the cone vertex. The two outputs cannot be isomorphic. The statements use the intended, type-correct partition update in Algorithm 4: adjoining a block \\(C\\) means taking the union with \\(\\{C\\}\\), not with the elements of \\(C\\). The separate within-block accumulator issue is immaterial to the singleton-block witnesses. The pseudocode is in the arXiv supplement, not a journal appendix. No new recognition test is inserted into the algorithm, and its correctness on genuine power graphs is unaffected.",
+      "tags": [
+        "power graph",
+        "graph reconstruction",
+        "promise problem",
+        "directed graph",
+        "counterexample"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Power-graph reconstruction outside its input promise",
+      "url": "https://zenodo.org/records/25141341"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
       "candidate_id": "b8101b762cc1e8caee97afb3",
       "context_id": "dd202b3b26b6ebc854c4e29c",
       "delivery_preview_only": true,
@@ -116,6 +192,86 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "Changing the Randić exponent in the matching gap: When the complete bipartite extremum survives",
       "url": "https://zenodo.org/records/25122420"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "de081e1901939645212b6b3f",
+      "context_id": "7f98bed95280580ab73fae5a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2917,
+      "source": "zenodo",
+      "source_context_sha256": "78e08fdc0e7bf60841d7e2d58ccc25060c3e55687d42768ed59621c616cbc463",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "Code, data, and protocol for: Saxena JN. *Cost-Effectiveness of Kidney Failure Risk Equation&ndash;Guided Versus eGFR-Based Nephrology Referral in US Adults With Chronic Kidney Disease: A Microsimulation Study* (manuscript submitted, 2026). ## What the model does An expected-value, individual-level microsimulation with annual cycles to age 100 follows 2,131 NHANES 2011&ndash;2023 adults with eGFR 15&ndash;59 mL/min/1.73 m&sup2; and a measured urine albumin-to-creatinine ratio (12.2 million US adults, survey-weighted). Six nephrology referral strategies are compared: 1. eGFR below 30 2. 5-year Kidney Failure Risk Equation (KFRE) 3% or more 3. KFRE 5% or more 4. KFRE 10% or more 5. eGFR below 30 or KFRE 5% or more 6. current practice (US referral rates by KFRE band) In the base case, referral changes only dialysis planning (unplanned \"crash\" starts and early dialysis mortality). The effect of referral on ACE inhibitor/ARB and SGLT2 inhibitor uptake is a threshold and scenario analysis. Perspective: US health care sector; lifetime; 2025 US$; 3% discounting.",
+      "tags": [
+        "chronic kidney disease; Kidney Failure Risk Equation; nephrology referral; cost-effectiveness; micro"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "KFRE-guided versus eGFR-based nephrology referral in US adults with CKD: model code, data and protocol (v1.0.0)",
+      "url": "https://zenodo.org/records/25141318"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "d014398f92d4d52153595c09",
+      "context_id": "c4bcddef1d93b3de4f7d0c2f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "limitation",
+        "verification"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 2.9167,
+      "source": "zenodo",
+      "source_context_sha256": "174d7e33219779fab4bd9add7cc1ea35f962fb299e4b8b28b446dc98329cec31",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "This record supports the revised study entitled &ldquo;Measurement-Architecture Effects on Transmission-Line Fault Classification under High Ground Resistance: A Group-Separated Evaluation&rdquo;. The study evaluates six phase-to-phase and double-line-to-ground fault classes (AB, BC, AC, ABG, BCG and ACG) on a simulated 154-kV, 100-km transmission line. The original dataset comprises 34,560 base scenarios. The primary physical-group and ground-resistance partition yields 12,960 eligible development scenarios and 5,184 eligible reserved-test scenarios. The revised evaluation distinguishes the original two-section topology from a common topology with a fixed intermediate measurement point. It examines four measurement architectures: SendOnly: sending-end measurements. SendRecv: sending-end and receiving-end measurements. FixedMid: terminal measurements and a fixed intermediate measurement at 50 km. AllPoints: terminal measurements and a fault-dependent intermediate measurement, serving as a measurement-rich reference rather than a strict performance upper bound. The evaluation includes direct six-class classifier comparisons, nominal and disturbed tests, previously unused signal-to-noise ratios, harmonic-only controls, threshold sensitivity and alternative nominal physical-group partitions. The simulations and classification procedures use MATLAB/Simulink R2016b, with additional Python-based numerical checks and figure preparation. The study is simulation-based and does not establish field or real-time protection performance. Version 2.0 extends the original study deposited as version 1.0 ( https://doi.org/10.5281/zenodo.21888729 ). This release includes the original reproducibility package, additional experimental results, trained classification models, simulation models, feature datasets, MATLAB source code, Python-based numerical verification scripts, and supporting table and figure data. The accompanying README and CHANGELOG files describe the package contents, reproduction instructions, methodological changes, and limitations.",
+      "tags": [
+        "transmission-line fault classification",
+        "measurement architecture",
+        "ground resistance",
+        "symmetrical components",
+        "support vector machine",
+        "random forest",
+        "fixed midpoint measurement",
+        "measurement disturbances",
+        "additive white Gaussian noise",
+        "channel timing offsets",
+        "group-separated validation",
+        "MATLAB/Simulink"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Dataset and Reproducibility Package for Measurement-Architecture Effects on Transmission-Line Fault Classification under High Ground Resistance: A Group-Separated Evaluation",
+      "url": "https://zenodo.org/records/25139605"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -224,6 +380,47 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
+      "candidate_id": "b8707252fa1d224b3077987b",
+      "context_id": "91fd5e6f027f208d990c2f78",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias",
+        "rup"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 2.2917,
+      "source": "zenodo",
+      "source_context_sha256": "a46c72bf972a8e1dd0c46f854661460f8362ce9b800e03b9773bfe2b6765667b",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "Individuals evaluating their own work outputs, consumption choices, or aesthetic objects frequently suffer from self-endowment bias, halo effects, and sensory immersion, rendering critical flaw detection difficult without external feedback. Meanwhile, formal preference-elicitation methods (e.g., incentivized Becker&ndash;DeGroot&ndash;Marschak auctions or Best&ndash;Worst Scaling) impose excessive procedural friction for rapid everyday self-correction. Extending Mental Pricing Metacognition (MPM) and its bidirectional cost-constraint framework (MPM 2.0), this methodological note systematically proposes and contrasts two price-stress heuristics designed to rupture subjective illusions and induce analytical scrutiny within seconds: (1) The Benchmark-Doubling Method , tailored for evaluators capable of baseline MPM valuation or requiring precision refinement of critical deliverables, which pairs an honest baseline valuation with a doubled counterfactual target to activate prefactual thinking and marginal deficit attribution; and (2) The Tenfold Bargaining Critique Method , a zero-training heuristic for general users that bypasses baseline estimation entirely, captures an existing sticker price or default market reference price, and simulates a seller raising it tenfold&mdash;leveraging everyday bargaining instincts to trigger reason-based rejection and price&ndash;quality expectancy violation. This paper explicitly distinguishes the proposed buyer-side defect-finding and de-enchantment mechanism from supply-side \"10x offer expansion\" exercises in business literature. For high-arousal or highly immersive targets, we further introduce domain-rationalized carrier translations and a personally painful yet gender-neutral everyday financial/commitment escalation protocol to force a state shift from passive sensory absorption to active multidimensional evaluation. A practical workplace micro-case, ethical boundaries, scale-mismatch constraints, and a falsifiable experimental comparison design are presented.",
+      "tags": [
+        "Mental Pricing Metacognition",
+        "Pain of Paying",
+        "Benchmark Doubling",
+        "Tenfold Critique",
+        "Prefactual Thinking",
+        "Reason-Based Rejection",
+        "Expectancy Violation"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Dual-Path Price Stress Testing for Debiasing Self-Evaluation Filters: Benchmark Doubling and Tenfold Bargaining Critique in Mental Pricing Metacognition",
+      "url": "https://zenodo.org/records/25140575"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
       "candidate_id": "55335b241d1389574bd28e12",
       "context_id": "ecac9b5a38e33e49291a5807",
       "delivery_preview_only": true,
@@ -261,180 +458,6 @@
     {
       "base_direction_id": "formal_proof_verification",
       "candidate_id": "e914b4e59ebee84a2c42077b",
-      "context_id": "1832a2b32f4bad5a3cb3e445",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "verification"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 1.5,
-      "source": "arxiv",
-      "source_context_sha256": "f2587d3ce699a70bee5e9d263faaa152775bb35de9f212a53401e7b3fb4fbc38",
-      "source_published": "2026-12-08T16:06:55Z",
-      "source_updated": "2026-12-08T16:06:55Z",
-      "summary": "Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Moises using all 50 recordings from the MUSDB18-HQ test set in a two-stem vocals/accompaniment setting. Both services processed identical, unmodified mixtures, and their outputs were evaluated using SI-SDR, SI-SIR, SI-SAR, BSS Eval v4, global SDR, spectral distances, and CLAP-based Fréchet Audio Distance (FAD). Statistical comparisons employed paired Wilcoxon signed-rank tests with Holm correction and bootstrap confidence intervals. NeuralSound achieved higher scores on most objective metrics, with median paired SI-SDR improvements of 0.51 dB for vocals (95% CI: [0.31, 0.67]; 39/50 tracks) and 0.96 dB for accompaniment (95% CI: [0.70, 1.31]; 43/50 tracks). BSS Eval SDR and CLAP-FAD also favoured NeuralSound on both stems. However, A-weighted mel-spectral distance and residual levels during vocal-free passages showed no significant differences, while Moises performed better on individual tracks by up to 6.4 dB in vocal SI-SDR. Overall, NeuralSound demonstrated a modest but consistent objective advantage under the tested conditions, although perceptual superiority remains unverified. Disclosure: this comparison was conducted by NeuralSound, which has a commercial interest in the results; independent verification is encouraged.",
-      "tags": [
-        "cs.AI",
-        "cs.SD"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
-      "url": "https://arxiv.org/abs/2612.13797v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "48a3d49cc76bd46aee16db61",
-      "context_id": "0e25ef7efc3386d7e59d41a8",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "verification"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 1.5,
-      "source": "arxiv",
-      "source_context_sha256": "39cf0a551adee7e68884464d96a094d22bfab7259d6073d15caac0614dc787b0",
-      "source_published": "2026-12-07T06:52:50Z",
-      "source_updated": "2026-12-07T06:52:50Z",
-      "summary": "AI-generated music can imitate the vocal identity of real singers, raising a question beyond DeepFake detection: who is AI singing as? We study this problem as real-synthetic singer verification and identify a substantial identity gap: pretrained speaker-verification models that perform well on real singing can fail severely on synthetic vocals. To study this gap, we develop TIMBRETRACE, which adapts pretrained speaker-verification models using mixed real-synthetic supervision. Our analysis shows that pretrained models can retain source-singer characteristics even when converted vocals are perceived as the intended target singer, while post-training shifts representations toward the target singer and improves real-synthetic verification. We evaluate how these gains transfer to Zero-day AI Songs. These results highlight the real-synthetic singer identity gap as a challenge for singer verification and show that real-synthetic supervision can markedly reduce it.",
-      "tags": [
-        "cs.SD",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Who Is AI Singing As? Singer-Timbre Misuse Detection in AI Music",
-      "url": "https://arxiv.org/abs/2612.10455v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "d63ca1428d5d93625daa2a63",
-      "context_id": "bee9d6d8009ea010ba15e633",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "limitation"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 1.4167,
-      "source": "zenodo",
-      "source_context_sha256": "6fad32681b58deb1f183d4c370bf9a6f4e31335f9ddf977cd3704e5e30cbaa79",
-      "source_published": "2026-12-12",
-      "source_updated": "",
-      "summary": "The EduMaster Challenge Online Quiz is a web-based learning and assessment platform developed to make knowledge evaluation more interactive, accessible, and engaging. The system enables learners to practise questions across academic and technical subjects through a structured quiz interface. Its core quiz workflow includes question presentation, answer selection, navigation, countdown timing, automatic submission on time expiry, score calculation, and result display. The project is intended to support self-assessment and placement preparation by bringing quiz practice together with learning-support features such as interview-oriented questions, flashcards, and structured notes. A leaderboard provides a competitive element by allowing participants to compare performance. The implementation described in the project report uses HTML for page structure, CSS for presentation, and JavaScript for client-side interaction and quiz logic. The system is evaluated through functional test cases covering login, quiz selection, answer capture, navigation, submission, timer expiry, unanswered questions, leaderboard updates, and repeated attempts. The reported tests indicate that the principal quiz operations work as expected. The paper presents the motivation, design, implementation approach, evaluation, current limitations, and possible extensions of EduMaster.",
-      "tags": [
-        "Online Quiz, Interactive Learning, Knowledge Assessment, JavaScript, Performance Evaluation, Intervi"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "EDUMASTER CHALLENGE: AN INTERACTIVE PLATFORM FOR LEARNING AND KNOWLEDGE ASSESSMENT",
-      "url": "https://zenodo.org/records/25128902"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "8794da6e5f2d76d5e41391bc",
-      "context_id": "9e0333e9a2c7c25adfc9687d",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "limitation"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 1.4167,
-      "source": "zenodo",
-      "source_context_sha256": "f21cf0f4c73116cd0e29afc8b1bdd179ffd77b19d3767f46c257fa670da5410d",
-      "source_published": "2026-12-12",
-      "source_updated": "",
-      "summary": "This version presents one consolidated manuscript: From Context to Plasticity: A Three-Timescale Architecture for Persistent Memory and Recursive Online Learning. It combines the architecture paper, full notation, experiment plan, and safety and limitations material in one document. The work is a conceptual research proposal; it reports no experimental measurements and makes no claims of AGI, consciousness, human-level cognition, biological equivalence, or open-ended recursive self-improvement. The text distinguishes established components from the proposed synthesis and cites the related literature in the manuscript. The unfinished Functional Replay working draft and unrelated quantum and thermodynamics papers are not included in this consolidated manuscript. Earlier public files remain in Version 26.",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "From Context to Plasticity: A Three-Timescale Architecture for Persistent Memory and Recursive Online Learning",
-      "url": "https://zenodo.org/records/25128490"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "2a48010106ee71e46372284f",
-      "context_id": "e3fff6e8f602c29046d30011",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "drat"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 1.1667,
-      "source": "zenodo",
-      "source_context_sha256": "d353f783747af924927096f5bb3f6068eb8f969800c64474d67987bebb85a985",
-      "source_published": "2026-12-12",
-      "source_updated": "",
-      "summary": "Spatial smoothing uses samples at indices \\(K+S\\subseteq\\{0,\\ldots,J\\}\\), where \\(K\\) is the local index set and \\(S\\) the shift set. For ESPRIT the paired rows are \\(R=\\{k:k,k+1\\in K\\}\\). With \\(V_U=(z_j^u)_{u\\in U,j}\\), compare designs using \\[ Q(K,S)=\\sigma_n(V_R)\\sqrt{\\lambda_{\\min}(V_S^*V_S/|S|)}. \\] The division by \\(|S|\\) keeps the sample budget comparable. For two frequencies separated by \\(\\theta&gt;0\\) with \\(J\\theta\\le\\pi\\), the optimal free-count design at shift span \\(b\\) uses equal weights at the two endpoints and a contiguous \\(K\\). With no cap on local rows and no minimum shift count, the optimal value is zero for \\(J&lt;3\\). For \\(J\\ge3\\), maximising over \\(1\\le b\\le J-2\\) gives the square root of the largest value \\[ \\bigl(J-b-|\\textstyle\\sum_{r=0}^{J-b-1}e^{ir\\theta}|\\bigr)\\bigl(1-\\cos(b\\theta/2)\\bigr). \\] The right factor follows from the convex hull of the short arc. A design with 22 shifts, \\(K=\\{0,\\ldots,600\\}\\) and \\(S=\\{0,\\ldots,10\\}\\cup\\{390,\\ldots,400\\}\\), strictly beats every design with both sets contiguous on the same raw aperture \\(0,\\ldots,1001\\) for sufficiently small positive \\(\\theta\\). The quadratic expansion of the exponential mean makes the near-collision gain proportional to shift variance. For independent proper complex Gaussian raw noise entries with zero mean and common variance \\(\\sigma^2\\), and nonnegative weights with \\(\\sum_s w_s=1\\), the recycled noise covariance fluctuations depend on \\(\\sum_s w_s^2\\). The design comparison is a normalised signal conditioning result. Wang, §9.2(4) . For fixed contiguous blocks, let \\(z_j=e^{i\\theta_j}\\), \\(D_L=(L^{-1}\\sum_{\\ell=0}^{L-1} z_i^\\ell\\bar z_j^\\ell)_{ij}\\), \\(W=R_a\\circ D_L\\), and \\(U=\\operatorname{diag}(z_j^{-(m-1)})\\), with \\(J=m+L-2\\). The forward–backward matrix is \\((W+U\\bar W U^*)/2\\). Prescribe powers \\(p_j=(R_a)_{jj}&gt;0\\) and \\(R_a\\succeq\\lambda I\\), \\(0\\le\\lambda\\le\\min_j p_j\\). With \\(E=\\operatorname{diag}(\\sqrt{p_j-\\lambda})\\), the same worst-case least eigenvalue holds for forward and forward–backward averaging, \\[ \\lambda+\\lambda_{\\min}(E D_LE). \\] The single source \\(R_*=\\lambda I+vv^*\\), \\(v_j=e^{-iJ\\theta_j/2}\\sqrt{p_j-\\lambda}\\), attains both values simultaneously for every split of the same aperture. For \\(\\lambda&gt;0\\) it requires enough snapshots for full-rank empirical covariance, \\(T\\ge n\\). For coherent sources, the sharp all-phase rank threshold is \\(L\\ge n\\), while favourable and almost-everywhere phases require only \\(2L\\ge n\\). Assign phases \\(0,\\pi/2\\) to two groups of at most \\(L\\) frequencies in the centred representation so averaging removes cross-group coherences. Taking the left-row budget \\(m-1\\ge n\\) as well, the sharp thresholds for the number of used spatial sites \\(J+1=m+L-1\\) are \\(2n\\) and \\(n+\\lceil n/2\\rceil\\), respectively. This site count is \\(M_{\\rm src}\\) in Wang's convention, in which the array acquires \\(M_{\\rm src}+1\\) sites. Earlier forward–backward work established the qualitative rank recovery; the common covariance witness gives a sharp comparison for the prescribed powers and floor. Wang, §9.2(3) · Pillai–Kwon · Choi .",
-      "tags": [
-        "ESPRIT",
-        "spatial smoothing",
-        "array geometry",
-        "forward–backward averaging",
-        "Vandermonde matrices"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Normalized geometry gains and forward--backward phase limits in ESPRIT spatial smoothing",
-      "url": "https://zenodo.org/records/25128974"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "e914b4e59ebee84a2c42077b",
       "context_id": "e98ef8c313c508d27196eca7",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
@@ -468,6 +491,81 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
       "url": "https://arxiv.org/abs/2612.13797v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "b8707252fa1d224b3077987b",
+      "context_id": "a6aeb73693f77687a197bd85",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "rup"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.8333,
+      "source": "zenodo",
+      "source_context_sha256": "107e5b8ab7835ef9d3fdaea07821d83374de6caf28e4d86586f2431dfb196755",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "Individuals evaluating their own work outputs, consumption choices, or aesthetic objects frequently suffer from self-endowment bias, halo effects, and sensory immersion, rendering critical flaw detection difficult without external feedback. Meanwhile, formal preference-elicitation methods (e.g., incentivized Becker&ndash;DeGroot&ndash;Marschak auctions or Best&ndash;Worst Scaling) impose excessive procedural friction for rapid everyday self-correction. Extending Mental Pricing Metacognition (MPM) and its bidirectional cost-constraint framework (MPM 2.0), this methodological note systematically proposes and contrasts two price-stress heuristics designed to rupture subjective illusions and induce analytical scrutiny within seconds: (1) The Benchmark-Doubling Method , tailored for evaluators capable of baseline MPM valuation or requiring precision refinement of critical deliverables, which pairs an honest baseline valuation with a doubled counterfactual target to activate prefactual thinking and marginal deficit attribution; and (2) The Tenfold Bargaining Critique Method , a zero-training heuristic for general users that bypasses baseline estimation entirely, captures an existing sticker price or default market reference price, and simulates a seller raising it tenfold&mdash;leveraging everyday bargaining instincts to trigger reason-based rejection and price&ndash;quality expectancy violation. This paper explicitly distinguishes the proposed buyer-side defect-finding and de-enchantment mechanism from supply-side \"10x offer expansion\" exercises in business literature. For high-arousal or highly immersive targets, we further introduce domain-rationalized carrier translations and a personally painful yet gender-neutral everyday financial/commitment escalation protocol to force a state shift from passive sensory absorption to active multidimensional evaluation. A practical workplace micro-case, ethical boundaries, scale-mismatch constraints, and a falsifiable experimental comparison design are presented.",
+      "tags": [
+        "Mental Pricing Metacognition",
+        "Pain of Paying",
+        "Benchmark Doubling",
+        "Tenfold Critique",
+        "Prefactual Thinking",
+        "Reason-Based Rejection",
+        "Expectancy Violation"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Dual-Path Price Stress Testing for Debiasing Self-Evaluation Filters: Benchmark Doubling and Tenfold Bargaining Critique in Mental Pricing Metacognition",
+      "url": "https://zenodo.org/records/25140575"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "f01efc764150a027e22be752",
+      "context_id": "e023ffd408ba97f3ec0496a5",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.8333,
+      "source": "zenodo",
+      "source_context_sha256": "d3bd1666d35715c2d4821d4aebc1661e2493b12a91c50d2e0b2c98daaff65f14",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "This research replication package accompanies the manuscript entitled &ldquo;Digital Access, Labour Productivity Catch-up and Structural Transformation: Policy Evidence from Japan and Thailand&rdquo; , prepared for submission to Japan and the World Economy (Elsevier). The study investigates the relationship between digital access, labour productivity catch-up and structural transformation in Japan and Thailand using secondary data from the World Bank&rsquo;s World Development Indicators (WDI) and the Economic Transformation Database (ETD). The analytical framework integrates comparative growth accounting, sectoral shift&ndash;share decomposition, exploratory econometric modelling, rolling-origin forecasting, bootstrap simulations and conditional economic policy scenarios. The empirical findings indicate that Thailand&rsquo;s labour productivity relative to Japan increased from 27.47% in 2000 to 45.08% in 2025. Cross-source sectoral decomposition for 2000&ndash;2018 reveals substantially larger within-sector productivity contributions in Thailand, whereas Japan&rsquo;s midpoint labour reallocation contribution remains sensitive to sectoral aggregation. Changes in internet use are not statistically significant at the 5% level across the reported main regression specifications. Historical-growth forecasts reduce mean absolute error by 13.72% relative to a constant-ratio benchmark. Conditional policy scenarios suggest that Thailand&rsquo;s labour productivity could reach between 42.89% and 53.66% of Japan&rsquo;s productivity level by 2030 under alternative growth assumptions. The study also reports 1,200,000 bootstrap simulation paths to examine forecasting uncertainty and sensitivity. Contents of the replication package: Original and processed secondary research data Sectoral productivity and shift&ndash;share decomposition results Econometric estimates and robustness diagnostics ARIMA, exponential smoothing and benchmark forecasting results Bootstrap simulation results and conditional policy scenarios Python computational code Publication-quality figures in PNG format Supplementary research materials README documentation, file mapping and SHA-256 checksums The package is designed to promote research transparency, computational reproducibility, open science and evidence-informed economic policymaking. It provides supporting materials for researchers, policymakers and academic institutions interested in digital transformation, human capital development, labour productivity and structural economic change in Asia. The reported accounting contributions, exploratory statistical associations and conditional forecasts should not be interpreted as identified causal policy effects. The redistribution and reuse of third-party source data remain subject to the original data providers&rsquo; applicable terms and conditions. Authors: Kwanruetai Boonyasana Faculty of Business Administration, Rajamangala University of Technology Phra Nakhon, Thailand. Suppanunta Romprasert (Corresponding Author) Faculty of Economics, Srinakharinwirot University, Thailand. Keywords: Digital access; Labour productivity; Productivity catch-up; Structural transformation; Digital economy; Economic policy; Shift&ndash;share decomposition; Econometric modelling; Forecasting; Japan; Thailand; Open science; Reproducibility. JEL Classification: O33, O47, J24, O53, C53.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Digital Access, Labour Productivity Catch-up and Structural Transformation: Policy Evidence from Japan and Thailand — Research Data, Computational Code and Replication Package",
+      "url": "https://zenodo.org/records/25140813"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -701,6 +799,50 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
+      "candidate_id": "362c41437c330a86f1966f30",
+      "context_id": "d1e5b2d411a418a8ed50c9c4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "calibration",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.9167,
+      "source": "zenodo",
+      "source_context_sha256": "384249d75d2b5f30afd76d1a378ad9a6e7140514ff2811c7f91dadf9beb79f01",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "Replication code, data and result files for the article 'GLS Point-Optimal Unit Root Tests in Finite Samples: Why Level Shifts Matter' (submitted for publication) and its Supplementary Material. The package reproduces the paper one section at a time, with eight section scripts: replicate_sec_2_3.py, replicate_sec_4.py, replicate_sec_5.py and replicate_sec_6.py for Sections 2-6 of the article, replicate_sup_S1.py, replicate_sup_S2.py, replicate_sup_S3.py and replicate_sup_S4.py for Sections S1-S4 of the supplement, and replicate_all.py, which runs every step of the eight once. By default (the quick mode, about 25 minutes for every section) a script recomputes the exact results and the small simulations, compares them with the result files in reference/ (byte for byte, or within the tolerance each step states, 1e-9 relative for most files), runs the first replications of most long simulations with their seeds and compares them with small reference files, draws from what it recomputes the figures among its steps (the article prints two; replicate_all.py draws both) and compares their data with reference/; the scripts of Section 6 and Section S4 of the supplement, and replicate_all.py, render Table 4 and the other tables of the application from reference/. With --full --yes it regenerates every simulation of the section from the recorded seeds and compares it with reference/; without --yes it prints the plan and the estimated time (about 18.3 hours for every section at 8 worker processes) and runs nothing. The code is in mlb/: the Numba-compiled kernel (GLS detrending with level shifts, the M statistics P_T, MZ_t, MZ_alpha, MSB and MPT, the MAIC lag), the exact power envelope in finite samples and its limit, one module per computation, and a Python port of the robust level-shift tests of Harvey, Leybourne and Taylor (2010) and Carrion-i-Silvestre and Gadea (2023). mlb/lb_tests.py computes P_T and the other M statistics on any series with known break dates, and python -m model_lb applies MZ_t and P_T under Model LB to a user's own series and prints one row of Table 4. requirements.txt lists the exact library versions that computed the results (Python 3.12). The data are derived from public sources (BIS exchange rates, World Bank consumer prices, crisis years from the Jordà-Schularick-Taylor Macrohistory Database, which is not redistributed); inputs/DATA_TERMS.md gives their sources and terms. Version 4.0.0 reproduces this paper; the earlier versions in the archive, 1.0.1 to 2.0.1, do not. The concept DOI 10.5281/zenodo.21229773 resolves to the latest version.",
+      "tags": [
+        "unit root tests",
+        "level shifts",
+        "point-optimal tests",
+        "GLS detrending",
+        "finite-sample calibration",
+        "power envelope",
+        "real exchange rates",
+        "purchasing power parity",
+        "half-life",
+        "Monte Carlo"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Replication package: GLS Point-Optimal Unit Root Tests in Finite Samples: Why Level Shifts Matter",
+      "url": "https://zenodo.org/records/25140952"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
       "candidate_id": "4fbaa134f2529b2ebcd1b5ea",
       "context_id": "190dd1021e8b6a99a93b6499",
       "delivery_preview_only": true,
@@ -731,6 +873,242 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "CWatM_CN: Simulated Daily River Discharge at Gauges, Calibration Workflows, and Spatial Data for Mainland China",
       "url": "https://zenodo.org/records/25092350"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "cc8d685464714e54800f06c9",
+      "context_id": "99712b12fed960a8da26271c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "calibration"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "zenodo",
+      "source_context_sha256": "fc61373b630e0b19712d7cdd3cbe4bfbe113a346fa9fa907f292db9531513c97",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "This deposit accompanies the manuscript \"A provenance-first architecture for clinical acoustic voice analysis\" (PhonaLab platform). It contains the provenance and adjudication evidence behind the reference-value audit reported in the paper, and nothing else &mdash; no source code, implementation details, patient data, or audio. Contents: &nbsp;citation-register-public.yaml &mdash; the citation register: one entry per user-facing reference value (measure &times; threshold role &times; language) with its source, source pipeline (software, version, settings, speech task, language), measure kind, compatibility class, baseline citation status, disposition, and a short adjudication note. The header defines the fields, the compatibility rule, and the classes. audit-public.csv &mdash; the same register as a table (71 rows; the 23 rows with in_baseline and rendered both true are the audited baseline population). audit-summary.txt &mdash; counts derived from the register (baseline population by class, disposition, source status, and citation status; currently displayed values by class and measure kind). README.md &mdash; manifest mapping each file to its place in the manuscript, plus notes and license. Baseline release audited: 2026-07-17. The PVQD recordings referenced by the internal calibrations are not redistributed here; they are identified by their public file identifiers.",
+      "tags": [
+        "acoustic voice analysis",
+        "voice quality",
+        "clinical software",
+        "provenance",
+        "reference values"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Reference-value provenance audit and citation register for PhonaLab, a clinical acoustic voice analysis platform",
+      "url": "https://zenodo.org/records/25140448"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "d014398f92d4d52153595c09",
+      "context_id": "4d6dbf035434a2dc6b7127c7",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "verification"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "zenodo",
+      "source_context_sha256": "0bf28cf16dab75b6a64873336c7f7dbead3deaf3ece6d7a9927a42af29945ff6",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "This record supports the revised study entitled &ldquo;Measurement-Architecture Effects on Transmission-Line Fault Classification under High Ground Resistance: A Group-Separated Evaluation&rdquo;. The study evaluates six phase-to-phase and double-line-to-ground fault classes (AB, BC, AC, ABG, BCG and ACG) on a simulated 154-kV, 100-km transmission line. The original dataset comprises 34,560 base scenarios. The primary physical-group and ground-resistance partition yields 12,960 eligible development scenarios and 5,184 eligible reserved-test scenarios. The revised evaluation distinguishes the original two-section topology from a common topology with a fixed intermediate measurement point. It examines four measurement architectures: SendOnly: sending-end measurements. SendRecv: sending-end and receiving-end measurements. FixedMid: terminal measurements and a fixed intermediate measurement at 50 km. AllPoints: terminal measurements and a fault-dependent intermediate measurement, serving as a measurement-rich reference rather than a strict performance upper bound. The evaluation includes direct six-class classifier comparisons, nominal and disturbed tests, previously unused signal-to-noise ratios, harmonic-only controls, threshold sensitivity and alternative nominal physical-group partitions. The simulations and classification procedures use MATLAB/Simulink R2016b, with additional Python-based numerical checks and figure preparation. The study is simulation-based and does not establish field or real-time protection performance. Version 2.0 extends the original study deposited as version 1.0 ( https://doi.org/10.5281/zenodo.21888729 ). This release includes the original reproducibility package, additional experimental results, trained classification models, simulation models, feature datasets, MATLAB source code, Python-based numerical verification scripts, and supporting table and figure data. The accompanying README and CHANGELOG files describe the package contents, reproduction instructions, methodological changes, and limitations.",
+      "tags": [
+        "transmission-line fault classification",
+        "measurement architecture",
+        "ground resistance",
+        "symmetrical components",
+        "support vector machine",
+        "random forest",
+        "fixed midpoint measurement",
+        "measurement disturbances",
+        "additive white Gaussian noise",
+        "channel timing offsets",
+        "group-separated validation",
+        "MATLAB/Simulink"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Dataset and Reproducibility Package for Measurement-Architecture Effects on Transmission-Line Fault Classification under High Ground Resistance: A Group-Separated Evaluation",
+      "url": "https://zenodo.org/records/25139605"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "188666607cfaa21d807427a6",
+      "context_id": "2773c80217149d539df68318",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "verification"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "zenodo",
+      "source_context_sha256": "3c2a11bb5b93442fd115ab62b8f178f80726d91299ea9a67f5fd4c3002aa431b",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "How much energy can the vacuum recover when a fixed set of magnetic plaquettes is removed and all electric terms are retained? For the three-dimensional open SU(3) Wilson Hamiltonian at unit weights with kinetic term &minus;&delta;&sup2;&Delta;, we prove a volume-uniform bound on the decrease in ground energy. For N &ge; 771 and 0 &lt; &delta; &le; 2⁻&sup2;⁵⁶, the decrease is strictly less than 1.72 &times; 10⁻⁹ (&delta; / 2⁻&sup2;⁵⁶)^(1/4). The removed plaquettes may be any subset whose vertices fit in a cube of 49 sites per side, including placements at an open wall. A noncommutative filling preserves the prescribed boundary links. A variational comparison in the defective ground state preserves the full exterior marginal. Nesting the comparison regions gives a finite contradiction if the energy decrease reaches the proposed bound. In a fixed pinned two-plaquette problem B&prime;, a signed two-path estimate excludes a positive reverse response with a strict margin greater than 3 &times; 10⁻⁴. The general mixed-chord problem and a uniform spectral gap remain open. The paper specifies the boundary transports, weak gluing across seams, and orientations in the two-face test. It includes a second large-box proof by finite differences. The accompanying archive contains finite data, code and 32 real-algebra checks with one negative control. These checks cover selected implications of the analysis. They do not constitute a full formal verification or external peer review.",
+      "tags": [
+        "SU(3) Wilson Hamiltonian",
+        "lattice gauge theory",
+        "local defect",
+        "boundary extension",
+        "ground-state energy",
+        "variational comparison",
+        "Spectral Chaos"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "The energy cost of a local defect in open SU(3) Wilson lattices - A volume-uniform bound and a two-plaquette application",
+      "url": "https://zenodo.org/records/25140853"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "bf9a61aae9c9109811546af1",
+      "context_id": "64a743ec40c81470ff64fbef",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication",
+        "sat"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.5833,
+      "source": "zenodo",
+      "source_context_sha256": "9c7fe85a882dddefeab362de39d8860d343b50caa16bf57716cb19f85fb97323",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "This dataset and accompanying reproducibility materials support the research article titled &ldquo;Perceived clarity of teachers&rsquo; explanations of AI rules and concealment of out-of-school AI use among high school students.&rdquo; The study examines how high school students&rsquo; perceptions of teachers&rsquo; explanations of artificial intelligence (AI) rules, school policy strictness, and experienced restrictions are associated with the frequency of intentional concealment of out-of-school AI use. Data were collected in February 2026 through a cross-sectional survey administered to students in Grades 10&ndash;12 at a public school in Florida, United States. The survey yielded 83 completed responses, including 69 students who reported using AI outside school. The latter group constituted the analytical sample for examining concealment behavior. The dataset captures students&rsquo; perceptions of institutional AI policies, teacher communication, frequency and purposes of AI use, perceived educational benefits, concerns about cheating accusations, self-reported responsible AI use, and intentional concealment of AI use from teachers. The accompanying analytical materials document descriptive statistics, Spearman rank correlations, Mann&ndash;Whitney U tests, proportional-odds logistic regression, bootstrap confidence intervals, and sensitivity analyses. The repository supports research transparency, methodological reproducibility, and further scholarly investigation into AI governance, academic integrity, student disclosure behavior, and AI literacy in secondary education. 3. Repository contents The repository includes the following materials. Aggregate survey datasets in CSV format. A variable codebook documenting measurement scales and coding procedures. Python scripts for data preparation and statistical analysis. Statistical outputs and estimated model parameters. Bootstrap and sensitivity analysis results. Figure reproduction scripts. Software dependencies and reproducibility instructions. File integrity checksums. 4. Ethical considerations and data confidentiality The original study received approval from the Florida State University Institutional Review Board. Student participation was voluntary, and electronic assent was obtained. To protect participant confidentiality, the publicly accessible materials exclude individual-level responses, identifying information, geographical coordinates, network addresses, timestamps, and verbatim open-ended responses. The participating school&rsquo;s identity has also been withheld. The aggregate data support reproduction of descriptive findings and group comparisons. Complete replication of individual-level statistical models requires access to the restricted analytical dataset, subject to applicable institutional and ethical approvals.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "High School Students' Perceptions of AI Rules and Concealment of Out-of-School AI Use: Survey Data and Reproducibility Materials",
+      "url": "https://zenodo.org/records/25140797"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "dfc17a491cd93b745c948f4a",
+      "context_id": "27b5711cbd36c874165ddee3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "sat"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.4167,
+      "source": "zenodo",
+      "source_context_sha256": "031243dbfafa5cfe8aa7bf00e3b0a40075231c4a6c0c266beb9e225095d0c90f",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "Finding any quota that minimises a designated voter's Shapley–Shubik power is NP-hard, even when the algorithm need not report the minimum power itself. A voter's index is its probability of being pivotal in a uniformly random voter ordering, with a coalition winning once its total weight reaches the quota. The result uses positive integer weights encoded in binary, allows every integer quota from one to the total weight, and makes the designated voter strictly the second heaviest. It answers the search question in Zick–Skopalik–Elkind, §§4.2 and 6 . The distinction from earlier optimality-recognition hardness is essential: the reduction must decode every possible optimum, including arbitrary tie choices. We give a polynomial-time, one-call reduction from PARTITION that does precisely this. A padded family of small-voter offsets has two controlled \\(k\\)-subset counts, \\[ h(t+2)=1,\\qquad h(t)=0\\ \\text{for a NO instance},\\qquad h(t)\\ge2\\ \\text{for a YES instance}. \\] Two heavy voters convert the designated voter's scaled pivot probability, throughout the relevant quota region, into \\[ F(x)+F(y),\\qquad x+y=D, \\] where \\[ F(v)=\\sum_{\\substack{I\\subseteq[m]\\\\w(I)\\le v}} \\binom{m+1}{|I|+1}^{-1}. \\] Here \\(h(z)\\) counts labelled \\(k\\)-subsets of the padded offsets with sum \\(z\\). Put \\(B=10t\\), let small voter \\(i\\) have weight \\(B-z_i\\), and let \\(U\\) be their total weight. The designated and heavier weights are \\(w=U+1\\) and \\(H=w+U-D-1\\), with \\(D=2kB-2t-3\\). For quota \\(w&lt;q\\le H+U\\), the two cuts are \\(x=q-H-1\\) and \\(y=U+w-q\\). The formula above scales the pivot probability by the total voter count \\(m+2\\), and \\(w(I)\\) is the total weight of a small-voter subset. A guard offset and polynomial padding strictly exclude every quota except two central deficit classes. Their objective difference is a positive common factor times \\[ 1-h(t). \\] It is therefore strictly positive on NO instances and strictly negative on YES instances. From a returned quota \\(q\\), the value \\(\\min\\{kB-(q-H-1),\\,kB-(U+w-q)\\}\\) equals \\(t\\) on NO instances and \\(t+1\\) on YES instances; the reduction never evaluates the returned power or asks the optimiser to break ties in a prescribed way. A polynomial-time exact quota finder would consequently imply \\(P=NP\\). By efficiency of the Shapley–Shubik index, maximising the combined power of all other voters is the same optimisation and is hard as well. These are equivalent consequences of one reduction. The theorem makes no claim of strong NP-hardness, hardness for unary weights, or hardness of approximation; existing pseudopolynomial counting methods are compatible with the result.",
+      "tags": [
+        "Shapley–Shubik index",
+        "weighted voting games",
+        "quota optimisation",
+        "search complexity",
+        "NP-hardness"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Finding a quota of least Shapley–Shubik power is NP-hard",
+      "url": "https://zenodo.org/records/25141351"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "5e845ca4018dec8634e47487",
+      "context_id": "cb73b71a4fbbc444a7a661a5",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "86772fd1afc0519fedbd9dec287617297e018e8a05bdb2941a40ce4d0e80d462",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "An irreducible simultaneous Parikh transformation need not separate ordinary ME classes. A ten-letter counterexample gives both a short explicit path and exact minimality, resolving the conjecture at its smallest possible scale. On the ordered alphabet a&lt;b&lt;c, ordinary ME equivalence is generated in any context by E1: ac↔ca, and E2: \\(\\alpha b x b\\alpha\\leftrightarrow b\\alpha x\\alpha b\\), where α∈{a,c} and x uses only α,b. In the simultaneous convention, reducibility of a (2·2) step means a decomposition into two (2·1) steps; it is distinct from irreducibility defined through shortest paths in Salomaa's larger rewrite graph. The length-10 words \\(w=\\mathtt{cbbaacbcab}\\) and \\(v=\\mathtt{bcabaccbba}\\) are related by an irreducible simultaneous \\((2\\cdot2)\\) transformation, but they are ME-equivalent. This disproves the proposed separation between irreducible simultaneous transformations and ordinary ME equivalence. Length 10 is the smallest possible counterexample, and the shortest ME path between this pair has ten steps. The simultaneous transformation exchanges the four disjoint adjacent pairs beginning at positions \\(1,3,7,9\\). The two paired operations change the \\(abc\\) count by \\(-2,+2\\), so their combined action preserves the matrix. A reduction to two separate matrix-preserving paired steps is impossible: eight changed positions force precisely these supports, and each relevant interior contains the third letter. Nevertheless the following legal ME path exists: \\[\\begin{aligned} \\mathtt{cbbaacbcab}&amp;\\to\\mathtt{cbbacabcab}\\to\\mathtt{cbbcaabcab}\\to\\mathtt{bccbaabcab}\\\\ &amp;\\to\\mathtt{bccabbacab}\\to\\mathtt{bcacbbacab}\\to\\mathtt{bcacbbcaab}\\\\ &amp;\\to\\mathtt{bcabccbaab}\\to\\mathtt{bcabccabba}\\to\\mathtt{bcabcacbba}\\to\\mathtt{bcabaccbba}. \\end{aligned}\\] It contains six adjacent \\(ac\\) swaps and four ordinary paired swaps with empty interiors. Four disjoint adjacent pairs require at least eight positions. The exact finite enumeration leaves 4 ordered candidates at length 8 and 44 at length 9 after necessary matrix and two-step-reducibility filters; exact ME reachability excludes all of them. Breadth-first distance is 10 for the displayed pair. These two minimality assertions use the exhaustive finite certificate, while the negative answer and arbitrary-context extension already follow from the explicit proof and path. Arbitrary identical left and right contexts preserve this counterexample and its legal path; shortestness is asserted only for the displayed pair and the global minimum counterexample length. Ordinary ME equivalence allows a single adjacent \\(ac\\) swap. It is therefore distinct from strong elementary equivalence, where every step is a paired swap. Teh–Atanasiu Theorem 5.6 already excludes replacement using only paired E2 transformations. The counterexample exploits the additional E1 moves admitted by ordinary ME equivalence and therefore does not contradict that theorem. This addresses Teh–Atanasiu Conjecture 6.1: are irreducible simultaneous (2·2) transformations never ME-equivalent? .",
+      "tags": [
+        "Parikh matrices",
+        "ME equivalence",
+        "counterexample",
+        "simultaneous transformations",
+        "minimality"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "A shortest irreducible double transformation within an ME class",
+      "url": "https://zenodo.org/records/25141337"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -806,6 +1184,44 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "A counterexample in dimension 13 to the Conway–Guy all-core two-replacement height conjecture",
       "url": "https://zenodo.org/records/25122259"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "9a2c1e53e4da719c67ee0224",
+      "context_id": "3278e91594ce4200c88d1c6f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "38007537f653b7fb0cac9daf95f76c443795f496c6f6f807fc95cb37734d9fec",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "The published power-graph reconstruction routine has mixed behaviour on inputs outside its promise: some non-power graphs are reconstructed, while others are not. This answers Cameron's March 2026 question under \"Reconstructing directions\" . Reconstruction means that the returned digraph has the supplied undirected graph as its shadow; it does not require a group realising that digraph. For every \\(n\\ge3\\), the routine of Bubboloni–Pinzauti, Algorithms 1, 3 and 4 succeeds on the star \\(K_{1,n-1}\\). Each leaf is a singleton closed-neighbourhood class, and the algorithm outputs exactly the arcs from leaves to the universal centre. A star is a finite-group power graph precisely when its order is a power of two: every nonidentity group element must be an involution, so the group is elementary Abelian. Thus every other star order supplies a successful non-power input, beginning with \\(P_3\\). In contrast, for \\[ \\Gamma_n=K_2\\vee\\overline{K_{n-2}},\\qquad n\\ge5, \\] there are exactly two universal vertices. The routine selects its generalised-quaternion branch. If \\(n\\) is not a power of two, that group does not exist. If \\(n=2^k\\ge8\\), the quaternion power graph contains adjacent non-universal inverse elements, whereas the non-universal part of \\(\\Gamma_n\\) is independent. Hence the returned shadow is wrong in every remaining case. These inputs are themselves non-power graphs. The behaviour can also depend on traversal order. For the cone \\(K_1\\vee P_4\\), label the path vertices \\(a,b,d,e\\) in path order. Traversals \\((a,b,d,e)\\) and \\((a,d,b,e)\\) yield respectively a nontransitive and a transitive orientation, both with the correct shadow. Each path edge points from its earlier to its later vertex, and every path vertex points to the cone vertex. The two outputs cannot be isomorphic. The statements use the intended, type-correct partition update in Algorithm 4: adjoining a block \\(C\\) means taking the union with \\(\\{C\\}\\), not with the elements of \\(C\\). The separate within-block accumulator issue is immaterial to the singleton-block witnesses. The pseudocode is in the arXiv supplement, not a journal appendix. No new recognition test is inserted into the algorithm, and its correctness on genuine power graphs is unaffected.",
+      "tags": [
+        "power graph",
+        "graph reconstruction",
+        "promise problem",
+        "directed graph",
+        "counterexample"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Power-graph reconstruction outside its input promise",
+      "url": "https://zenodo.org/records/25141341"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -936,6 +1352,38 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "Replication archive for: Supply preferences and productive electricity use constraints among micro and small enterprises in Bihar, India",
       "url": "https://zenodo.org/records/25122643"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "eb27854e1e6c737b55ce4c66",
+      "context_id": "cefca0f67fec71908063656d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "zenodo",
+      "source_context_sha256": "4573b8a83475f0a99c18726d42d1c960217626eb4a7a6803b4f22ae4b6da348f",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "Anonymised for double-anonymised peer review. This archive holds the analysis code, configuration, unit tests and aggregate result tables behind the article's tables and figures. The survey microdata (GLSS 6, GLSS 7 and AHIES from the Ghana Statistical Service; Ghana DHS 2022 from the DHS Program) are not included, because their licences do not permit redistribution. README.md explains what to download and which script produces each result. Code: MIT licence.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Replication code and aggregate results for \"Who gets missed? Auditing budget-constrained targeting systems for fairness, drift and mitigation\"",
+      "url": "https://zenodo.org/records/25140851"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -1158,6 +1606,38 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
+      "candidate_id": "eb1092a387b1deaf94b9213f",
+      "context_id": "7d30c280982b352bb4d7c3db",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "zenodo",
+      "source_context_sha256": "fa7d03c54698082f2262994b314d3a5cf243b3c3a06cad4861586906f7e6d863",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "This repository contains the analysis code, aggregate results, and reproducibility materials accompanying the manuscript &ldquo;Incident stroke and subsequent self-rated hearing: longitudinal evidence from the US HRS with replication in the Chinese CHARLS cohort.&rdquo; Version 2.0.0 accompanies the revised manuscript submitted to BMC Public Health. It includes participant allocation, wave-specific stroke ascertainment, analytic sample construction, primary and secondary outcome analyses, sensitivity and diagnostic analyses, participant-level bootstrap procedures, and scripts and aggregate source data for the main and supplementary tables and figures. The original reconciled STRICT definition is retained for the primary HRS analysis, with alternative ascertainment and covariate definitions examined in sensitivity analyses. The revised CHARLS analysis uses stroke information available through each interval endpoint, together with revised eligibility and covariate coding. Historical estimates are documented separately. The original HRS primary analysis was independently reconstructed from authorized source files. Reproduction instructions, source-data versions, software requirements, and remaining dependencies on locally constructed analytic objects for some earlier analyses are documented in the archive. Participant-level HRS and CHARLS data are not included or redistributed. Researchers must obtain the required source data directly from the respective cohort data portals and comply with the applicable data-use agreements. Author-created analysis code is licensed under the MIT License. Reuse of other materials is subject to the applicable rights and data-use terms.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Reproducibility materials for \"Incident stroke and subsequent self-rated hearing: replicated longitudinal evidence from the US HRS and Chinese CHARLS cohorts\"",
+      "url": "https://zenodo.org/records/25141125"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
       "candidate_id": "c10c5a867ac3a07159badd53",
       "context_id": "4f700bd3186b972b14576aeb",
       "delivery_preview_only": true,
@@ -1291,430 +1771,6 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "Replication archive: Energy access for marginalized communities: Evidence from rural North India, 2015–2018",
       "url": "https://zenodo.org/records/25122624"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "13cf8bbb6edd5ba3fe28eada",
-      "context_id": "11185910b3f13141083a43a6",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "replication"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "zenodo",
-      "source_context_sha256": "33ca812d9bd5843d6823b592d3f230cafa4c85deda3d9186710b45547ed9a8ee",
-      "source_published": "2026-12-12",
-      "source_updated": "",
-      "summary": "Replication archive for Pelz, Rogelj and Riahi (2023), Evaluating equity in European climate change mitigation pathways for the EU Scientific Advisory Board on Climate Change , IIASA report, pure.iiasa.ac.at/18830 . Version 1.2 is the audited and updated archive: REPLICATION.md lists the changes identified, and README.md gives the run steps and the script-to-output map. It replaces the full SSP Database file of earlier versions with a 21 KB extract of the variables the code uses. Source repository: https://github.com/setupelz/repl_2023_euequity (earlier versions: github.com/iiasa/EUEquityReport_Replication ). Summary: https://setupelz.com/work/eu-sab-equity.html .",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Replication archive: Evaluating equity in European climate change mitigation pathways for the EU Scientific Advisory Board on Climate Change",
-      "url": "https://zenodo.org/records/25122650"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "6f096e390ec548ffc31d3143",
-      "context_id": "af32fe24eaf70775dd0c3fa0",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.375,
-      "source": "zenodo",
-      "source_context_sha256": "085b5cef5fc4af9879c82a03f625731f77458e925d95b9e98c8d44302521828c",
-      "source_published": "2023-09-01",
-      "source_updated": "",
-      "summary": "Hydrogen is called to be one of the main energy vectors in future energy systems, especially for energy storage, where this carrier presents some interesting features. Its application in microgrids might help to improve economic, environmental and reliability indicators, providing greater storage capacity than other technologies, like batteries. Following this idea, this paper develops a robust energy management methodology for isolated microgrids considering hydrogen storage and demand response initiatives. The new proposal is raised as a nested max-min optimization framework. To reduce the original problem to a tractable single-level one, a master-slave scheme is developed by which binary variables can be fixed and thus the inner problem can be reduced to its equivalent Karush-Kuhn-Tucker conditions. Then, the overall optimization paradigm is solved in an iterative fashion used the Constraint-and-Column Generation Algorithm. The resulting tool is applied to a benchmark isolated microgrid, thus validating it for industry applications. Moreover, different relevant results are analysed in-depth. Thus, the role of hydrogen storage and demand response initiatives is discussed, concluding that flexible demand has a more notable impact on monetary savings than hydrogen storage, reducing the total cost by 6 % with respect to the base case. Some intrinsic issues are also identified. For example, it is observed that flexible consumers are more frequently called when the hydrogen chain is enabled, which may provoke undesirable effects like response fatigue.",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Robust energy management in isolated microgrids with hydrogen storage and demand response",
-      "url": "https://zenodo.org/records/25122208"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "6763181750926de2a7d663df",
-      "context_id": "6a8bb4f64c7a92b05ef9f0e3",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.375,
-      "source": "zenodo",
-      "source_context_sha256": "9e59307dcff456b16ac209b8a7d4816c3521a56c4aac3df779489f37128c8d73",
-      "source_published": "2026-12-12",
-      "source_updated": "",
-      "summary": "دەتوانیت لە ناو&nbsp; ن This archive provides the reproducible code, input tables, and benchmark outputs accompanying the manuscript \"Cross-city transfer does not improve covariate-only prediction of withheld Sentinel-5P tropospheric NO₂ retrievals in three Iraqi city windows.\" Contents: Google Earth Engine (GEE) export script for daily TROPOMI Level-3 NO₂ columns and 27 meteorological, land-surface, and retrieval-context covariates (2019&ndash;2025) Python analysis, modeling, and figure-generation scripts (LightGBM, random forest, ridge regression, grouped cross-validation, support flag, and split-conformal intervals) Run manifest recording package versions and random seed (20261203) 5 &times; 5 km cell grids and TROPOMI granule/processor-version manifests for the Basra, Erbil, and Baghdad 60 &times; 60 km windows Daily cell tables and complete benchmark result tables (including Supplementary Tables S1&ndash;S3) What's new in v2.0.0: Updated title and framing to reflect withheld-retrieval prediction across three Iraqi city windows Added TROPOMI processor-version manifests, cell grids, daily cell tables, and updated supplementary result tables",
-      "tags": [
-        "TROPOMI, Sentinel-5P, Nitrogen dioxide, Gap filling, Transfer learning, Spatial cross-validation, Co"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Code, data, and benchmark outputs for: Cross-city transfer does not improve covariate-only prediction of withheld Sentinel-5P tropospheric NO₂ retrievals in three Iraqi city windows",
-      "url": "https://zenodo.org/records/25128429"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "07589343c3046291e527ce19",
-      "context_id": "0b806c92d1cc48e359c9e5a7",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.375,
-      "source": "arxiv",
-      "source_context_sha256": "eb6e6210184a286f258d9dc054bd716b922a1f2658db99557c1966fc0a9df4f0",
-      "source_published": "2026-12-10T13:10:00Z",
-      "source_updated": "2026-12-10T13:10:00Z",
-      "summary": "Reconstructing accurate, watertight 3D geometry from sparse multi-view observations is essential across robotics, autonomous systems, and mixed reality. Conventional pipelines face persistent trade-offs: discrete volumetric grids and extracted meshes introduce spatial aliasing, high memory overhead, and discretization artifacts that perforate thin structures or seal fine openings; neural implicit and learned depth-fusion methods require per-scene optimization or opaque network weights with limited analytical guarantees; and classical rational splines or uniform basis functions can oscillate across sharp depth discontinuities. We present NeuSOGA2.5D, a training-free, zero-ground-truth neuro-symbolic framework that reconstructs a closed-form, C2-continuous, pure piecewise-polynomial 3D implicit solid from calibrated 2.5D views. Supporting direct 2.5D inputs and multi-view RGB captures lifted into tight canonical Euclidean orthographic frames. Without GT masks, the front-end extracts depth-domain outer contours and nested holes via non-shrinking Taubin fairing, while the symbolic core builds 2D area implicit polygon splines paired with overshoot-free C1 tensor-product Partial Shape-Preserving Spline (PSPS) depth surfaces (harmonic slopes, compatible twist) and depth halfspaces. NeuSOGA2.5D builds the solid in 0.22s and ray-marches unseen views in 0.31s/view. On all eight NeRF-Synthetic scenes (3 views,zero-GT), it achieves 86.6% Novel Silhouette IoU (+7.4% over TSDF) and 0.0605 Z-MAE; on real-world fox and 3D GT benchmarks, canonical orthographic encoding reaches 93.04% IoU, cutting 3D Chamfer Distance by 26.3% and normal roughness by 14.5% over perspective encoding.",
-      "tags": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "NeuSOGA2.5D: Multi-View Neuro-Symbolic Implicit Geometric Abstraction",
-      "url": "https://arxiv.org/abs/2612.16721v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "64b56c27462bb6aeeaa93587",
-      "context_id": "08df77eafb872b27504fdd5e",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.375,
-      "source": "zenodo",
-      "source_context_sha256": "93f09d9272f9dc696bdf4985c931c559bad1278399a315040505aea0ce9bc180",
-      "source_published": "2026-12-12",
-      "source_updated": "",
-      "summary": "This repository contains the source code and input data supporting the article &ldquo;Reactor modularity, operating reserve and nuclear desalination in island grids: The case of Gran Canaria&rdquo; by Jos&eacute; Rub&eacute;n P&eacute;rez-Dom&iacute;nguez, Eduardo Calzada, Eva Arenas and Jos&eacute; Ignacio Linares (Comillas Pontifical University, Spain). The Python model evaluates the interaction between small modular reactor (SMR) configurations, operating reserve requirements and reverse osmosis desalination in the isolated power system of Gran Canaria. It includes hourly energy balances, techno-economic assessments, comparison with the IAEA DEEP 5.1 benchmark, Monte Carlo uncertainty analysis, and sensitivity analyses of the cost of capital and real price escalation. The repository provides the scripts, input datasets, configuration files and documentation required to reproduce the tables and figures of the manuscript. Installation and execution instructions are provided in README.md. All results can be regenerated by running python run_all.py . The source code is released under the MIT license. Third-party input datasets retain the terms of use of their original providers, as documented in README.md. This work was carried out within the Rafael Mari&ntilde;o Chair in New Energy Technologies and the Repsol Foundation Chair in Energy Transition at Comillas Pontifical University.",
-      "tags": [
-        "Nuclear desalination",
-        "Reverse osmosis",
-        "Small modular reactor",
-        "Island grid",
-        "Operating reserve",
-        "Gran Canaria"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Reactor modularity, operating reserve and nuclear desalination in island grids: The case of Gran Canaria",
-      "url": "https://zenodo.org/records/21508184"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "b8101b762cc1e8caee97afb3",
-      "context_id": "0276cbd0d486e46d57a3d086",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.375,
-      "source": "zenodo",
-      "source_context_sha256": "49bed39c0e36c9665ffaacd5531ae5d6a5a00884b961f39f64594276b2422d31",
-      "source_published": "2026-12-12",
-      "source_updated": "",
-      "summary": "For finite simple \\(n\\)-vertex graphs with \\(n\\ge4\\), allowing isolated vertices, define \\(R_\\alpha(G)=\\sum_{uv\\in E}(d_ud_v)^\\alpha\\) and let \\(\\nu(G)\\) be the matching number. Liu–Nan–O–Zheng, §4, item 6 asks how their matching-gap extremum changes with real \\(\\alpha\\). Put \\[ F_\\alpha(n)=\\max_G(R_\\alpha-\\nu),\\qquad B_\\alpha(n)=\\max_{0\\le s\\le\\lfloor n/2\\rfloor}\\big([s(n-s)]^{1+\\alpha}-s\\big), \\] where \\(s=0\\) is the empty graph's value zero by definition. Equality \\(F_\\alpha(n)=B_\\alpha(n)\\) at every order \\(n\\ge4\\) holds exactly for \\(\\alpha\\le-1\\) or \\(\\alpha=-1/2\\). The original classification of all extremizers as the source's proportional bipartite family survives only at \\(\\alpha=-1/2\\). Every order admits at least one proportional extremizer exactly at \\(\\alpha=-1,-1/2\\). Proportionality here uses no isolated vertices and the same part-degree ratio in all components. If the benchmark excludes \\(s=0\\), the numerical equality set is \\(\\{-1,-1/2\\}\\). At \\(\\alpha=-1\\), each nonisolated vertex independently choosing a uniform neighbor produces a matching of mutual choices whose expected size is \\(R_{-1}\\). Equality means star forests plus isolated vertices. Below \\(-1\\), it means disjoint edges plus isolated vertices. In either case the maximum is zero. For \\(-1&lt;\\alpha&lt;-1/2\\), let \\(p=1+\\alpha\\in(0,1/2)\\). The complete bipartite benchmark is \\(O(n^{p/(1-p)})=o(n)\\), while \\(\\lfloor n/3\\rfloor\\) copies of \\(K_{1,2}\\) give gap \\(\\lfloor n/3\\rfloor(2^p-1)\\). For every sufficiently large prime order, the proportional family forces a complete bipartite graph, so the repeated-star witness rules out a proportional maximizer at those orders. For each fixed \\(\\alpha&gt;-1/2\\) the clique \\(K_n\\) is the unique maximizer for sufficiently large \\(n\\). Its value is \\(n(n-1)^{1+2\\alpha}/2-\\lfloor n/2\\rfloor\\), exceeding the leading bipartite bound \\(4^{-(1+\\alpha)}n^{2+2\\alpha}\\). For \\(-1/2&lt;\\alpha&lt;0\\), with \\(\\beta=1+2\\alpha\\), concavity yields \\(R_\\alpha\\le m^\\beta(n/2)^{1-\\beta}\\), where \\(m\\) is the edge count. The edge deficit forced by losing matching edges makes the clique favorable once \\(n\\) is large. For \\(\\alpha\\ge0\\), the argument uses edge monotonicity and the fact that the last edge added to a near-clique leaves its matching number unchanged. The result specifies the exponents where the original structure survives and gives the two mechanisms of failure. It does not resolve every finite-order optimum in the failure intervals.",
-      "tags": [
-        "generalized Randić index",
-        "matching number",
-        "extremal graph",
-        "degree exponent",
-        "proportional bipartite graph"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Changing the Randić exponent in the matching gap: When the complete bipartite extremum survives",
-      "url": "https://zenodo.org/records/25122420"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "f901fe45bdc80e031378b61e",
-      "context_id": "c1cdf35889021f3aced26fbd",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.3333,
-      "source": "zenodo",
-      "source_context_sha256": "0f2d503ef2ff645a06058d8d7eebab76313e7f9a4fdd9ff4cd773aeeadda0c3d",
-      "source_published": "2026-12-12",
-      "source_updated": "",
-      "summary": "Let an unknown binary word have \\(p\\) zeros and \\(q\\ge1\\) ones, both counts known. Queries may adaptively choose any \\(\\ell\\) and return the exact scattered subsequence count of \\(0^\\ell1\\). Every deterministic algorithm that always reconstructs the word needs at least \\(m=\\min\\{p,1+\\lfloor\\log_2q\\rfloor\\}\\) queries in the worst case. If \\(m=p\\), querying \\(1,\\ldots,p\\) suffices. Balanced content gives a \\(\\log_2n-O(1)\\) lower bound when only length \\(n\\) is public. Rai and Sarma, FSTTCS 2026, right-bounded count model . Concluding lower-bound question . If \\(c_j\\) counts ones preceded by exactly \\(j\\) zeros, the word is \\(1^{c_0}0\\,1^{c_1}\\cdots 0\\,1^{c_p}\\). Set \\(F(X)=\\sum c_jX^j\\), so \\(F(1)=q\\), and query \\(\\ell\\) returns \\([Z^\\ell]F(1+Z)\\). If \\(p=0\\) there is a unique word and no query is needed. For \\(m\\ge1\\) and \\(1\\le i\\le m\\), let \\(D_i=(1-X)^i\\) and \\[ B(X)=q-2^{m-1}+\\sum_{1\\le j\\le m,\\ j\\text{ odd}}\\binom mjX^j. \\] The baseline \\(B\\) and all alternatives \\(B+D_i\\) have nonnegative integer coefficients, degree at most \\(p\\) and mass \\(q\\). Alternative \\(i\\) differs from the baseline only at query \\(i\\), since \\(D_i(1+Z)=(-1)^iZ^i\\). The baseline transcript must therefore query every \\(i=1,\\ldots,m\\), even with adaptivity. A single coordinate \\(i\\in[1,p]\\) is indispensable given all other coordinates exactly when \\(2^{i-1}\\le q\\), as a one-coordinate difference is an integer multiple of \\(D_i\\). For randomised reconstruction put \\(h=\\min\\{p,\\lfloor\\log_2(q+1)\\rfloor\\}\\). Use the baseline \\(q-(2^h-1)+\\sum_{i=1}^h\\sum_{1\\le j\\le i,\\ j\\text{ odd}}\\binom ij X^j\\) and add \\(\\sum_i\\epsilon_iD_i\\) for arbitrary bits. All \\(2^h\\) resulting words are legal. Only query \\(i\\) reveals bit \\(\\epsilon_i\\), so with at most \\(t\\le h\\) queries some input has success probability at most \\(2^{t-h}\\). The result is specific to the right-bounded query family and leaves its general optimal query count open.",
-      "tags": [
-        "subsequence counts",
-        "binary string reconstruction",
-        "adaptive queries",
-        "information bounds"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Adaptive query lower bounds for binary reconstruction by right-bounded counts",
-      "url": "https://zenodo.org/records/25128571"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "b8f9dc4c74de08ba59393245",
-      "context_id": "c0cd7cf48c4ab57441353575",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.3333,
-      "source": "arxiv",
-      "source_context_sha256": "09d12ac864b639c2b45be563620b3d5b8a353b35eb1c8e6af13c9c7e6f1b88d9",
-      "source_published": "2026-12-10T04:13:41Z",
-      "source_updated": "2026-12-10T04:13:41Z",
-      "summary": "When the expert weights of a mixture-of-experts (MoE) model exceed the combined capacity of CPU and GPU memory, uniformly lowering their precision can degrade model quality, while loading whole experts from SSD on demand can stall inference. The latter problem is particularly pronounced during prefill and concurrent decoding, when a single forward pass may activate more experts than memory can hold. We present APRO-MoE, an adaptive precision offloading system for local MoE inference. Its nested weight representation keeps an executable low-precision base for every expert in memory, so only precision upgrades require SSD reads, and only the missing refinement data are fetched. We design a policy that uses recent routing history to select experts for higher precision by accumulated gating weight and gives frequently invoked experts within that set priority on the GPU. Our CPU and GPU kernels operate on the nested representation, increasing parallelism for small batches and reusing reconstructed weights across tokens in larger batches. On Qwen3.5-122B-A10B and Qwen3.5-397B-A17B, APRO-MoE delivers $10.0$--$20.9\\times$ the request-level prefill throughput and $2.1$--$2.6\\times$ the single-request decode rate of the fastest evaluated SSD offloading baseline for each metric and setting. At 16 concurrent requests, its aggregate output throughput reaches $19.75\\times$ and $9.86\\times$ that of the fastest evaluated baseline on the two models, respectively. On MMLU and HellaSwag, APRO-MoE's scores are within 0.3 percentage points of the uniform high-precision baseline in our quality evaluation setting.",
-      "tags": [
-        "cs.LG",
-        "cs.AR"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "APRO-MoE: Adaptive Precision Offloading for Efficient SSD-backed MoE Serving",
-      "url": "https://arxiv.org/abs/2612.16084v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "cf6121a77d70d61cf27cc11b",
-      "context_id": "997c7778e70cbb6ba776be11",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.3333,
-      "source": "zenodo",
-      "source_context_sha256": "1bf127e3addbea9c106cded94286b56652d978347eb2be60ebfa58e4acfa96ce",
-      "source_published": "2026-12-12",
-      "source_updated": "",
-      "summary": "The area between two rotating boundaries is the integral of the occupied angular fraction, once that fraction is assigned to the correct connected face. For Archimedean rays \\(at e^{2\\pi it},bt e^{2\\pi it}\\), \\(a&gt;b&gt;0\\), put \\(R=ab/(a-b)\\) and \\(u=\\rho/R\\). Beyond the first crossing, the complement faces form a path in adjacency order \\(F_j\\), \\(j\\ge0\\). \\(F_0\\) has angular fraction \\((1-u)_+\\) and \\(F_j\\) for \\(j\\ge1\\) has fraction \\((1-|u-j|)_+\\). Their areas are \\(\\pi R^2/3\\) and \\(2\\pi jR^2\\), respectively. Selecting \\(F_0\\) and alternating across every open boundary arc uniquely selects the even faces. At a radial cutoff \\(s=R(m+x)\\) for integer \\(m\\ge0\\), \\(0\\le x&lt;1\\), \\[ A(mR)=\\pi R^2(m^2/2-\\mathbf1_{m\\text{ odd}}/6),\\quad \\frac{A(s)-A(mR)}{2\\pi R^2}= \\begin{cases}mx+(1-m)x^2/2-x^3/3,&amp;m\\text{ even},\\\\ mx^2/2+x^3/3,&amp;m\\text{ odd}. \\end{cases} \\] The density tends to \\(1/2\\), with limsup and liminf of \\((A(s)-\\pi s^2/2)/(Rs)\\) equal to \\(\\pm\\pi/4\\). Kagey, Problem 132, Related Question 1 . The two cosine coordinates printed in Related Question 2 trace only the line \\(y=x\\), yielding no bounded face. Use the main question's cosine-sine coordinates with continuous strictly increasing radial laws \\(f_i\\). Both curves start at the same origin, so \\(f_i(0)=0\\). They each attain \\(R\\) and are truncated at their first positive contact, at radius \\(R\\). With relabelled inverse laws \\(T_i=f_i^{-1}\\), the angle difference \\(\\delta=T_2-T_1\\) lies in \\((0,1)\\) before contact. Choose \\(p=1-\\delta\\) if \\(\\delta(R)=1\\), and \\(p=\\delta\\) if \\(\\delta(R)=0\\), taking the arc that shrinks there. Then \\(A(s)=2\\pi\\int_0^s \\rho p(\\rho)\\,d\\rho\\). Conversely a profile \\(A\\in C^1[0,R]\\) with \\(A(0)=0\\) is attainable exactly when \\(p=A'/(2\\pi s)\\) extends continuously with bounded variation, \\(p(0)\\in\\{0,1\\}\\), \\(0&lt;p&lt;1\\) inside, and \\(p(R)=0\\). Decompose the chosen \\(\\delta\\) as a difference of increasing functions by its variation and add the same positive linear baseline to make both strictly increasing. The familiar cubic area profile fixes the difference \\(\\delta=s/R\\), while the two inverse laws can be separately nonlinear. Kagey, Related Question 2 . On the unit \\(S^d\\) with \\(d\\ge2\\), write a point off the axis as \\((\\sqrt{1-|w|^2}e^{i\\theta},w)\\) for \\(w\\in B^{d-1}\\). Surface measure is \\(d\\theta\\,dw\\). Two rotating boundaries at angles \\(\\alpha u\\) and \\((\\alpha+1)u\\) turns leave a sector of fraction \\(1-u\\). For projected radius \\(u=\\sqrt{1-|w|^2}\\) and \\(b=(d-1)/2\\), the normalised area up to \\(u=s\\) is \\(1-(1-s^2)^b-bB_{s^2}(3/2,b)\\), where \\(B_z\\) is the incomplete beta integral. The two colours have three components in total for \\(d=2\\) and two for \\(d\\ge3\\). The planar cubic profile only reappears at \\(d=3\\) in this projection. Alternatively let \\(F_d\\) be the latitude distribution of \\(w_1\\), with density proportional to \\((1-w_1^2)^{(d-2)/2}\\), and use \\(u=\\sqrt{F_d(w_1)}\\). Both pieces are connected in every \\(d\\ge2\\), with proportions \\(1/3,2/3\\), and the selected area below latitude quantile \\(q\\) is \\(q-\\frac23q^{3/2}\\). This recovers the complete cubic law under quantile clipping. Pappus already gave a hemisphere cut by a single spiral and a fixed meridian, with proportion \\(1-2/\\pi\\). The projection Beta law and the uniform disc projection of \\(S^3\\) are also known, and the latter transfers the planar clipped areas directly in that dimension. The contribution here is the topology and clipped measures for two rotating boundaries on the whole sphere in every \\(d\\ge2\\), including two connected pieces and the full cubic law under latitude-quantile clipping. Pappus, Collectio IV, Proposition 30 · Frankl–Maehara, Theorem 1.1 and Corollary 1.1 · Letac, §IV . Kagey, Related Question 3 .",
-      "tags": [
-        "Archimedean spirals",
-        "area profiles",
-        "bounded variation",
-        "spherical partitions"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Area laws for two spirals: all crossings, inverse profiles, and spherical partitions",
-      "url": "https://zenodo.org/records/25128984"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "a5bb889ee9a3c54b0ecdf30e",
-      "context_id": "6f20e009dd06bd5e9cf5a8ab",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "control"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.2917,
-      "source": "arxiv",
-      "source_context_sha256": "7fa2c0eb8f9dc2d23aef4b4d25f2dfdf52c7ceb5f3fbbd959080d8509a139521",
-      "source_published": "2026-12-09T23:42:51Z",
-      "source_updated": "2026-12-09T23:42:51Z",
-      "summary": "Latent actions learned from unlabeled video are a promising alternative to action labels for training controllable video world models. However, a latent action only relates a pair of views, so a set of latent actions can be locally sound yet globally unsound: each is valid for its own pair of views, but together they may not correspond to any globally consistent whole. Recent methods address this by regularizing latent actions to be compositional, but such regularization is often too strict and does not necessarily make the model exploit this structure. We instead let compositionality emerge from the way the model uses latent actions. To this end, we introduce Latent Transform Attention (LTA), which represents latent actions as orthogonal matrices and uses them inside attention as relative transformations between views. In this way, reconstruction itself depends on compositions of latent actions, which encourages compositionality without explicit regularization. We learn compositional, order-dependent actions through novel view synthesis with only a reconstruction loss and transfer them to a pretrained video diffusion model to train the camera-controllable video world model. Across novel view synthesis and video world models, LTA controls camera motion more accurately than prior latent action models, with larger gains for more views and longer videos than seen in training. It is also competitive with conditioning on estimated SE(3) camera poses, suggesting that an explicit SE(3) parameterization may not be required.",
-      "tags": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Self-Supervised Camera-Controllable World Models with Latent Transform Attention",
-      "url": "https://arxiv.org/abs/2612.15909v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "a1361caf4b33fbeb0d8598a4",
-      "context_id": "6b9542c6a18d21e420ebe58a",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "control"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.2917,
-      "source": "arxiv",
-      "source_context_sha256": "88ff6fa424e16b3e69cb4ea8c7589f1cab529d3c51f8b342ee2d405a4c09813e",
-      "source_published": "2026-12-10T04:09:08Z",
-      "source_updated": "2026-12-10T04:09:08Z",
-      "summary": "Effective visual planning with limited candidate budgets requires both executable control plans and goal-conditioned proposals that lead to favorable outcomes. We present ExFlow, a two-stage rollout-grounded framework for frozen action-conditioned world models. Stage 1 learns compact executable plans through a trajectory recognizer and history-aware decoder, supervised by action reconstruction and recursive multi-step rollouts. With this interface fixed, Stage 2 trains a goal-conditioned Flow through complete candidate rollouts, combining soft best-of-$N$ optimization with Flow Matching and paired-teacher regularization. At inference, ExFlow generates candidates in parallel, evaluates their predicted consequences, and executes the lowest-cost plan with observation feedback. On PushT, interface grounding reduces held-out recursive trajectory and endpoint errors by 59.8% and 74.7%, respectively. With the grounded interface fixed, proposal grounding raises Reacher success from 90.0% to 98.8%, averaged equally over candidate budgets $N \\in \\{2, 4, 8, 16, 32\\}$. Across five LeWM tasks, ExFlow achieves 98.37% macro-average success, outperforming all compared methods on every task. On four tasks, it delivers $61.8\\times$ to $84.0\\times$ speedups over LeWM+CEM in batch-amortized cumulative online inference time. Adaptations to DINO-WM and JEPA-WM further demonstrate strong control performance and substantially reduced inference costs across diverse world-model architectures.",
-      "tags": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "ExFlow: Learning Executable Control Plans through Rollout-Grounded Training across Diverse World Models",
-      "url": "https://arxiv.org/abs/2612.16079v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "2767d7b8a9ea4c7573cd3995",
-      "context_id": "69d56a366051fa9770fe861e",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "sat",
-        "verification"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 2.625,
-      "source": "arxiv",
-      "source_context_sha256": "04dbed1a66672d76afe3a3b4177a47d1ce9b6997aae41f4d3b9a6a0669165af6",
-      "source_published": "2026-11-12T11:12:11Z",
-      "source_updated": "2026-11-12T11:12:11Z",
-      "summary": "The interaction of acoustic features in leaking private information remains underexplored. This work focuses on time-domain features, i.e., broadband RMS level and pitch, alone and combined with temporally smoothed and subsampled Mel spectrograms. Privacy is assessed using informed automatic speech recognition and speaker-verification attacks, while utility for conversational analysis is evaluated using voice activity detection and speaker diarisation. RMS level and pitch alone exposed limited information, but fusion with 500 ms-smoothed Mel spectrograms enhanced utility while substantially increasing speech-content leakage. Specifically, the combination with RMS level showed that fine-grained temporal dynamics can amplify leakage from coarsely sampled spectral features. Speaker-identity protection remained limited for all tested features. Overall, these findings indicate that privacy assessments performed on individual acoustic features may underestimate leakage after feature fusion.",
-      "tags": [
-        "eess.AS"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "The Unseen Threat: How Complementary Combinations of Acoustic Features Compromise Speech Privacy",
-      "url": "https://arxiv.org/abs/2611.16637v1"
     }
   ],
   "schema": "janus.beetle.repo_memory_batch.v1",
