@@ -1,508 +1,13 @@
 {
-  "batch_id": "f17f7f6b3120243295e1",
+  "batch_id": "271f47cefbb739a09909",
   "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
   "fragment_count": 1,
   "fragment_index": 1,
   "items": [
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "b38861b33f078f7d17689d39",
-      "context_id": "1876545d51fbf081bfee7739",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "drat",
-        "inverse",
-        "verification"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.9583,
-      "source": "zenodo",
-      "source_context_sha256": "822a3bb73ad1004eee6e056b091ff4c62d30b2a4c12c048611d8140f2cf51eee",
-      "source_published": "2026-12-18",
-      "source_updated": "",
-      "summary": "We sharpen the quantitative bounded-torsion Polynomial Freiman-Ruzsa (PFR) theorem, its characteristic-three record, its matching lower bound, and its direct application to the U^3 inverse theorem over finite prime fields. For every finite abelian group annihilated by an integer m &gt;= 2, write L = ceil(log_2 m) and let B(m), B_+(m), and c_KL(m) denote the optimal universal difference, sum, and KL-divergence diagonal penalty constants. Introducing a shear-polarization descent that splits a shear-invariant law into a sum and posterior so that mutual information drops by precisely the obstructing dependence, together with a ten-coordinate shared-information-loss comparison and Walsh-Hadamard matrix telescoping masks, we prove B(m), B_+(m), c_KL(m) &lt;= 44L uniformly for all m &gt;= 2 (slashing our earlier 188L - 73 bound by more than 4x), min(44L, 16L + 120, 12L + 300, 10L + 1500) for m &gt;= 5, and asymptotically (27/5)L = 5.4L (a 35x asymptotic reduction). On the lower side, an explicit modular binomial family proves B(m), B_+(m), c_KL(m) &gt;= log_2 m - 8 - o(1), doubling our earlier leading constant and pinning the optimal asymptotic ratio B(m)/log_2 m inside [1, 27/5]. For small moduli we establish the new characteristic-three bound B(3), B_+(3), c_KL(3) &lt;= 133/10 = 13.3 (subgroup covering 3 K^14.3, improving 14.94 and 3 K^15.94) via an exact 856-row six-variable certificate, b(4) &lt;= 17 (covering 2 K^18), a type-class proof that the universal KL and diagonal penalty constants coincide identically, and a self-contained binary diagonal bound 11/2 (explicitly noting stronger external December 2026 binary covering records below 5). Finally, a weighted-triangle symplectic Fourier method without subset-BSG passage proves that every bounded function on F_p^n with U^3 norm at least eta correlates with a classical quadratic phase by at least 2^(-1_{p=2}/2) eta^(16 + 24 b(p)), collapsing the ternary inverse exponent nearly 92x from 30,761.8 to 1676/5 = 335.2. All finite certificates and adversarial law tests are verified in exact integer and rational arithmetic by verify_pfr_f2.py (2,879,530 checks, 0 failures). Edition 2.0 notes: Version 2.0 (18 December 2026): Added a complete, end-to-end machine-checked Lean 4 formalization (verify/lean4/, leanprover/lean4:v4.37.0-rc1 + Mathlib: 45,384 lines across 17 Lean files, 6,681 Lake build jobs, 0 errors, 0 warnings with -DwarningAsError=true, 0 sorry/admit/axiom/native_decide, and 215/215 audited public declarations depending solely on standard axioms [propext, Classical.choice, Quot.sound]) covering Theorems 1, 2, and 3, all finite certificates, and both four-copy obstructions, alongside re-typesetting to canonical AMS house style. Machine-checked Lean 4 verification (0 sorry): https://github.com/Toolbloxindex/solved-problems/tree/main/research/pfr-shear-polarization-bounded-torsion/verify/lean4 . Canonical research page and public repository and verification files . AI-assisted mathematical development, verification, and exposition; the author takes full responsibility for the published work.",
-      "tags": [
-        "Polynomial Freiman-Ruzsa conjecture",
-        "Marton conjecture",
-        "bounded torsion",
-        "shear polarization",
-        "Walsh-Hadamard masks",
-        "Gowers U^3 inverse theorem",
-        "additive combinatorics"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Polarizing the Shear in Bounded-Torsion PFR: Sharp Logarithmic Exponents, Ternary Bounds, and a Weighted-Triangle U^3 Inverse Theorem",
-      "url": "https://zenodo.org/records/25401017"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "454af5d33bdf98079f0767d9",
-      "context_id": "cf03794509638cf79001bcc7",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "verification"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.0833,
-      "source": "zenodo",
-      "source_context_sha256": "fde52204c9097aa5e952dce9e673e833c93e7d3f41341151fd37fa591444c33d",
-      "source_published": "2026-12-19",
-      "source_updated": "",
-      "summary": "This software archive accompanies the study entitled &ldquo;Cross-Cancer Transcriptional Architecture Reveals Distinct Patterns of Gene-Contribution Concordance in Three Gynecologic Malignancies.&rdquo; The study investigates dominant transcriptional organization and functional gene-contribution concordance across 1,271 primary tumors from three publicly available The Cancer Genome Atlas (TCGA) cohorts: cervical cancer (TCGA-CESC, n = 304), ovarian cancer (TCGA-OV, n = 426), and uterine corpus endometrial carcinoma (TCGA-UCEC, n = 541). The analytical framework integrates independent within-cancer principal component analysis, principal-angle-based subspace comparisons, gene-contribution quantification, Hallmark-based functional attribution, normalization sensitivity, tumor-purity-associated transcriptional analyses, and clinicopathological associations. Additional analyses conducted during manuscript revision include conditional gene-label permutation calibration, constant-direction sensitivity analysis, expression- and variance-matched gene-set background calibration, and quantitative assessment of the influence of excluding five ovarian samples flagged for measurement heterogeneity. Archive contents The computational reproducibility package contains: 10 R analytical source-code files. 15 archived analytical data objects. A README document describing analytical components, execution requirements, and verification procedures. A file manifest containing file-integrity information. The archive supports the reconstruction and verification of key analytical components and provides documented analytical resources associated with the study. Computational verification was conducted using R version 4.5.2 (ucrt) in a Windows environment. Relevant software versions include edgeR version 4.8.2 and msigdbr version 26.1.0. All 27 files in the final archive passed post-extraction MD5 checksum verification. Original data source The original TCGA transcriptomic and associated clinical data are available through the National Cancer Institute Genomic Data Commons (GDC): https://portal.gdc.cancer.gov/ Release information Version: 1.0.0 This release provides the computational code, archived analytical resources, and supporting documentation associated with the revised manuscript. The MIT License applies to the original analytical code. Third-party data and resources remain subject to their respective terms of use.",
-      "tags": [
-        "Gynecologic malignancies",
-        "Cross-cancer transcriptomics",
-        "Transcriptional architecture",
-        "Gene-contribution concordance",
-        "Principal component analysis",
-        "Hallmark gene sets",
-        "Tumor purity",
-        "The Cancer Genome Atlas",
-        "Bulk RNA sequencing",
-        "Computational reproducibility",
-        "R programming",
-        "Subspace geometry"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Computational Code and Resources for Cross-Cancer Transcriptional Architecture Analysis in Three Gynecologic Malignancies",
-      "url": "https://zenodo.org/records/25407839"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "b6d16ec4ce7ff3ee3dec7f44",
-      "context_id": "181f13d9c57403f440ab63e3",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "verification"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.0833,
-      "source": "zenodo",
-      "source_context_sha256": "3ab209178f0cbd60958f0fa0bbfa11f80eefe77ab878ae63b0fff1fef4165a39",
-      "source_published": "2026-12-18",
-      "source_updated": "",
-      "summary": "Python code, notebooks, synthetic experiments, saved optimization certificates and historical research protocols accompany the two linked preprints. The materials include rational arithmetic checks of market accounting, majority capacity and reporting precision, alongside linear programming checks of synthetic attribution decisions. Extract the complete ZIP to a short path, verify SHA256SUMS, install the pinned requirements in a fresh virtual environment and follow README.txt to run python -m scripts.phase12_verify and python -m scripts.phase14_certify --verify from the specified certificate directory. Keep assertions enabled. The first command rewrites a comparison file, so repeat integrity checks on a fresh extraction. Verification.txt reports successful local checks by the author using Python 3.14.7. These checks verify saved synthetic certificates. They do not establish independent external replication or proof review. Licensed CRSP/WRDS records are excluded. Historical reconstruction requires appropriate third-party access and may require additional dependencies and path configuration. The historical protocol was recorded internally and was not publicly preregistered.",
-      "tags": [
-        "Computational reproducibility",
-        "Financial mathematics",
-        "Python",
-        "Exact arithmetic",
-        "Optimization certificates",
-        "Linear programming",
-        "Performance attribution",
-        "Adaptive disclosure",
-        "Numerical verification",
-        "Research software"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Computational Replication Materials for Fixed and Adaptive Disclosure and One-Field Attribution Certificates",
-      "url": "https://zenodo.org/records/25400237"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "ddaddfff31b883105e8e62a5",
-      "context_id": "cc963de05cc21bc0fdfa2e6d",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "recovery"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.9167,
-      "source": "zenodo",
-      "source_context_sha256": "2cda2b5b5de482cedbccf00730a195c4ca353d9f5b00c71f90e8e69b24284eb6",
-      "source_published": "2026-12-17",
-      "source_updated": "",
-      "summary": "ContextGuard recovers failed sensor channels from their synchronized peers before an unchanged probabilistic forecaster is called. It estimates regularized cross-channel structure on an early training segment, calibrates a bounded per-channel weight on a later segment, and activates recovery only when the calibrated improvement over the pooled-mean fallback exceeds a fixed threshold. Observed coordinates and clean contexts are returned unchanged, and the method is fitted in closed form from historical data without gradient-based training. This record contains seven files. contextguard-v5.0.0.zip: snapshot of https://github.com/XingjianZhang-dev/contextguard at tag v5.0.0. It holds the method as a Python package; the evaluators, job scripts and pinned environments of all experiments; the analysis scripts that regenerate every table and figure of the article from the run records; the derived per-run metrics, statistical summaries, LaTeX tables and figures; and unit, reference-equivalence and record-consistency tests. contextguard_records_v3.0.0.zip: run records (manifest and window-level result arrays) of 1,760 runs of the original study and 3,184 runs of the first revision: ridge-regression and Ledoit-Wolf reconstruction with and without the calibration gate, a cross-fitted gate, six held-out GIFT-Eval configurations, a third frozen forecaster (TiRex), and native missing-value input. This file is unchanged since version 3.0.0. contextguard_records_v4.0.0_new_sources.zip, contextguard_records_v4.0.0_calibration_baseline.zip and contextguard_records_v4.0.0_helix.zip: run records of 1,761 runs of the second revision. They cover four sensor networks from outside GIFT-Eval (UCI Appliances Energy; Beijing Multi-Site Air Quality with PM2.5, PM10 and NO2) with three forecasters; every ContextGuard cell of the study with the gate calibrated against the deployed fallback; HELIX trained with a ten-times larger budget and three seeds on the primary configurations, and HELIX on held-out configurations and the new networks, with all training logs; and the reference cells of the evaluator checks. These files are unchanged since version 4.0.0. contextguard_records_v5.0.0_gate_variants_primary.zip and contextguard_records_v5.0.0_gate_variants_new_sources.zip: run records of 1,300 runs of the third revision. They separate the two components of the calibration gate, the continuous weight and the threshold, in a 2 x 2 design (ungated, weight only, threshold only, complete gate, with the topology reference) on the 160 primary cells and on 80 cells of the four sensor networks, with Chronos-2 and TimesFM 2.5, and include 100 runs that check the reuse of forecasts in the evaluator. Every run records its dataset fingerprint and model hash, and every record file carries SHA-256 checksums of its contents. In the repository, \"make records\" downloads the six record files, verifies them and unpacks them into one folder. Benchmark data (GIFT-Eval; UCI Machine Learning Repository) and model weights (Chronos-2, TimesFM 2.5, TiRex) are not redistributed; they are referenced by pinned revisions and hashes.",
-      "tags": [
-        "time-series foundation models",
-        "sensor dropout",
-        "missing data",
-        "probabilistic forecasting",
-        "reproducibility"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "ContextGuard: Reliability-gated repair for frozen time-series foundation models under sensor dropout",
-      "url": "https://zenodo.org/records/25400777"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "fd091c98ac4c131da5df94d4",
-      "context_id": "c2f46453e342dc5cebc61258",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "inverse",
-        "verification"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.7917,
-      "source": "zenodo",
-      "source_context_sha256": "cfa185980f31adfe01be07c6f56bf1c3a0d2c83d31d3fd7ac11656ae55dd2622",
-      "source_published": "2026-12-13",
-      "source_updated": "",
-      "summary": "Abstract How much program memory does a fixed channel need to realize a family of states while keeping a reference marginal nearly maximally mixed on every input? For unitary Choi states and projective measurements we determine the joint dependence on accuracy and small marginal tolerance at fixed dimension. A fixed positive tolerance in this regime changes the memory from logarithmic to doubly logarithmic in inverse error. We derive a convex hull formula for randomized classical flags, the threshold for finite exact preparation with and without an auxiliary system, and the sharp dependence on the number of classical labels just above the stabilized threshold. A separate tradeoff applies to growing reference dimension. The paper builds on the zero-tolerance setting of DOI 10.5281/zenodo.25145317. Verification scope Analytical preprint. Local checks cover selected steps only. No theorem-level machine verification or external peer review is claimed. These results concern a fixed universal channel and place no time lower bound on unrestricted decision algorithms.",
-      "tags": [
-        "quantum information",
-        "quantum programming",
-        "quantum channels",
-        "Choi states",
-        "quantum measurements",
-        "diamond norm"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Programming quantum states with a nearly fixed marginal",
-      "url": "https://zenodo.org/records/25407379"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "63aabc2842ddff5ebdf97c24",
-      "context_id": "faaa4f6454ff42115ae8e762",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "sat"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.7083,
-      "source": "zenodo",
-      "source_context_sha256": "e5d421275fa2a621a2d96e3bb2ab8ad5ee35da6ab098733c7e72a45b52451bba",
-      "source_published": "2026-12-19",
-      "source_updated": "",
-      "summary": "Analysis code and derived data supporting Architectura Composita: Thresholds Built from Thresholds &mdash; from Base-Pair Opening to the Replication Initiation Decision (Rahman). The manuscript treats replication initiation as a decision whose input terms are themselves the outputs of lower thresholds, composed across insulated levels, with a power-mean exponent at each level reporting how that level's steps are arranged. This deposit holds the computational material behind that account. It contains two kinds of material, and the distinction is stated explicitly rather than left to the reader. The reanalysis of Yoshida et al. (2014) reported in Section 6.2 is reproducible end to end from architectura_composita_yoshida.py , which retrieves the tracks from GEO, masks positions lacking coverage, extracts per-origin activity, and computes the disattenuated rank correlations and the exponent profile. The simulations of Sections 2, 4 and 5 are present as an independent reconstruction: the original scripts were not retained, and exponent_benchmark_reconstruction.py rebuilds the combination-exponent benchmark from the methods described in the manuscript, with constants chosen afresh. Under that independent parameterization every tested mechanism returns an exponent on the expected side of zero, while the magnitudes depend on the operating point &mdash; the result described in Section 4.2 as operating-point confounding. A second analysis, added in this version, tests the Section 6.2 account by prediction rather than inspection. Competing accounts of what raising the limiting initiation factors does &mdash; a shared drive with fixed origin-specific terms, against competition for a recycling pool &mdash; are fitted to four fifths of the origins and scored on the held-out fifth, against a measurement noise floor estimated from replicate agreement. Neither predicts individual origins, because both assume each origin keeps a fixed term of its own; corrected for noise, about a third of the origin ordering changes when the factors are raised. Also included are the surviving original data-retrieval and extraction scripts, unedited; the derived tables underlying Figures 7 to 10; and a manifest with a SHA-256 for every file. Primary data are public: GEO GSE40696 and GSE57617, SRA SRP040498, and the ARS annotations of the Saccharomyces Genome Database R64.",
-      "tags": [
-        "DNA replication initiation",
-        "origin firing",
-        "threshold model",
-        "indentifiability",
-        "Saccharomyces cerevisiae",
-        "Escherichia coli,",
-        "power mean",
-        "combination rules",
-        "origin efficiency metric",
-        "profile likelihood",
-        "computational reproducibility",
-        "replication timing",
-        "cross validation"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Architectura Composita: analysis code and derived data",
-      "url": "https://zenodo.org/records/25402878"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "bc42b02b7823a2ac6dc2d4ab",
-      "context_id": "b26df01e428028f76f4823ae",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "sat"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.7083,
-      "source": "zenodo",
-      "source_context_sha256": "1a3bef60273cb139f29f9c03ca7d0c199ad0ce286932d600bfe56d01a2949fd5",
-      "source_published": "2022-02-28",
-      "source_updated": "",
-      "summary": "We present some clinical cases of autogenous tooth graft – a modern method in which the extracted teeth are processed into a demineralised dentin matrix (DDM) and are then immediately transplanted into the post-extraction sockets or bone defects. We included patients with jaw lesions due to chronic inflammatory conditions, cystic formations, or peri-implantitis. After removing the pathological processes and tissues, we performed curettage with an Er-YAG laser and treated the bone structures in the borderline area. Then auto-tooth bone (ATB) graft material was applied. The clinical results showed favourable wound healing and good bone integration of implants. Radiological studies showed stimulation and acceleration of bone regeneration with alveolar crest resorption of graft material of no more than 10%. Histological examination found new bone formation which was induced by the osteo-inductive material. On the basis of the clinical outcomes and the favourable healing process with a very good bone integration of the DDM, we can recommend this method as an option for bone defect reconstruction. The satisfactory quantity (up to 3 grams per molar) and quality of the demineralised dentin matrix determine a relatively low cost of bone grafting.",
-      "tags": [
-        "auto-tooth bone graft system",
-        "guided tissue regeneration with autogenous bone graft",
-        "demineralised dentin matrix"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Auto-tooth bone graft material for reconstruction of bone defects in the oral region: case reports",
-      "url": "https://zenodo.org/records/25410447"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "640276bc61616c24d43725cd",
-      "context_id": "aa3a73cbb79d45eb7b174bfe",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "sat"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.7083,
-      "source": "zenodo",
-      "source_context_sha256": "7cae8029b79e193052106772e9782f62583c498f6f708d95f93a9f792da97745",
-      "source_published": "2021-08-31",
-      "source_updated": "",
-      "summary": "Introduction: Surgical treatment of urethral strictures is a constantly evolving process. There are various treatment options like internal urethrotomy (IUT) and open surgery. A variety of techniques for urethral reconstruction are available (grafts, flaps, and excision-reanastomosis). Functional results of urethral reconstructive surgery are very satisfying and with low rate of complications. Aim: We assessed the early open surgical reconstruction in comparison with the continuation with the endourological treatment &ndash; IUTs. Materials and methods: The study included 129 patients with urethral strictures referred to our center. At that time point, they had received two unsuccessful IUTs and were divided into two groups &ndash; consecutive IUT and surgical repair, which included excision and reanastomosis or augmented urethroplasty. These patients were evaluated at 12 months using urethrography and uroflowmetry. Sexual function was evaluated using the international index of erectile function questionnaire 5-IIEF. Chi-squared test for statistical analysis was used. Results: Successful outcomes (urethrography presented equal caliber and Qmax was &gt;15 ml/sec 12 months after the procedure) were achieved in 59 (88%) of the patients using reconstructive surgery versus 26 (41.9%) of the patients with consecutive IUT (p&lt;0.001). Mild sexual dysfunction was reported by 12 (17.9%) patients from the group with open surgery and 7 (11.3%) from the group with continuous IUT (p=0.289). Conclusions: Early open surgery seems a reasonable solution to the problem of urethral strictures as there are only a few complications from this surgery and the functional results are satisfactory. The success rate using open surgery was found to be significantly greater than that in the consecutive IUT group, whereas no differences in the complication rates regarding sexual function were observed.",
-      "tags": [
-        "IUT",
-        "long-term results",
-        "urethral stricture",
-        "urethroplasty"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Surgical treatment of urethral stricture disease – the earlier, the better",
-      "url": "https://zenodo.org/records/25410634"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "371a11e508c16ec8341fe901",
-      "context_id": "1c159a58e3686bd0af928925",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "sat"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.7083,
-      "source": "zenodo",
-      "source_context_sha256": "e0ccb691a794b3425f3b34f203b870add96f0a75668472abef59049cd082d3d3",
-      "source_published": "2026-12-18",
-      "source_updated": "",
-      "summary": "Analysis code and derived data supporting Architectura Composita: Thresholds Built from Thresholds &mdash; from Base-Pair Opening to the Replication Initiation Decision (Rahman). The manuscript treats replication initiation as a decision whose input terms are themselves the outputs of lower thresholds, composed across insulated levels, with a power-mean exponent at each level reporting how that level's steps are arranged. This deposit holds the computational material behind that account. It contains two kinds of material, and the distinction is stated explicitly rather than left to the reader. The reanalysis of Yoshida et al. (2014) reported in Section 6.2 is reproducible end to end from architectura_composita_yoshida.py , which retrieves the tracks from GEO, masks positions lacking coverage, extracts per-origin activity, and computes the disattenuated rank correlations and the exponent profile. The simulations of Sections 2, 4 and 5 are present as an independent reconstruction: the original scripts were not retained, and exponent_benchmark_reconstruction.py rebuilds the combination-exponent benchmark from the methods described in the manuscript, with constants chosen afresh. Under that independent parameterization every tested mechanism returns an exponent on the expected side of zero, while the magnitudes depend on the operating point &mdash; the result described in Section 4.2 as operating-point confounding. Also included are the surviving original data-retrieval and extraction scripts, unedited; the derived tables underlying Figures 7 to 9; and a manifest with a SHA-256 for every file. Primary data are public: GEO GSE40696 and GSE57617, SRA SRP040498, and the ARS annotations of the Saccharomyces Genome Database R64.",
-      "tags": [
-        "DNA replication initiation",
-        "origin firing",
-        "threshold model",
-        "indentifiability",
-        "Saccharomyces cerevisiae",
-        "Escherichia coli,",
-        "power mean",
-        "combination rules",
-        "origin efficiency metric",
-        "profile likelihood",
-        "computational reproducibility"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Architectura Composita: analysis code and derived data",
-      "url": "https://zenodo.org/records/25401776"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "b866c5e2a40928ea3743178f",
-      "context_id": "f9c106331590b56f34beebb6",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "inverse",
-        "sat"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.4167,
-      "source": "zenodo",
-      "source_context_sha256": "595a93c9c643063fdcaccb0eeab57eda8ee16499b17f75a9639c190bfce04f29",
-      "source_published": "2026-12-18",
-      "source_updated": "",
-      "summary": "This study presents the design and implementation of an Integrated Rice Yield Prediction and Monitoring System (IRMPYS) that directly addresses these deficiencies through a rigorous multi-phase, data-driven pipeline. The system integrates Sentinel-1 Synthetic Aperture Radar (SAR) and Sentinel-2 multispectral optical satellite imagery with high-resolution gridded climate data from CHIRPS and ERA5-Land across six agro-ecologically diverse rice-producing states: Kebbi, Niger, Kano, Jigawa, Ebonyi, and Taraba. A robust preprocessing pipeline encompassing automated cloud masking, linear temporal interpolation for gap-filling, Savitzky-Golay polynomial smoothing, and Z-score normalisation generates clean, phenologically coherent time-series datasets from 2022 to 2025 growing seasons. A lightweight hybrid ensemble model combining Extreme Gradient Boosting (XGBoost) for spatial feature pattern recognition with a two-layer Long Short-Term Memory (LSTM) deep learning network for temporal phenological modelling was developed and fused via inverse-RMSE weighting (51.71% XGBoost + 48.29% LSTM). The hybrid ensemble achieved superior predictive performance on the temporal hold-out test set, with a Root Mean Squared Error (RMSE) of 0.161 t/ha, Mean Absolute Error (MAE) of 0.124 t/ha, and a Coefficient of Determination (R²) of 0.8524 outperforming all individual baseline architectures. SHapley Additive exPlanations (SHAP) confirmed strong agronomic plausibility, identifying EVI_Max and cumulative seasonal rainfall as the dominant positive yield drivers, and Mean Temperature during the reproductive flowering stage as the principal suppressor. An interactive WebGIS decision-support dashboard, developed with Streamlit and Leaflet.js and served via a FastAPI inference backend, delivers seven real-time thematic mapping layers, phenological stage tracking, stress alerts, and state-level yield forecasts. The system advances precision agriculture in Nigeria by bridging the critical gap between complex remote sensing analytics and accessible, actionable decision-support for smallholder farmers, extension officers, and national policymakers.",
-      "tags": [
-        "Rice yield prediction",
-        "satellite remote sensing",
-        "XGBoost",
-        "LSTM",
-        "hybrid ensemble",
-        "WebGIS",
-        "Nigeria",
-        "food security",
-        "Sentinel-1 SAR",
-        "SHAP explainability",
-        "precision agriculture"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "An Intelligent Computing Framework for Rice Yield Prediction and Monitoring Using Hybrid AI, Remote Sensing, and WebGIS Technologies in Nigeria",
-      "url": "https://zenodo.org/records/25391036"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "3bf0815cdb0c1eec9a5d4ed5",
-      "context_id": "8e7c62e3f1ab297fbd1a8a1f",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "inverse",
-        "sat"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.4167,
-      "source": "zenodo",
-      "source_context_sha256": "f41e2c9aa0b720f1abf2d70cfd14f6d155a7975a9cd0d3f3987accb12f44e71d",
-      "source_published": "2026-12-15",
-      "source_updated": "",
-      "summary": "Abstract: In my Special Theory, I propose an Electromagnetic Energy-Charge-Envelope Theory of the Universe, with Its Gravitational Angular Momentum Currents experienced as Time and Evolution along Its Worldline. I believe this to be the Unifying Quantum Dynamic Physical Law Governing Infinite Space, Mass, and Time. The following manuscript, as well as my broader collection of work, substantiates this theory logically, theoretically, and mathematically. As such, I believe it to be factual and true. Space, time, gravity, mass, light, electromagnetism and quantum dynamics are inseparable physical and mathematical manifestations of one infinite electromagnetic gravitational angular momentum current. Its Electromagnetic current exists as a coupled, inverse-conjugated system comprising the inward-winding Null body and the outward-unwinding Relative vacuum. Their common physical occurrence constitutes the fundamental state of reality, with time representing its continuous quantum evolution along a shared worldline. 1. The fundamental mass&ndash;energy and inverse-conjugated law U = U_R = mc&sup2;/E U_N = &minus;1/U_R &minus;1/U_N = +1&middot;U_R U_N U_R = &minus;1 (&minus;U_N)U_R = +1 U_N = &minus;(2 + &radic;e)/2 U_R = 2/(2 + &radic;e) These relations establish the signed reciprocal structure and balanced magnitude of the Null and Relative states. Defining the static spacetime sum S and its separation D yields: S = U_N + U_R D = U_R &minus; U_N = &radic;(S&sup2; + 4) D&sup2; &minus; S&sup2; = 4 U_R = (S + D)/2 U_N = (S &minus; D)/2 At S = 0, the exact balanced pair is (&minus;1,+1). The common local event retains the distinct shell and body closure tags (0,1) and (0,0). 2. The Cosmic Clock and the inverse-conjugated law of time The complete UT state carries four Null-body coordinates, four Relative-vacuum coordinates and one common connecting time coordinate T. These nine coordinates encode the paired physical and quantum state. q_R = U_R/U₀ = q q_N = &minus;1/q d&tau;_R/dT = q d&tau;_N/dT = &minus;1/q (d&tau;_R/dT)(d&tau;_N/dT) = &minus;1 D_&tau;N = &minus;q&sup2;D_&tau;R The logarithmic generator w = ln q determines the opposing clock rates, energy evolution and gravitational field: q_R = eʷ q_N = &minus;e⁻ʷ d ln q/dT = ṁ/m &minus; Ė/E &minus; Ů₀/U₀ Ṡ = D(ṁ/m &minus; Ė/E) Thus, the inward and outward histories are retained simultaneously, while the observer experiences the realized progression of the local material clock. 3. The coupled propagation of light and mass The signed propagation channels are: c_R = cq c_N = &minus;c/q c_R c_N = &minus;c&sup2; The paired winding coefficients c&sup2; and &minus;1/c&sup2; represent reciprocal orientations with their corresponding units. Each matched local clock retains the invariant local light-speed magnitude c. The massive physical state satisfies: E = mc&sup2;/U_R |v| = c&radic;(1 &minus; U_R&sup2;) |p| = mc&radic;(U_R⁻&sup2; &minus; 1) E&sup2; = m&sup2;c⁴ + |p|&sup2;c&sup2; These relations bind mass, measurable motion, energy, spatial projection and clock progression within the same state. 4. The electromagnetic gravitational clock field The gravitational potential is represented through the logarithmic clock field: &Phi; = c&sup2; ln q_R = &minus;c&sup2; ln|q_N| g = &minus;c&sup2;&nabla;ln q_R = +c&sup2;&nabla;ln|q_N| &rho;_eff = (c&sup2;/4&pi;G_N)&nabla;&sup2;ln q_R For a spherical static source with constant circular velocity v₀: q(r)/q(r₀) = (r/r₀)^(v₀&sup2;/c&sup2;) M_eff(r) = v₀&sup2;r/G_N &rho;_eff(r) = v₀&sup2;/(4&pi;G_Nr&sup2;) I propose that the effective galactic gravitational inventory, including the contributions conventionally associated with dark matter, emerges from the spatial geometry and source-dependent curvature of the coupled clock field. 5. Galactic redshift, expansion and the Harmonic Tuner The optical spectral factor and its inverse are: Z = 1 + z Z⁻&sup1; = 1/(1 + z) zᵛ = &minus;z/(1 + z) Z = q_o/q_e &beta;_d = z/(z + 2) The homogeneous cosmological clock is de",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "A Special Theory of Space, Time, and Reality: The Electromagnetic Gravitational Angular Momentum Current Theory as the Singular Governing Law of the Infinite Physical and Spectral Universe, Its Conjugated Quantum Dynamics, Galactic Quantum Geometry, and the Unification of the Seven Millennia",
-      "url": "https://zenodo.org/records/25402957"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "b7909ae7fffeda67a5847a24",
-      "context_id": "90c73c45eccfe36d7d373bdd",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.5833,
-      "source": "zenodo",
-      "source_context_sha256": "6789b2f871747c8cb7627d526411ce02eaf0c3536a8b9d4c7b1d8e72f61757c2",
-      "source_published": "2026-12-17",
-      "source_updated": "",
-      "summary": "Type specimens and their associated localities connect zoological nomenclature with the historical geography of collecting, scientific institutions, and natural-history collections. We reconstructed the history of mammalian nomenclature based on name-bearing material originating from present-day Ecuador by integrating original descriptions, subsequent taxonomic literature, museum records, historical geographic evidence, and institutional information. The dataset comprises 302 species-group nomenclatural acts spanning 1812–2026. Nomenclatural activity was strongly concentrated between 1890 and 1929, when 66.2% of all acts were established. Of the complete historical record, 43.7% of names are currently treated as synonyms, underscoring the information lost when historical analyses are restricted to currently valid taxa. Only 53 acts (17.5%) retained coordinates directly recoverable from original evidence, whereas documentary reconstruction enabled defensible modern spatial representations for 284 acts (94.0%), including contextual geographic anchors. Name-bearing material remains predominantly documented in repositories outside Ecuador, particularly in the United Kingdom and United States, but repository geography changed markedly during the twenty-first century: 36 of the 46 nomenclatural acts established between 2000 and 2026 (78.3%) were associated with Ecuadorian repositories. Institutional authorship followed a parallel but distinct trajectory. Whereas all 169 acts established during 1812–1919 were authored exclusively by researchers institutionally based outside Ecuador, mixed Ecuador-based and international authorship first appeared in 1996 and accounted for 18 of 21 acts (85.7%) during 2020–2026. Together, these patterns reveal an asynchronous transformation: the historical maximum of nomenclatural production preceded by decades the contemporary growth of national representation in type repositories and Ecuador-based participation in international taxonomic networks. By distinguishing the geographic origin of types, their documented present repositories, and the institutional location of nomenclatural authorship, our framework provides a reproducible basis for documenting changes in the production and stewardship of taxonomic knowledge.",
-      "tags": [
-        "Ecuador",
-        "mammalogy",
-        "natural-history collections",
-        "nomenclature",
-        "type localities",
-        "type specimens"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Two centuries of mammalian taxonomy in Ecuador: type localities, collections, and the changing geography of taxonomic research",
-      "url": "https://zenodo.org/records/25410305"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "b38861b33f078f7d17689d39",
-      "context_id": "4ffc6e494073ea44121c218d",
+      "candidate_id": "c2f665b946c58dbc33618076",
+      "context_id": "1ea20d5d518fb9e557446bd8",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
@@ -516,30 +21,25 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "drat",
-        "failure",
-        "verification"
+        "counterexample",
+        "failure"
       ],
       "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.9583,
+      "score": 8.875,
       "source": "zenodo",
-      "source_context_sha256": "022eac562fdac765001c64e02e61be48f0a2a3628d8213af250cac23b94502a5",
-      "source_published": "2026-12-18",
+      "source_context_sha256": "c51e200f84b9c501e8450fae3a40f063681c4df748b5db9b8aad536acb73f381",
+      "source_published": "2026-12-19",
       "source_updated": "",
-      "summary": "We sharpen the quantitative bounded-torsion Polynomial Freiman-Ruzsa (PFR) theorem, its characteristic-three record, its matching lower bound, and its direct application to the U^3 inverse theorem over finite prime fields. For every finite abelian group annihilated by an integer m &gt;= 2, write L = ceil(log_2 m) and let B(m), B_+(m), and c_KL(m) denote the optimal universal difference, sum, and KL-divergence diagonal penalty constants. Introducing a shear-polarization descent that splits a shear-invariant law into a sum and posterior so that mutual information drops by precisely the obstructing dependence, together with a ten-coordinate shared-information-loss comparison and Walsh-Hadamard matrix telescoping masks, we prove B(m), B_+(m), c_KL(m) &lt;= 44L uniformly for all m &gt;= 2 (slashing our earlier 188L - 73 bound by more than 4x), min(44L, 16L + 120, 12L + 300, 10L + 1500) for m &gt;= 5, and asymptotically (27/5)L = 5.4L (a 35x asymptotic reduction). On the lower side, an explicit modular binomial family proves B(m), B_+(m), c_KL(m) &gt;= log_2 m - 8 - o(1), doubling our earlier leading constant and pinning the optimal asymptotic ratio B(m)/log_2 m inside [1, 27/5]. For small moduli we establish the new characteristic-three bound B(3), B_+(3), c_KL(3) &lt;= 133/10 = 13.3 (subgroup covering 3 K^14.3, improving 14.94 and 3 K^15.94) via an exact 856-row six-variable certificate, b(4) &lt;= 17 (covering 2 K^18), a type-class proof that the universal KL and diagonal penalty constants coincide identically, and a self-contained binary diagonal bound 11/2 (explicitly noting stronger external December 2026 binary covering records below 5). Finally, a weighted-triangle symplectic Fourier method without subset-BSG passage proves that every bounded function on F_p^n with U^3 norm at least eta correlates with a classical quadratic phase by at least 2^(-1_{p=2}/2) eta^(16 + 24 b(p)), collapsing the ternary inverse exponent nearly 92x from 30,761.8 to 1676/5 = 335.2. All finite certificates and adversarial law tests are verified in exact integer and rational arithmetic by verify_pfr_f2.py (2,879,530 checks, 0 failures). Edition 2.0 notes: Version 2.0 (18 December 2026): Added a complete, end-to-end machine-checked Lean 4 formalization (verify/lean4/, leanprover/lean4:v4.37.0-rc1 + Mathlib: 45,384 lines across 17 Lean files, 6,681 Lake build jobs, 0 errors, 0 warnings with -DwarningAsError=true, 0 sorry/admit/axiom/native_decide, and 215/215 audited public declarations depending solely on standard axioms [propext, Classical.choice, Quot.sound]) covering Theorems 1, 2, and 3, all finite certificates, and both four-copy obstructions, alongside re-typesetting to canonical AMS house style. Machine-checked Lean 4 verification (0 sorry): https://github.com/Toolbloxindex/solved-problems/tree/main/research/pfr-shear-polarization-bounded-torsion/verify/lean4 . Canonical research page and public repository and verification files . AI-assisted mathematical development, verification, and exposition; the author takes full responsibility for the published work.",
+      "summary": "We refute Shi, Yau and Zuo's Conjecture 4.79 (Izvestiya: Mathematics 88, 2024, §4.6, p. 1217) over every finite field by realizing Draisma's diagonal matrix pencil on a square-zero ideal. Over a field of order q the criterion holds through q ideal generators when dependence means that some generating tuple passes the colon test. At q+1 generators every failure contains this pencil up to changes of bases. Two value ideals then suffice.",
       "tags": [
-        "Polynomial Freiman-Ruzsa conjecture",
-        "Marton conjecture",
-        "bounded torsion",
-        "shear polarization",
-        "Walsh-Hadamard masks",
-        "Gowers U^3 inverse theorem",
-        "additive combinatorics"
+        "trureturing",
+        "short note",
+        "trureturing-note:shi-yau-zuo-t-principal-4-79"
       ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Polarizing the Shear in Bounded-Torsion PFR: Sharp Logarithmic Exponents, Ternary Bounds, and a Weighted-Triangle U^3 Inverse Theorem",
-      "url": "https://zenodo.org/records/25401017"
+      "title": "A sharp finite-field counterexample to the T-principality conjecture of Shi, Yau and Zuo",
+      "url": "https://zenodo.org/records/25419793"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -705,6 +205,45 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
+      "candidate_id": "8a711d5e83a3009a219995e7",
+      "context_id": "6925ecdf9cc5327d3a8f347a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "proof checker",
+        "proof checking"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5417,
+      "source": "zenodo",
+      "source_context_sha256": "cb60d8d5135f8bf1526154e24b159b3278756f995dbda696fe3edee966848480",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "A round of the Lean Kernel Arena : a snapshot of the benchmark results for proof checkers of the Lean theorem prover, comprising the rendered result site, the raw results as results.json, and the test suite the round was run against. Results are only comparable within a round, since the checkers, the tests and the Lean version they are measured against all change between rounds.",
+      "tags": [
+        "Lean",
+        "theorem prover",
+        "proof checking",
+        "kernel",
+        "benchmark"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Lean Kernel Arena, Round 2026-12",
+      "url": "https://zenodo.org/records/25419625"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
       "candidate_id": "d6fb819962c296a8a2765f88",
       "context_id": "f01280dcfca6b6ec1399796a",
       "delivery_preview_only": true,
@@ -736,49 +275,6 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "EARLY DIAGNOSIS AND CONTEMPORARY PRINCIPLES OF TREATMENT OF DIABETIC NEPHROPATHY",
       "url": "https://zenodo.org/records/25410437"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "799df628f91a5878fe1fc612",
-      "context_id": "e874ddc477c2be5a2069a9e3",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.2917,
-      "source": "zenodo",
-      "source_context_sha256": "105b4278996d93da65fcc186384c21e22f5297526efdb30e75ac4bdede3a30fb",
-      "source_published": "2026-12-19",
-      "source_updated": "",
-      "summary": "Complete reproducibility snapshot (v1.0.3, GitHub commit a1779a1 , 95 files) supporting the Biogerontology manuscript Chromatin containment and stress-associated downregulation of APOBEC2 in aging, failing, and unloaded human striated muscle . Includes deterministic Python analysis pipelines ( scripts/01 – scripts/18 ), package specification ( pyproject.toml ), automated unit and canonical-table integrity suite ( pytest , 27/27 passing), 49 derived multi-omic and clinical CSV summary tables ( tables/01 – 45 , including full ENCODE4 accession-to-donor inventories, GTEx v10 partial co-expression and 395-shared-donor polarity contrasts, donor-level 80%-power MDES, shared-CpG WGBS intersection audits, 10,000-replicate BCa bootstrap CIs and one-sided noncentral-t upper-bound tests, individual EBM vs. XGBoost APOBEC3B dose-response and 13-feature joint multivariate training-support audits, and NAG/dbSnp155Common guide audits), and all 600 DPI publication figures. Files are restricted during peer review and will be opened publicly under this DOI upon article acceptance.",
-      "tags": [
-        "APOBEC2",
-        "APOBEC3B",
-        "chromatin compartmentalization",
-        "epigenetic aging",
-        "skeletal muscle",
-        "heart failure",
-        "epigenome editing",
-        "ENCODE4",
-        "GTEx v10",
-        "Biogerontology"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Reproducibility package for: Chromatin containment and stress-associated downregulation of APOBEC2 in aging, failing, and unloaded human striated muscle",
-      "url": "https://zenodo.org/records/25400650"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -997,8 +493,8 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "4c143607222f2492ce4821d7",
-      "context_id": "e6a2363a5497a2bfd03e386c",
+      "candidate_id": "e9228e46a3bb72347fc7db1a",
+      "context_id": "f97593b67571ddc332f0eabe",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "formal_proof_verification::CONTROL",
@@ -1012,23 +508,23 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
+        "baseline",
         "benchmark",
         "control",
-        "rup",
-        "sat"
+        "verification"
       ],
       "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.9167,
+      "score": 14.5,
       "source": "zenodo",
-      "source_context_sha256": "955fc63a83a0500cef74ace66b3d5b433b6bc461daabf707a5f732bb69de7307",
+      "source_context_sha256": "0823edf22415ab2e1a89a2b446f0ab5edeb6fa6c7acb02472b4aa7e4edcd9c1a",
       "source_published": "2026-12-19",
       "source_updated": "",
-      "summary": "Ostruzioni Coomologiche e Path Homology su Fasci Deduttivi: Un Framework Neuro-Simbolico per la Sintesi Guidata di Congetture Formali Titolo inglese per indicizzazione arXiv: Cohomological Obstructions and Path Homology on Deductive Sheaves: A Neuro-Symbolic Framework for Topologically Guided Formal Conjecture Synthesis Classificazione MSC 2020: 55N30 (Coomologia dei fasci), 18G90 (Path homology e complessi orientati), 68T15 (Dimostrazione automatica di teoremi), 03B35 (Meccanizzazione delle dimostrazioni) Parole chiave: B-iperdigrafi deduttivi, Path Homology, Fasci cellulari, Laplaciano di fascio, Autoformalizzazione, Lean 4, Geometria euclidea. Abstract L'applicazione dell'analisi topologica dei dati (TDA) allo spazio della conoscenza scientifica si &egrave; finora basata prevalentemente su complessi simpliciali non orientati costruiti tramite la co-occorrenza lessicale nei testi. Sebbene efficaci in ambito scientometrico, tali modelli risultano strutturalmente inadeguati per i sistemi deduttivi formali: la simmetrizzazione delle inferenze distrugge la causalit&agrave; logica e genera falsi cicli omologici ( $\\beta_1 \\neq 0$ ) in corrispondenza di ordinarie convergenze dimostrative ( diamanti deduttivi ). Parallelamente, i recenti modelli di Knowledge Sheaves per grafi di conoscenza operano su relazioni binarie continue senza vincoli di verificabilit&agrave; formale del tipo. In questo lavoro introduciamo i Fasci Deduttivi su B-Iperdigrafi , un'architettura neuro-simbolica che accoppia la path homology orientata con la teoria spettrale dei fasci cellulari e la verifica formale in Lean 4. Dimostriamo algebricamente che la path homology annulla i diamanti deduttivi elementari preservando invece le ostruzioni associate a biforcazioni teoriche asimmetriche o prive di lemmi-ponte. Sul bordo di tali ostruzioni, formuliamo l'inferenza della segnatura del lemma mancante come un problema di estensione armonica di Dirichlet rispetto al Laplaciano di fascio $\\Delta_{\\mathcal{F}}^0$ , il cui output vincola un generatore neuro-simbolico sottoposto a controllo di non-banalit&agrave; ed equivalenza logica. Infine, definiamo un protocollo sperimentale riproducibile di riscoperta per ablazione sulle 48 proposizioni del Libro I degli Elementi di Euclide formalizzate nel benchmark LeanEuclid . 1. Introduzione e Problema di Identificabilit&agrave; L'idea che l'innovazione matematica corrisponda alla chiusura di \"cavit&agrave;\" nello spazio concettuale ha ricevuto una prima formulazione quantitativa con lo studio dei complessi simpliciali di co-occorrenza su articoli scientifici. In tale approccio, i concetti formano i vertici di un grafo e la loro presenza congiunta in un documento genera un simplesso; le classi non banali nei gruppi di omologia simpliciale segnalano regioni concettuali scarsamente integrate. Tuttavia, quando si passa dall'analisi bibliometrica alla scoperta matematica automatizzata &mdash; ambito che ha visto progressi rilevanti con motori neuro-simbolici come AlphaGeometry per la geometria olimpica e benchmark di autoformalizzazione in Lean 4 come LeanEuclid &mdash; emerge un problema fondamentale di identificabilit&agrave; : distinguere una lacuna della rappresentazione da una lacuna epistemica o deduttiva . L'impiego ingenuo di complessi simpliciali standard su un corpus matematico soffre di tre limiti strutturali: Violazione della chiusura ereditaria (downward closure): Un passo dimostrativo che deduce la proposizione $C$ dall'uso congiunto delle premesse $A$ e $B$ costituisce una relazione multi-premessa orientata $\\{A, B\\} \\to C$ . Trattarla come un 2-simplesso $\\{A, B, C\\}$ imporrebbe l'esistenza simmetrica delle facce $\\{A, B\\}$ , $\\{A, C\\}$ e $\\{B, C\\}$ , confondendo l'indipendenza degli assiomi con la loro derivabilit&agrave; reciproca. Proliferazione di falsi cicli (diamanti deduttivi): In qualsiasi teoria assiomatica non banale, due catene deduttive distinte possono diramarsi da un lemma comune $u$ (ad esempio la c",
+      "summary": "Can an algorithm recover the exact future state of a recurrent computational system after&nbsp; \\(T\\) updates when its evolving internal state determines both the next transformation and when that transformation occurs? LHE-&Omega; III - Iri&eacute; ∿ Haenūl introduces a specialized algorithmic architecture for exact fast-forwarding of state-dependent, aperiodic computational systems, combining compressed temporal grammars, finite-state transduction, graph spectral filtering, algebraic invariants and infinite-horizon synchronization certificates. For fixed controller parameters, the temporal component reduces sequential computational complexity from \\[ \\boxed{O(T)\\longrightarrow O(\\log T)} \\] in arithmetic operations, with integer precision growing logarithmically with the requested horizon. The architecture demonstrates substantial potential for advancing the state of the art in exact long-horizon simulation, compressed computation, symbolic dynamics and recurrent computational architectures. 1. Demonstrated computational superiority Experiments involving 65,536 vertices, 4,096 computational layers and one billion state-dependent updates produced the following results. Performance metric Periodic grid Irregular graph Optimized sequential replay 4,594.466 ms 4,585.854 ms LHE-&Omega; III single-thread 2.823 ms 3.787 ms Measured speedup 1,627&times; 1,211&times; Eight-worker execution 0.887 ms 1.113 ms Exact output agreement 100% 100% These comparisons use an optimized sequential baseline that already incorporates algebraic state reduction, precomputed transitions and efficient output reconstruction. Both algorithms begin with prepared graph data. The results demonstrate a substantial advantage even after eliminating most conventional computational redundancy. 2. Exact computation beyond conventional simulation horizons The architecture successfully computed complete final-state arrays after an event count exceeding \\[ \\boxed{10^{1000}} \\] with median end-to-end execution times of 1.019 seconds and 0.903 seconds , including graph loading, numerical proposals, certified threshold compilation, arbitrary-precision temporal computation and output reconstruction. Independent verification reproduced all 131,072 final output words and checked 8,388,608 graph threshold intervals. Both benchmark trajectories were mathematically established to be aperiodic, excluding eventual cycle repetition as an explanation for the acceleration. 3. Exponential computational equivalence A central mathematical contribution establishes the exact cardinality of the initial-state equivalence class preserving an entire sensor history: \\[ |\\mathcal E|=2^{64n-k(1+\\operatorname{rank}_2J)}. \\] For the two experimental systems, this yields \\[ 2^{4,188,370} \\quad\\text{and}\\quad 2^{4,188,994} \\] distinct initial arrays sharing their respective feedback histories. This enables extensive reuse of compiled computational trajectories across different qualified inputs, with measured execution times of 16.34 and 20.31 microseconds per array after preparation and qualification. 4. Infinite-horizon computational prediction The architecture additionally establishes exact synchronization certificates and classifies control levels according to their behavior over infinite time. Control classification Grid Irregular Infinitely recurring 971 884 Transient exclusively 17 0 Permanently unreachable 3,108 3,212 These results enable mathematically justified identification of permanently unreachable computational branches without exhaustive temporal simulation. 5. Where LHE-&Omega; III has the strongest SOTA potential Exact algorithmic fast-forwarding of structured nonlinear feedback systems. Compressed temporal computation across extremely large computational horizons. Aperiodic dynamical system prediction without eventual periodicity assumptions. Infinite-time reachability analysis and symbolic verification. Computational equivalence classification across exponential input spaces. ",
       "tags": [],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Ostruzioni Coomologiche e Path Homology su Fasci Deduttivi: Un Framework Neuro-Simbolico per la Sintesi Guidata di Congetture Formali",
-      "url": "https://zenodo.org/records/25400843"
+      "title": "LHE-Ω III - Exact Fast-Forwarding of Aperiodic Graph Feedback via Compressed Transducers, with 1,211×-1,627× Speedups over Projected Replay at One Billion Updates",
+      "url": "https://zenodo.org/records/25419617"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -1152,46 +648,6 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "Multi-Stage Asymmetric Prompt and KV-Boundary Compression for Variance and Latency Reduction in Local 14B Transformer Inference",
       "url": "https://zenodo.org/records/25410152"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "ddaddfff31b883105e8e62a5",
-      "context_id": "974dffb5cb45a156ba747e51",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark",
-        "calibration"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.1667,
-      "source": "zenodo",
-      "source_context_sha256": "7765d2c6356ebc1d0dd3ed54ddb9368b233b3abdf777403c3b951c116f45030e",
-      "source_published": "2026-12-17",
-      "source_updated": "",
-      "summary": "ContextGuard recovers failed sensor channels from their synchronized peers before an unchanged probabilistic forecaster is called. It estimates regularized cross-channel structure on an early training segment, calibrates a bounded per-channel weight on a later segment, and activates recovery only when the calibrated improvement over the pooled-mean fallback exceeds a fixed threshold. Observed coordinates and clean contexts are returned unchanged, and the method is fitted in closed form from historical data without gradient-based training. This record contains seven files. contextguard-v5.0.0.zip: snapshot of https://github.com/XingjianZhang-dev/contextguard at tag v5.0.0. It holds the method as a Python package; the evaluators, job scripts and pinned environments of all experiments; the analysis scripts that regenerate every table and figure of the article from the run records; the derived per-run metrics, statistical summaries, LaTeX tables and figures; and unit, reference-equivalence and record-consistency tests. contextguard_records_v3.0.0.zip: run records (manifest and window-level result arrays) of 1,760 runs of the original study and 3,184 runs of the first revision: ridge-regression and Ledoit-Wolf reconstruction with and without the calibration gate, a cross-fitted gate, six held-out GIFT-Eval configurations, a third frozen forecaster (TiRex), and native missing-value input. This file is unchanged since version 3.0.0. contextguard_records_v4.0.0_new_sources.zip, contextguard_records_v4.0.0_calibration_baseline.zip and contextguard_records_v4.0.0_helix.zip: run records of 1,761 runs of the second revision. They cover four sensor networks from outside GIFT-Eval (UCI Appliances Energy; Beijing Multi-Site Air Quality with PM2.5, PM10 and NO2) with three forecasters; every ContextGuard cell of the study with the gate calibrated against the deployed fallback; HELIX trained with a ten-times larger budget and three seeds on the primary configurations, and HELIX on held-out configurations and the new networks, with all training logs; and the reference cells of the evaluator checks. These files are unchanged since version 4.0.0. contextguard_records_v5.0.0_gate_variants_primary.zip and contextguard_records_v5.0.0_gate_variants_new_sources.zip: run records of 1,300 runs of the third revision. They separate the two components of the calibration gate, the continuous weight and the threshold, in a 2 x 2 design (ungated, weight only, threshold only, complete gate, with the topology reference) on the 160 primary cells and on 80 cells of the four sensor networks, with Chronos-2 and TimesFM 2.5, and include 100 runs that check the reuse of forecasts in the evaluator. Every run records its dataset fingerprint and model hash, and every record file carries SHA-256 checksums of its contents. In the repository, \"make records\" downloads the six record files, verifies them and unpacks them into one folder. Benchmark data (GIFT-Eval; UCI Machine Learning Repository) and model weights (Chronos-2, TimesFM 2.5, TiRex) are not redistributed; they are referenced by pinned revisions and hashes.",
-      "tags": [
-        "time-series foundation models",
-        "sensor dropout",
-        "missing data",
-        "probabilistic forecasting",
-        "reproducibility"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "ContextGuard: Reliability-gated repair for frozen time-series foundation models under sensor dropout",
-      "url": "https://zenodo.org/records/25400777"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -1460,6 +916,46 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
+      "candidate_id": "8a711d5e83a3009a219995e7",
+      "context_id": "e6edc93f7d4e9da3c530c088",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "proof checker",
+        "proof checking"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.9167,
+      "source": "zenodo",
+      "source_context_sha256": "6122cb25c54daffbe9f2025927b243d796b0989a5c08f678ff79fe1b876a69ee",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "A round of the Lean Kernel Arena : a snapshot of the benchmark results for proof checkers of the Lean theorem prover, comprising the rendered result site, the raw results as results.json, and the test suite the round was run against. Results are only comparable within a round, since the checkers, the tests and the Lean version they are measured against all change between rounds.",
+      "tags": [
+        "Lean",
+        "theorem prover",
+        "proof checking",
+        "kernel",
+        "benchmark"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Lean Kernel Arena, Round 2026-12",
+      "url": "https://zenodo.org/records/25419625"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
       "candidate_id": "af1641c246c315d9068672bd",
       "context_id": "6485725a3bbd127a6c50d275",
       "delivery_preview_only": true,
@@ -1676,50 +1172,6 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "b6d16ec4ce7ff3ee3dec7f44",
-      "context_id": "45fcfca642e67f3f1e838a60",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "replication",
-        "verification"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.9583,
-      "source": "zenodo",
-      "source_context_sha256": "c51ac873c0ab354d377aeb53b3e705f9f1869bd6d2c577dab808b17eafd9728f",
-      "source_published": "2026-12-18",
-      "source_updated": "",
-      "summary": "Python code, notebooks, synthetic experiments, saved optimization certificates and historical research protocols accompany the two linked preprints. The materials include rational arithmetic checks of market accounting, majority capacity and reporting precision, alongside linear programming checks of synthetic attribution decisions. Extract the complete ZIP to a short path, verify SHA256SUMS, install the pinned requirements in a fresh virtual environment and follow README.txt to run python -m scripts.phase12_verify and python -m scripts.phase14_certify --verify from the specified certificate directory. Keep assertions enabled. The first command rewrites a comparison file, so repeat integrity checks on a fresh extraction. Verification.txt reports successful local checks by the author using Python 3.14.7. These checks verify saved synthetic certificates. They do not establish independent external replication or proof review. Licensed CRSP/WRDS records are excluded. Historical reconstruction requires appropriate third-party access and may require additional dependencies and path configuration. The historical protocol was recorded internally and was not publicly preregistered.",
-      "tags": [
-        "Computational reproducibility",
-        "Financial mathematics",
-        "Python",
-        "Exact arithmetic",
-        "Optimization certificates",
-        "Linear programming",
-        "Performance attribution",
-        "Adaptive disclosure",
-        "Numerical verification",
-        "Research software"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Computational Replication Materials for Fixed and Adaptive Disclosure and One-Field Attribution Certificates",
-      "url": "https://zenodo.org/records/25400237"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
       "candidate_id": "06f4e46d0ede5ca677bb7a22",
       "context_id": "472e14abf648c6c5e3573d23",
       "delivery_preview_only": true,
@@ -1750,43 +1202,6 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "GeoAI for Cities: Building Class Identification via Neural Network-Based Analysis of Overhead Imagery — Reproducibility data and code",
       "url": "https://zenodo.org/records/25399905"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "3f5b49b68bc1df841558ebcc",
-      "context_id": "aba5f4d6a8d1663f48b7f171",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "calibration"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.7917,
-      "source": "zenodo",
-      "source_context_sha256": "dc3559c7b90fd5f305f2a67f5d4027ad0e6f623c60ccfab1cb11bda3c73685df",
-      "source_published": "2026-12-18",
-      "source_updated": "",
-      "summary": "Concluding the ⁶&Pi;₄&ndash;⁶&Pi;₃ architecture. A theoretical model remains an unfinished bridge until observation meets geometry. I leave these complete notes as a tribute to women in science, hoping that one day a woman physicist will be the first to find these signatures in nature and bring this framework to life, and wishing still to witness it.&nbsp; Time to let the model breathe beyond the boundaries of physics... ----------- Added 18-19th Dec, 2026 Atomic Masses and Spectra: Protonic and Neutronic Shell Configurations and Germanium-73 Spectroscopy This section analyzes the internal geometric torsion of the protonic icosahedral structure and its projection onto nuclear magic numbers, multi-nucleon shell configurations, and high-precision atomic spectroscopy. 1. Fractal Torsion Scales and Nuclear Magic Numbers The internal torsion mechanism of the proton is governed by the logarithmic fractal scale log₁₀(9) &asymp; 0.9542425, which projects via a 5/3 geometric factor onto the fundamental 1.59 GeV scale and couples to the leptonic loop through the charge invariant 102 and the &pi;-excess excitation (&asymp; 0.00226225). Within the 10 torsional axes of the icosahedron: The lower magic numbers (2, 8, 20) define the internal torsional capacity of the icosahedral core. The upper magic closures (28, 50, 82, 126) and the theoretical superheavy shell at 186 (= 114 + 72) emerge from the collective torsional action of the icosahedron against the 233.25 GeV bounding membrane, following nested base-3 decompositions. Neutronic shell configurations arise when internal protonic torsion suctions the 108 antimatter membrane&mdash;anchored to the 3D&ndash;6D boundary (216 = 126 + 90) with a tunnel winding number of 5&mdash;into an inverted ziggurat or bellows topology. 2. High-Precision Spectral Analysis of Germanium-73 (⁷&sup3;Ge) Applying this 3D&ndash;6D geometric framework to ⁷&sup3;Ge (Z = 32, N = 41, A = 73; nuclear mass energy 67.92 GeV; effective mass scaling m = 1.59 m₀) reproduces key experimental observables across nuclear and solid-state regimes: Detector Ionization and High-Energy Gamma Transitions: The charge-to-membrane ratio Z/108 = 0.296296... (scaled to 2.96) directly yields the standard experimental mean electron-hole pair creation energy in cryogenic high-purity germanium (HPGe) detectors (&epsilon; = 2.96 eV at 77 K), the relaxation timescale of the first isomeric state (⁷&sup3;ᵐ&sup1;Ge, T₁/₂ &asymp; 2.91&ndash;2.96 &mu;s), and&mdash;upon doubling&mdash;the 5.9 MeV high-energy photon transition (2 &times; 2.96 MeV = 5.92 MeV). Nuclear Recoil Thresholds: Combining the 1.02 charge invariant with the 3.975 residual anchoring factor (0.3975 = 1.59 / 4) reproduces the 255 eVₙᵣ nuclear recoil threshold alongside the 168 eVₙᵣ low-energy calibration threshold measured in coherent elastic neutrino-nucleus scattering (CE&nu;NS) experiments. Isomeric States, Gamma Cascades, and n_TOF Cross Sections: Scaling the primary 7/2⁺ &rarr; 9/2⁺ transition (68.7544 keV) and the metastable levels (e₁ = 13.2845 keV and eₘ₂ = 66.725 keV) against the 0.3975 reference recovers the isotopic atomic mass of ⁷&sup3;Ge (72.92346 u), the 168 keV gamma harmonic, and the 0.0036255 excitation residual&mdash;matching the 3625.5 keV nuclear resonance fluorescence level, the 362.5 keV thermal-neutron capture line, and the CERN n_TOF Maxwellian-averaged capture cross sections (⟨&sigma;⟩₃₀ ₖₑᵥ = 362 mb and ⟨&sigma;⟩₄₀ ₖₑᵥ = 296 mb). Nucleon Separation and Binding Energies: Scaling the one-neutron separation energy (Sₙ = 6.78294 MeV), one-proton separation energy (Sₚ = 9.9982 MeV), and total nuclear binding energy (B = 635.468588 MeV) by 1.59 GeV isolates the exact integer scale 4 =1.59/0.3975 and the 1/3 quark torsional defect. Furthermore, comparing the baseline evaluated uncertainty (&plusmn; 0.0144 keV) of the 68.7544 keV transition against recent reevaluations (&plusmn; 0.0037 keV, Todd et al., arXiv:2612.16131) confirms that the intrinsic dispersion i",
-      "tags": [
-        "Beyond Standard Model (BSM), Extra Dimensions, Brane-world Models, Higgs Mechanism, Tau Lepton Decay",
-        "3D-6D Higgs membrane, 6Π4-6Π3 architecture, 39.75 MeV threshold, Proton decay, Proton decay channels",
-        "Atomic masses, Nuclear spectroscopy, Nuclear magic numbers, Icosahedral proton structure, Germanium-"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "The $39.75\\text{ MeV}$ Boundary Scale: Mass Injection and Couplings in the 3D-6D Higgs Membrane",
-      "url": "https://zenodo.org/records/25400565"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -1831,8 +1246,8 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "2c3b232b71b69d5f37553f09",
-      "context_id": "c310a437653cad34088af952",
+      "candidate_id": "bfa2dddf259d40ad2ce585d9",
+      "context_id": "1ff8b3969b288eea3562b804",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "formal_proof_verification::CONTROL",
@@ -1846,21 +1261,29 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "benchmark",
-        "drat"
+        "ablation",
+        "benchmark"
       ],
       "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.5417,
+      "score": 5.7083,
       "source": "zenodo",
-      "source_context_sha256": "894cdac6bcc7a383ee6265738e1d310d7c8f3a702eea13f2d68e0dabdd26f44d",
-      "source_published": "2026-12-18",
+      "source_context_sha256": "e692cffdbb95adc910754b306c2c7d0bbbd8e858fa0632dad4a2af0c8a648308",
+      "source_published": "2026-12-19",
       "source_updated": "",
-      "summary": "This record contains the data, code and analysis scripts supporting the article \"Off-site fitted charges extend QM/MM electrostatic embedding to atomic multipoles at point-charge cost\" (E. Black, S. Bonfrate, T. Fay, M. Huix-Rotllant). Off-site fitted charges (OFC) represent the atomic multipoles of a quantum-mechanical region as point charges placed on Lebedev-type sites around each atom. This gives multipolar QM/MM electrostatic embedding at the cost of a point-charge model.&nbsp;Contents, organised by section of the article: 2_method : Lebedev point sets and quadrature levels. 4.1_accuracy : electrostatic potential and response benchmark on 73 molecules (including the Kramer set), conformers, ion scans and molecular electrostatic potential maps. 4.2_cost : timings for Ace-(Ala)n-NMe peptides in water. 4.3_boundary : link-atom treatment of the alanine dipeptide. 4.3_dynamics : QM/MM molecular dynamics (energy conservation, chloride in water, pyrazine). common : geometries and reference data. code : the implementation of the method (interfaced with OpenMM and PySCF) and shared plotting utilities. Each folder contains the raw inputs and outputs, the analysis scripts, and the scripts that produce the tables and figures of the article and its Supplementary Information. README.md explains how to rerun everything, and environment.txt lists the software versions.",
-      "tags": [],
+      "summary": "Goal-directed molecular generation benchmark accompanying MANGO (ChemRxiv v1). Evaluates MANGO priors (15 GuacaMol ablations and 3 CuMAr priors) alongside ACEGEN, REINVENT4, and DrugEx under a shared canonical-isomeric SMILES oracle and deduplication ledger across a 24-task GuacaMol/PMO paper panel and a 25-task audit panel (including Valsartan SMARTS). Includes 2,625 archived score trajectories, summary tables, reproduction scripts, and generator patches.",
+      "tags": [
+        "molecular generation",
+        "benchmark",
+        "reinforcement learning",
+        "de novo drug design",
+        "cheminformatics",
+        "smiles",
+        "goal-directed optimization"
+      ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Data and code for \"Off-site fitted charges extend QM/MM electrostatic embedding to atomic multipoles at point-charge cost\"",
-      "url": "https://zenodo.org/records/25399839"
+      "title": "MANGO goal-directed generation benchmark",
+      "url": "https://zenodo.org/records/25420018"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -1982,6 +1405,530 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "An Intelligent Computing Framework for Rice Yield Prediction and Monitoring Using Hybrid AI, Remote Sensing, and WebGIS Technologies in Nigeria",
       "url": "https://zenodo.org/records/25391036"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "a3f36ef9cbb93825667ade5f",
+      "context_id": "f944d98119ceb2d2445cdb6a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "sat"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.4167,
+      "source": "zenodo",
+      "source_context_sha256": "8f502cbda1462d903e0d96184d708fb271951bd0098fa0b5e06d1139c8f5c96b",
+      "source_published": "2022-02-28",
+      "source_updated": "",
+      "summary": "Introduction: Cognitive impairment has been found in all stages and subtypes of multiple sclerosis (MS). It has a broad negative impact on the lives of people with MS independent of physical symptoms. Perhaps the most severe and far-reaching effect is unemployment, which results in extensive personal, social, and financial costs. Cognition has been linked to unemployment in many countries and shown to mediate the effects of disability on employment status. Aim: The primary aim of this study was to assess social functioning in the context of activities of daily living and employment in patients with MS and to find a correlation between them and cognitive performance in these patients. The secondary aim was to find an association between employment and factors such as demography, emotional factors, and disease progression. Materials and methods: The research included a study group of 100 patients with MS meeting the defined exclusion and inclusion criteria, and a control group of 40 healthy subjects. Disability was assessed with the Expanded Disability Status Scale (EDSS). The employment status was appraised in interviews with the subjects. The patients were divided into two groups: employed (working on a full-time or part-time job) and unemployed (not-working). The study aimed to assess the cognitive performance of all subjects. We examined cognitive domains such as short-term memory, psychomotor speed, and executive functions with a battery of neuropsychological tests. Results: We found a connection between performance on neuropsychological tests and employment and engagement in activities of daily living. Another main conclusion of our study is that unemployed are older patients with longer duration of disease. They have excessive fatigue and unsatisfied results and impairment of memory functions. As to the reasons we found in our study for losing a job, some identified factors are the presence of excessive fatigue (44%), movement disorders (41%), cognitive impairment (30%), pain (15%), dizziness (15%), dexterity (11%), emotional disorders, bowel and bladder disorders (7%), visual deficit (7%), and heat sensitivity (4%). Conclusions: Unemployed patients have severe depressive symptoms.",
+      "tags": [
+        "cognitive functions",
+        "disability",
+        "EDSS",
+        "employment",
+        "social activities"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Correlation between cognitive abilities and social functioning in patients with multiple sclerosis",
+      "url": "https://zenodo.org/records/25410515"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "83843044372534433386d886",
+      "context_id": "18ea0849f803869bdbc41f53",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "sat"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.4167,
+      "source": "zenodo",
+      "source_context_sha256": "6ba77cdc0355635d11307e066f26677b8d4e0fea9d3e287ef6bb8f17fe3031cb",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "El presente documento de trabajo desarrolla un constructo acad&eacute;mico de car&aacute;cter metodol&oacute;gico e integrador, orientado a la gobernanza de la complejidad anal&iacute;tica desde la Ingenier&iacute;a Industrial. La investigaci&oacute;n cuestiona la premisa de que una mayor disponibilidad de datos, herramientas y capacidades de procesamiento necesariamente se traduce en una reducci&oacute;n de la incertidumbre, una mejora predictiva o una mayor eficiencia sist&eacute;mica. A partir de un banco de pruebas observacional con referencia probabil&iacute;stica conocida, controles sint&eacute;ticos y ejemplos industriales hipot&eacute;ticos, se propone una arquitectura de evaluaci&oacute;n incremental que articula teor&iacute;a de la informaci&oacute;n, estad&iacute;stica aplicada, teor&iacute;a de decisiones, evaluaci&oacute;n econ&oacute;mica y pensamiento sist&eacute;mico. El aporte diferencial reside en establecer criterios para justificar la incorporaci&oacute;n, integraci&oacute;n, mantenimiento, consolidaci&oacute;n o retiro de herramientas anal&iacute;ticas, considerando su complementariedad, redundancia, interferencia y saturaci&oacute;n. La propuesta incorpora una ficha operativa de evaluaci&oacute;n y un suplemento reproducible que facilita el escrutinio independiente de los resultados. Su alcance es metodol&oacute;gico y exploratorio, quedando abierta su validaci&oacute;n en entornos organizacionales reales. M&aacute;s que promover la acumulaci&oacute;n de capacidades anal&iacute;ticas, el trabajo plantea la necesidad de gobernar su utilizaci&oacute;n en funci&oacute;n del valor incremental que generan.",
+      "tags": [
+        "gobernanza analítica",
+        "incertidumbre",
+        "predictibilidad",
+        "complementariedad",
+        "eficiencia sistémica",
+        "ingeniería industrial",
+        "C12",
+        "C15",
+        "C53",
+        "D81"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "¿Más datos, menos incertidumbre? Una arquitectura de evaluación incremental para la gobernanza de la complejidad analítica desde la Ingeniería Industrial",
+      "url": "https://zenodo.org/records/25401529"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "c2f665b946c58dbc33618076",
+      "context_id": "318ad4394c4cb44ed249769d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "51a05f811acc951de83cc3b03b4a6f4c511e2f54e75b1d1279ed841dc69da480",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "We refute Shi, Yau and Zuo's Conjecture 4.79 (Izvestiya: Mathematics 88, 2024, §4.6, p. 1217) over every finite field by realizing Draisma's diagonal matrix pencil on a square-zero ideal. Over a field of order q the criterion holds through q ideal generators when dependence means that some generating tuple passes the colon test. At q+1 generators every failure contains this pencil up to changes of bases. Two value ideals then suffice.",
+      "tags": [
+        "trureturing",
+        "short note",
+        "trureturing-note:shi-yau-zuo-t-principal-4-79"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "A sharp finite-field counterexample to the T-principality conjecture of Shi, Yau and Zuo",
+      "url": "https://zenodo.org/records/25419793"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "0c2b502015b8cab812cee858",
+      "context_id": "727a1ddfb34eaddea5523144",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "zenodo",
+      "source_context_sha256": "8f2cbeef3b30a29215d2822199a35a28f4caa8853ad1b3acf2b335a4d3c274f8",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "Data, Stata code, log file, codebook and dated analysis plan for a study of generalised trust and public finance. The package holds a world panel of 365 country-waves in 113 countries (World Values Survey and European Values Study trust; IMF general government expenditure and revenue; IMF tax revenue and grants; IFPRI sector expenditure) and a European panel of 880 country-years in 30 countries (European Social Survey trust; Eurostat social protection benefits split into structural and cyclical parts). The do-file reproduces every estimate, test and data figure from the two data files; the log is from the author's own run. The analysis plan file reproduces the plan written before estimation, its amendments, all departures from it, and the list of exploratory analyses.",
+      "tags": [
+        "generalised trust",
+        "government expenditure",
+        "social protection",
+        "state capacity",
+        "developing countries",
+        "panel data",
+        "replication",
+        "government revenue"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Replication data and code: trust, government expenditure, revenue and social protection in 113 countries, 1981-2023",
+      "url": "https://zenodo.org/records/25420086"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "5cfda8b4d7533a8612175024",
+      "context_id": "6b67db9c5c62e4830a67dd24",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "zenodo",
+      "source_context_sha256": "88cd37565a889a207ac17c732ab990c9f0696fc139b37eeb5171780992b282c5",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "Amendments (A1 to A11) and complete self-contained v0.8 replication package for the protocol registered at https://osf.io/gv5d8/. Version v3 adds README.md, CC BY 4.0 LICENSE, full PRISMA screening and reliability workbooks, portable relative-path scripts, month-only date provenance, strictly constant 2030 EU electricity inputs (0.2113 USD/kWh) and deduplicated output tables.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Protocol amendments log (A1 to A11) and v0.8 replication package: Cheaper for whom? A systematic review of ZET TCO assumptions",
+      "url": "https://zenodo.org/records/25403174"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "43cb7e2c1b5982d7e297c38a",
+      "context_id": "4e504530f79978b439278970",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "zenodo",
+      "source_context_sha256": "541d8737a6d33aeef478e276b70111c70febde0e1150117598103684a0499bd2",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "Analysis code, derived result tables and a SHA-256 reproducibility manifest for the manuscript \"Proteome-wide cis-pQTL Mendelian randomization of uterine fibroids: replication, colocalization, single-cell and safety analyses of CD109\". Contents: code/ (48 analysis scripts, Python 3 and R 4.4.3), results/ (176 derived tables: discovery MR, replication, colocalization, SuSiE credible sets, conditional and multivariable MR, reverse MR, phenome-wide MR, single-cell summaries, therapeutic-window tables), manifest/ (core evidence manifest, project manifest, SHA-256 checksums), README.md, LICENSE (CC BY 4.0) and CITATION.cff. All input data are publicly available (GWAS Catalog accessions, GEO GSE162122, GTEx v8, FinnGen R13, UniProt Q6YHK3, Open Targets Platform) and are not redistributed here; no individual-level data are included.",
+      "tags": [
+        "uterine fibroids",
+        "CD109",
+        "Mendelian randomization",
+        "colocalization",
+        "single-cell RNA sequencing",
+        "proteomics",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Proteome-wide cis-pQTL Mendelian randomization of uterine fibroids: replication, colocalization, single-cell and safety analyses of CD109 - code, derived tables and reproducibility manifest (v1.0.0)",
+      "url": "https://zenodo.org/records/25405652"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "f6e108d1b6c78f42887bf862",
+      "context_id": "e306cf347ee7119acde62307",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "zenodo",
+      "source_context_sha256": "d049cfdc525d16c449975cb4314226f35373035fd1494f3a54cbc27c0f5843db",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "DeepEarth is an open-source finite-element code for subduction-zone and mantle-convection models, built on PETSc through petsc4py. It solves the incompressible Stokes equations with temperature- and strain-rate-dependent viscosity, coupled to the energy equation, with Taylor-Hood elements on triangles (P2-P1) or quadrilaterals (Q2-Q1), fully implicitly with Newton's method. Every solver, preconditioner and nonlinear method can be chosen at run time; the defaults use geometric multigrid with a Schur-complement field split, MPI-distributed DMPlex meshes, and run on GPUs through PETSc's CUDA, HIP or Kokkos backends. The release includes the benchmark inputs, scripts and results (Blankenbach et al. 1989, van Keken et al. 2008, Wilson and van Keken 2023, Tosi et al. 2015, SolCx/SolKz, manufactured solutions) and the comparison harness for ASPECT and CitcomCU. Manual: https://vbhavsar16.github.io/DeepEarth/",
+      "tags": [
+        "geodynamics",
+        "subduction",
+        "mantle convection",
+        "finite elements",
+        "PETSc",
+        "multigrid",
+        "GPU"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "DeepEarth: PETSc-based modelling of subduction zones and mantle convection",
+      "url": "https://zenodo.org/records/25403093"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "7775635f043aff056800579b",
+      "context_id": "c5ef726cee38f22d8cea0a5b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "zenodo",
+      "source_context_sha256": "41e176359556ae4b1445b795d7b69c185ce59711abd8d1cce490911e7abcb28c",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "A single zero-dependency Python suite audits all nine qubits, all twelve tunable couplers, and all twenty-four directed mid-circuit measurement edges of QuTech's Tuna-9 processor directly from cloud cQASM 3.0 &mdash;catching intermittent q[0] readout latches, chip-wide 1Q orientation parity ( s_X s_Y s_Z = &minus;1 vs. QX emulator), sub-microsecond coupler memory on CZ(1,4) , and real-time non-stationary drift via an exact common-filtration hybrid martingale ( E_hybrid ) paired with full-bandwidth DFT scanning. Version 2.0.3 provides the fully sanitized, self-runnable diagnostic and compiler-guardrail release ( github.com/kadlecr/tuna9-xray ) validated across Waves 1&ndash;8 (&gt;1,400 live hardware jobs, &gt;18.8M shots on Tuna-9 ): tuna9_xray_suite.py (34 quick / 71 full jobs, 4/4 exact 9-qubit statevector self-tests): Covers SPAM &amp; checkerboard crosstalk ( M0 ), 3-axis orientation parity &amp; within-shot reset ( M1 ), bipartite T1 &amp; Ramsey detuning ( M2 &ndash; M3 ), 12-edge 10&times;CZ plasmon/leakage stress ( M4 ), Mirror RB with pairwise covariances, Two-Mirror Bell-Walsh, 1Q amplitude ladder, unpooled Bell lower bounds &amp; 4&times;CZ complex conditional-phase demodulation ( M5 ), coupler reload &amp; DD contrast ( M6 ), all 24 directed MCM edges ( M7 ), and duration-matched Shadow Sentinel, Mermin-3 &amp; drift canaries ( M8 ). tuna9_realtime_xray.py v2.0.1-M9 : Real-time single-shot raw_data monitor combining the exact finite-exchangeability E_hybrid martingale (Ville bounds) with a full-bandwidth DFT periodogram sentinel. tuna9_protected_compiler.py v2.0.0 : OpenSquirrel compiler guardrails implementing Zero- Rz physics isolation, 600 ns measurement ringdown, (2,4)||(5,7) parallel-CZ serialization, CZ(4,6) wait(2) seam guard, I_XX echo, and single- X Clifford frame generation. Software license: MIT. Associated characterization preprints: Concept DOIs 10.5281/zenodo.25326224 (Preprint #4, v2.0.0 ), 10.5281/zenodo.25218197 , 10.5281/zenodo.25218331 , 10.5281/zenodo.25218366 . AI-assisted research tooling developed, verified, and supervised by Robert Kadlec (Masaryk University).",
+      "tags": [
+        "quantum hardware diagnostics",
+        "QuTech Tuna-9",
+        "cQASM 3.0",
+        "OpenSquirrel",
+        "superconducting qubits",
+        "benchmarking",
+        "Quantum Inspire"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "TUNA9-XRAY v2.0.3: Self-Runnable Unified Gate-Level & Time-Resolved Diagnostic Suite for QuTech Tuna-9",
+      "url": "https://zenodo.org/records/25419903"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "f880cc5e2741547fbcc24308",
+      "context_id": "a2197c3c918636efaa580f8c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "zenodo",
+      "source_context_sha256": "fdff9585ffffad149e4cc9b455b4597934f13c2dc3a348210e0f8f10e237abed",
+      "source_published": "2026-12-18",
+      "source_updated": "",
+      "summary": "This record contains the official artifacts accompanying the paper DroidVaryBench and DroidFuse: Benchmarking and Improving Android Third-Party Library Detection under Fine-Grained Code Transformations . The artifacts include: DroidVary and DroidFuse source code. The DroidVaryBench dataset. Runnable examples for benchmark construction and TPL detection. Documentation for artifact access and execution. Please refer to README.md for detailed instructions.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "DroidVaryBench and DroidFuse",
+      "url": "https://zenodo.org/records/25377636"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "efe496f9554b8746a05aafa5",
+      "context_id": "e44572c1b0672769309584cd",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.3333,
+      "source": "zenodo",
+      "source_context_sha256": "49ffde91550724fc01075249c40e4106b8e986bccffc744bd115d7f5cc989691",
+      "source_published": "2026-12-18",
+      "source_updated": "",
+      "summary": "Pneumonia continues to be a significant source of mortality in children. Therefore, there is a need for quick diagnosis from CXRs. Even with high diagnostic accuracy, CNNs remain a black-box with noise reliance. This represents a significant challenge for their use in the clinical arena. Herein, we describe an attention-based deep learning approach with a DenseNet121 backbone and Convolutional Block Attention Module (CBAM). This model was trained and tested in the \"Chest X-Ray Images (Pneumonia)\" dataset, made publicly available by the Guangzhou Women and Children's Medical Centre (5,863 Images). Using a dedicated test set of 624 images, the framework herein attained an accuracy of 87.18%, a precision of 0.88, a recall of 0.87, and an AUC of 0.94. The computational footprint of the DenseNet121-CBAM framework is significantly less than baseline models such as ResNet50, without a significant reduction in performance. Furthermore, Grad-CAM was employed to visualize the model's attention which confirmed the model's targeting of lung opacities rather than background noise. Finally, the work herein used attention-based explainable AI in order to improve the transparency of computer- aided diagnosis.",
+      "tags": [
+        "Deep Learning, Explainable AI (XAI), Pneumonia Detection, Chest X-ray (CXR), Attention Mechanism, Co"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "An Attention-Guided Deep Learning Framework for Explainable Pneumonia Detection from Chest X-Ray Images",
+      "url": "https://zenodo.org/records/25390950"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "e27ef7aa3304e18fe4cf0370",
+      "context_id": "7f44ae7cdfb7003d67e32d40",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.3333,
+      "source": "zenodo",
+      "source_context_sha256": "b84a1956d76776325d603051a15979338cd08595d37726661c72ee8c4548897d",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Sentinel-2 mangrove threshold and processing-baseline evidence map: derived tables and audit records",
+      "url": "https://zenodo.org/records/25408250"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "c30470ffd49104011093ad3c",
+      "context_id": "dffaff16607aae2ec2d25cf0",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2917,
+      "source": "zenodo",
+      "source_context_sha256": "b728201ae32c80f803a62d1243393107fcbe5090f6103bde392e27eb00393297",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "抄録 Fisher expansion preserves the ordered-lasso property of connected simple cubic graphs. Full expansion always gives it, and expansion of all but one vertex gives it precisely when the base is not K₄. Separately, every Fisher expansion of a reciprocal table supplied with a staged one-exit certificate admits a new certificate. Six positive near-slot records of the parent determine the root descriptor for a fixed 504-target template, allowing a paired-root tree to use an outward port. This yields forward closure of the certified class and the inherited strong-operator approximation consequences. We verify explicit 110- and 128-element tables outside both the matching-cut and ordered-lasso criteria. The 128-element example is certified by the borrowed-tree template, although the older two-cyclic-split hypothesis fails. No conclusion is made about inverse contraction or arbitrary height-three embeddings. 検証範囲(Lean で形式検証した範囲と未検証部分) For finite connected simple cubic graphs, a single Fisher expansion preserves the ordered-lasso condition, full expansion gives it, and expansion at all but one vertex does so exactly when the base is not the four-vertex complete graph. Separately, a parent reciprocal table with a staged one-exit certificate passes that condition forward under every Fisher expansion. The borrowed-tree construction uses six positive near-slot records and a fixed 504-target template. Included exact replays verify the scoped finite controls and 110- and 128-element examples. No Lean formalization is claimed. This is forward closure and the inherited relative strong-operator approximation result, not inverse contraction, full weak residual finite dimensionality, or a general Problem 7 result.",
+      "tags": [
+        "reciprocal orthomodular lattices",
+        "Fisher expansion",
+        "cubic graphs",
+        "ordered lassos",
+        "staged one-exit certificates"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Fisher expansion and relative certificates for cubic reciprocal lattices",
+      "url": "https://zenodo.org/records/25401487"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "4c8d899181420e4b076fc9ed",
+      "context_id": "dc6242917f6a230e94c04291",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2917,
+      "source": "zenodo",
+      "source_context_sha256": "27a8b1250dc789601c16447d636f266dea2c0360f8ad95706aa15379dda8f81b",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "抄録 For one literal reciprocal orthomodular lattice with 92 elements, we extend a 3644-record staged one-exit calculation by sixteen two-exit records. The additional rules treat a nonzero near-pair residual, whole signed literals, and split negative mates. The completed atlas gives strong-operator density of strong Hilbert-lattice charts in the full weak space, and effective relative approximation from every valid weak column name, over either the real or the complex field. 検証範囲(Lean で形式検証した範囲と未検証部分) The theorem concerns one specified 92-element reciprocal orthomodular lattice. On the standard real or complex separable Hilbert space its strong charts form a dense Gδ in the full weak space for the pointwise strong operator topology. From a supplied valid weak column name and rational positive radius, one can compute a strong chart in that neighbourhood relative to the name, retaining the finite-prefix closure with a fixed scalar tail when the input lies there. The exact replay verifies 3,644 ordinary signed cells and the 16 additional two-exit records, as well as finite control cases. This is not general Problem 7, finite-dimensional strong embeddability, finite weak norming, or residual finite dimensionality. No Lean formalization is claimed.",
+      "tags": [
+        "reciprocal orthomodular lattices",
+        "strong operator topology",
+        "two-exit residual rules",
+        "Hilbert-lattice charts",
+        "effective relative approximation"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Two-exit residual rules for a 92-element reciprocal lattice",
+      "url": "https://zenodo.org/records/25401593"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "f849404eadc1eda363618297",
+      "context_id": "da23d846a4586409649bfbc5",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2917,
+      "source": "zenodo",
+      "source_context_sha256": "cebae12e186befceb6871e2269d3d45d301e00a991be1e17b05eac2ba39eb135",
+      "source_published": "2026-12-18",
+      "source_updated": "",
+      "summary": "抄録 Let a finite-dimensional real or complex Hilbert space H have a fixed orthogonal decomposition ⊕ᵢ Aᵢ, and take D = S⊥ for a subspace S. An orthogonal partition H = ⊕ᵢ Zᵢ with Zᵢ ⊥ P_D Aᵢ exists exactly when positive effects on D, supported on D ∩ Aᵢ⊥, can be chosen to sum to I_D. Moreover, in any specified cyclic order the ranks of Zᵢ can be the old ranks shifted by one place. A cyclic linear cost forces simultaneous rank bounds on the effects, after which their minimal dilation fits inside the original carrier. In scalar coordinates this gives projective perfect exclusion of n pure states whenever positive-operator-valued exclusion is possible and the ambient dimension is at least n. This uses no independence assumption on the states. For mixed states the sum of input support dimensions is a sufficient and worst-case sharp ambient rank budget. The weak partition theorem does not preserve a prescribed tuple of effects or assert strong lattice embeddability. 検証範囲(Lean で形式検証した範囲と未検証部分) The manuscript proves a finite-dimensional real and complex weak partition equivalence on the same carrier, with cyclically shifted ranks. It covers exact pure-state exclusion with indexed outcomes when ambient dimension is at least the number of inputs, and a sufficient, worst-case sharp mixed support-rank budget. It does not assert visible outcomes on dependent spans, retain an arbitrary fixed tuple, prove a strong Hilbert-lattice chart, or extend the result to infinite dimension. Offline replay checks five finite controls; no Lean formalization is claimed.",
+      "tags": [
+        "orthogonal projections",
+        "rank reduction",
+        "quantum state exclusion",
+        "Naimark dilation",
+        "weak projection signs"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Cyclic rank reduction and same-space lifts for weak projection signs",
+      "url": "https://zenodo.org/records/25407694"
     }
   ],
   "schema": "janus.beetle.repo_memory_batch.v1",
