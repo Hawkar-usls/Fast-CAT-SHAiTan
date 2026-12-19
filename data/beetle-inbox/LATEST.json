@@ -1,5 +1,5 @@
 {
-  "batch_id": "4f85aec96e923c815af5",
+  "batch_id": "75e3283e81a21120bd04",
   "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
   "fragment_count": 1,
   "fragment_index": 1,
@@ -48,8 +48,8 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "4f693a154c8d2903e1a48b90",
-      "context_id": "e36147e324655102a3881321",
+      "candidate_id": "454af5d33bdf98079f0767d9",
+      "context_id": "cf03794509638cf79001bcc7",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "formal_proof_verification::REVERSE",
@@ -63,24 +63,34 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "bidirectional",
-        "reconstruction"
+        "reconstruction",
+        "verification"
       ],
       "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.125,
-      "source": "arxiv",
-      "source_context_sha256": "29b45762569408c5c90cceac9ae152a845fcc86ec9c043b9e789287853185d27",
-      "source_published": "2026-12-17T06:40:49Z",
-      "source_updated": "2026-12-17T06:40:49Z",
-      "summary": "Human motion and egocentric vision are inherently coupled, allowing humans to anticipate what they see from how they move, and infer how they move from what they see. Yet existing approaches largely model these two directions separately, overlooking their reciprocal dependencies. In this paper, we introduce SeeMo, a human motion world model that unifies motion-conditioned future video generation (See as I Move) and 3D motion reconstruction from egocentric video (Move as I See). Our key insight is that these complementary capabilities can emerge by learning only how independently pretrained video and motion generators interact, without jointly retraining them. To this end, we propose Visuomotor Bridges (VMBs), a bidirectional conditioning mechanism that connects frozen generators through joint attention, allowing either modality to serve as a condition or generation target while mutually exchanging information. Furthermore, VMB exploits temporal correspondence through Temporally Local Grouped (TLG) Attention, improving both performance and computational efficiency. By keeping both generators frozen, SeeMo preserves their pretrained generative priors and retains their original conditioning capabilities, enabling flexible inference pipelines such as text-guided motion reconstruction without additional training. Extensive experiments show that SeeMo achieves 6.6% lower PA-MPJPE than the strongest GT camera conditioned baseline without requiring camera trajectories, while reducing motion conditioned video FVD by 28.9% compared with EgoControl.",
+      "score": 6.0833,
+      "source": "zenodo",
+      "source_context_sha256": "fde52204c9097aa5e952dce9e673e833c93e7d3f41341151fd37fa591444c33d",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "This software archive accompanies the study entitled &ldquo;Cross-Cancer Transcriptional Architecture Reveals Distinct Patterns of Gene-Contribution Concordance in Three Gynecologic Malignancies.&rdquo; The study investigates dominant transcriptional organization and functional gene-contribution concordance across 1,271 primary tumors from three publicly available The Cancer Genome Atlas (TCGA) cohorts: cervical cancer (TCGA-CESC, n = 304), ovarian cancer (TCGA-OV, n = 426), and uterine corpus endometrial carcinoma (TCGA-UCEC, n = 541). The analytical framework integrates independent within-cancer principal component analysis, principal-angle-based subspace comparisons, gene-contribution quantification, Hallmark-based functional attribution, normalization sensitivity, tumor-purity-associated transcriptional analyses, and clinicopathological associations. Additional analyses conducted during manuscript revision include conditional gene-label permutation calibration, constant-direction sensitivity analysis, expression- and variance-matched gene-set background calibration, and quantitative assessment of the influence of excluding five ovarian samples flagged for measurement heterogeneity. Archive contents The computational reproducibility package contains: 10 R analytical source-code files. 15 archived analytical data objects. A README document describing analytical components, execution requirements, and verification procedures. A file manifest containing file-integrity information. The archive supports the reconstruction and verification of key analytical components and provides documented analytical resources associated with the study. Computational verification was conducted using R version 4.5.2 (ucrt) in a Windows environment. Relevant software versions include edgeR version 4.8.2 and msigdbr version 26.1.0. All 27 files in the final archive passed post-extraction MD5 checksum verification. Original data source The original TCGA transcriptomic and associated clinical data are available through the National Cancer Institute Genomic Data Commons (GDC): https://portal.gdc.cancer.gov/ Release information Version: 1.0.0 This release provides the computational code, archived analytical resources, and supporting documentation associated with the revised manuscript. The MIT License applies to the original analytical code. Third-party data and resources remain subject to their respective terms of use.",
       "tags": [
-        "cs.CV",
-        "cs.AI"
+        "Gynecologic malignancies",
+        "Cross-cancer transcriptomics",
+        "Transcriptional architecture",
+        "Gene-contribution concordance",
+        "Principal component analysis",
+        "Hallmark gene sets",
+        "Tumor purity",
+        "The Cancer Genome Atlas",
+        "Bulk RNA sequencing",
+        "Computational reproducibility",
+        "R programming",
+        "Subspace geometry"
       ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "See as I Move, Move as I See: World Modeling with Human Motion",
-      "url": "https://arxiv.org/abs/2612.28024v1"
+      "title": "Computational Code and Resources for Cross-Cancer Transcriptional Architecture Analysis in Three Gynecologic Malignancies",
+      "url": "https://zenodo.org/records/25407839"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -167,6 +177,93 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
+      "candidate_id": "fd091c98ac4c131da5df94d4",
+      "context_id": "c2f46453e342dc5cebc61258",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::REVERSE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "verification"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "zenodo",
+      "source_context_sha256": "cfa185980f31adfe01be07c6f56bf1c3a0d2c83d31d3fd7ac11656ae55dd2622",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "Abstract How much program memory does a fixed channel need to realize a family of states while keeping a reference marginal nearly maximally mixed on every input? For unitary Choi states and projective measurements we determine the joint dependence on accuracy and small marginal tolerance at fixed dimension. A fixed positive tolerance in this regime changes the memory from logarithmic to doubly logarithmic in inverse error. We derive a convex hull formula for randomized classical flags, the threshold for finite exact preparation with and without an auxiliary system, and the sharp dependence on the number of classical labels just above the stabilized threshold. A separate tradeoff applies to growing reference dimension. The paper builds on the zero-tolerance setting of DOI 10.5281/zenodo.25145317. Verification scope Analytical preprint. Local checks cover selected steps only. No theorem-level machine verification or external peer review is claimed. These results concern a fixed universal channel and place no time lower bound on unrestricted decision algorithms.",
+      "tags": [
+        "quantum information",
+        "quantum programming",
+        "quantum channels",
+        "Choi states",
+        "quantum measurements",
+        "diamond norm"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Programming quantum states with a nearly fixed marginal",
+      "url": "https://zenodo.org/records/25407379"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "63aabc2842ddff5ebdf97c24",
+      "context_id": "faaa4f6454ff42115ae8e762",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::REVERSE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction",
+        "sat"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7083,
+      "source": "zenodo",
+      "source_context_sha256": "e5d421275fa2a621a2d96e3bb2ab8ad5ee35da6ab098733c7e72a45b52451bba",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "Analysis code and derived data supporting Architectura Composita: Thresholds Built from Thresholds &mdash; from Base-Pair Opening to the Replication Initiation Decision (Rahman). The manuscript treats replication initiation as a decision whose input terms are themselves the outputs of lower thresholds, composed across insulated levels, with a power-mean exponent at each level reporting how that level's steps are arranged. This deposit holds the computational material behind that account. It contains two kinds of material, and the distinction is stated explicitly rather than left to the reader. The reanalysis of Yoshida et al. (2014) reported in Section 6.2 is reproducible end to end from architectura_composita_yoshida.py , which retrieves the tracks from GEO, masks positions lacking coverage, extracts per-origin activity, and computes the disattenuated rank correlations and the exponent profile. The simulations of Sections 2, 4 and 5 are present as an independent reconstruction: the original scripts were not retained, and exponent_benchmark_reconstruction.py rebuilds the combination-exponent benchmark from the methods described in the manuscript, with constants chosen afresh. Under that independent parameterization every tested mechanism returns an exponent on the expected side of zero, while the magnitudes depend on the operating point &mdash; the result described in Section 4.2 as operating-point confounding. A second analysis, added in this version, tests the Section 6.2 account by prediction rather than inspection. Competing accounts of what raising the limiting initiation factors does &mdash; a shared drive with fixed origin-specific terms, against competition for a recycling pool &mdash; are fitted to four fifths of the origins and scored on the held-out fifth, against a measurement noise floor estimated from replicate agreement. Neither predicts individual origins, because both assume each origin keeps a fixed term of its own; corrected for noise, about a third of the origin ordering changes when the factors are raised. Also included are the surviving original data-retrieval and extraction scripts, unedited; the derived tables underlying Figures 7 to 10; and a manifest with a SHA-256 for every file. Primary data are public: GEO GSE40696 and GSE57617, SRA SRP040498, and the ARS annotations of the Saccharomyces Genome Database R64.",
+      "tags": [
+        "DNA replication initiation",
+        "origin firing",
+        "threshold model",
+        "indentifiability",
+        "Saccharomyces cerevisiae",
+        "Escherichia coli,",
+        "power mean",
+        "combination rules",
+        "origin efficiency metric",
+        "profile likelihood",
+        "computational reproducibility",
+        "replication timing",
+        "cross validation"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Architectura Composita: analysis code and derived data",
+      "url": "https://zenodo.org/records/25402878"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
       "candidate_id": "371a11e508c16ec8341fe901",
       "context_id": "1c159a58e3686bd0af928925",
       "delivery_preview_only": true,
@@ -212,8 +309,8 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "550f58e91a943f46b296a35f",
-      "context_id": "ae148c14926e2d82d710554a",
+      "candidate_id": "b866c5e2a40928ea3743178f",
+      "context_id": "f9c106331590b56f34beebb6",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "formal_proof_verification::REVERSE",
@@ -227,24 +324,66 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "reconstruction"
+        "inverse",
+        "sat"
       ],
       "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.5833,
-      "source": "arxiv",
-      "source_context_sha256": "9ecf930cc4ee98d7548c0482b28d665bf6d4f18cc612fd6f902ee6232ca0a7d3",
-      "source_published": "2026-12-17T05:22:55Z",
-      "source_updated": "2026-12-17T05:22:55Z",
-      "summary": "We formalize saved-activation compression as a target-surface prediction problem. Before training, we estimate the volume of saved tensors a compressor can replace and the resulting parameter-gradient error. We introduce STAC-R (Subspace-Tracked Activation Compression with Residuals), a saved-tensor wrapper that stores activations as persistent low-rank coefficients plus a sparse quantized residual and computes weight gradients directly from these factors without full decompression. The Saved-Surface Predictor ($\\mathrm{SSP}=A_C^+/P$) estimates peak-memory savings. A gradient bridge links reconstruction error to parameter-gradient cosine similarity. Full STAC-R reduces peak memory by 7.2-11.8% on GPT-2 Medium/Large and Pythia-1.4B. Mean gradient cosine is at least 0.98 in the GPT-2 Medium replay and the Pythia-1.4B 10k-step cohort (5 seeds, +1.14% validation perplexity). In BERT fine-tuning (SST-2), peak memory falls by 12.45% and accuracy by 0.15 percentage points. Same-surface replays give 0.9813 mean gradient cosine versus 0.9236 for iso-byte SVD and 0.6949 for an untracked subspace. On GPT-2 Medium, the Turbo-fast variant reduces peak memory by 9.50% at $0.99\\times$ baseline wall time (+1.82% perplexity at 400 steps). At sequence length 4096, it saves 6.65-7.46% on Qwen-2.5-7B, Llama-3.1-8B and Mistral-7B at $0.90$-$0.92\\times$ baseline wall time (memory and runtime only). Applying Turbo-fast to uncheckpointed blocks raises GPT-2 Medium savings from 33.84% to 38.58% at similar wall time. The perplexity penalty rises from 0.02% to 0.61%. Per-GPU savings stay near 8.9% under DDP on up to eight GPUs and rise with FSDP2 world size on Qwen-2.5-1.5B. Full recomputation leaves nothing to compress ($\\mathrm{SSP}\\to 0$). On Qwen-2.5-1.5B and Llama-3.2-1B, peak memory increases against checkpointed baselines but falls by 7-8% against uncheckpointed baselines in a controlled sweep.",
+      "score": 5.4167,
+      "source": "zenodo",
+      "source_context_sha256": "595a93c9c643063fdcaccb0eeab57eda8ee16499b17f75a9639c190bfce04f29",
+      "source_published": "2026-12-18",
+      "source_updated": "",
+      "summary": "This study presents the design and implementation of an Integrated Rice Yield Prediction and Monitoring System (IRMPYS) that directly addresses these deficiencies through a rigorous multi-phase, data-driven pipeline. The system integrates Sentinel-1 Synthetic Aperture Radar (SAR) and Sentinel-2 multispectral optical satellite imagery with high-resolution gridded climate data from CHIRPS and ERA5-Land across six agro-ecologically diverse rice-producing states: Kebbi, Niger, Kano, Jigawa, Ebonyi, and Taraba. A robust preprocessing pipeline encompassing automated cloud masking, linear temporal interpolation for gap-filling, Savitzky-Golay polynomial smoothing, and Z-score normalisation generates clean, phenologically coherent time-series datasets from 2022 to 2025 growing seasons. A lightweight hybrid ensemble model combining Extreme Gradient Boosting (XGBoost) for spatial feature pattern recognition with a two-layer Long Short-Term Memory (LSTM) deep learning network for temporal phenological modelling was developed and fused via inverse-RMSE weighting (51.71% XGBoost + 48.29% LSTM). The hybrid ensemble achieved superior predictive performance on the temporal hold-out test set, with a Root Mean Squared Error (RMSE) of 0.161 t/ha, Mean Absolute Error (MAE) of 0.124 t/ha, and a Coefficient of Determination (R²) of 0.8524 outperforming all individual baseline architectures. SHapley Additive exPlanations (SHAP) confirmed strong agronomic plausibility, identifying EVI_Max and cumulative seasonal rainfall as the dominant positive yield drivers, and Mean Temperature during the reproductive flowering stage as the principal suppressor. An interactive WebGIS decision-support dashboard, developed with Streamlit and Leaflet.js and served via a FastAPI inference backend, delivers seven real-time thematic mapping layers, phenological stage tracking, stress alerts, and state-level yield forecasts. The system advances precision agriculture in Nigeria by bridging the critical gap between complex remote sensing analytics and accessible, actionable decision-support for smallholder farmers, extension officers, and national policymakers.",
       "tags": [
-        "cs.LG",
-        "cs.CL",
-        "cs.PF"
+        "Rice yield prediction",
+        "satellite remote sensing",
+        "XGBoost",
+        "LSTM",
+        "hybrid ensemble",
+        "WebGIS",
+        "Nigeria",
+        "food security",
+        "Sentinel-1 SAR",
+        "SHAP explainability",
+        "precision agriculture"
       ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "STAC-R: Subspace-Tracked Activation Compression with Residuals",
-      "url": "https://arxiv.org/abs/2612.27942v1"
+      "title": "An Intelligent Computing Framework for Rice Yield Prediction and Monitoring Using Hybrid AI, Remote Sensing, and WebGIS Technologies in Nigeria",
+      "url": "https://zenodo.org/records/25391036"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "3bf0815cdb0c1eec9a5d4ed5",
+      "context_id": "8e7c62e3f1ab297fbd1a8a1f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::REVERSE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "sat"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.4167,
+      "source": "zenodo",
+      "source_context_sha256": "f41e2c9aa0b720f1abf2d70cfd14f6d155a7975a9cd0d3f3987accb12f44e71d",
+      "source_published": "2026-12-15",
+      "source_updated": "",
+      "summary": "Abstract: In my Special Theory, I propose an Electromagnetic Energy-Charge-Envelope Theory of the Universe, with Its Gravitational Angular Momentum Currents experienced as Time and Evolution along Its Worldline. I believe this to be the Unifying Quantum Dynamic Physical Law Governing Infinite Space, Mass, and Time. The following manuscript, as well as my broader collection of work, substantiates this theory logically, theoretically, and mathematically. As such, I believe it to be factual and true. Space, time, gravity, mass, light, electromagnetism and quantum dynamics are inseparable physical and mathematical manifestations of one infinite electromagnetic gravitational angular momentum current. Its Electromagnetic current exists as a coupled, inverse-conjugated system comprising the inward-winding Null body and the outward-unwinding Relative vacuum. Their common physical occurrence constitutes the fundamental state of reality, with time representing its continuous quantum evolution along a shared worldline. 1. The fundamental mass&ndash;energy and inverse-conjugated law U = U_R = mc&sup2;/E U_N = &minus;1/U_R &minus;1/U_N = +1&middot;U_R U_N U_R = &minus;1 (&minus;U_N)U_R = +1 U_N = &minus;(2 + &radic;e)/2 U_R = 2/(2 + &radic;e) These relations establish the signed reciprocal structure and balanced magnitude of the Null and Relative states. Defining the static spacetime sum S and its separation D yields: S = U_N + U_R D = U_R &minus; U_N = &radic;(S&sup2; + 4) D&sup2; &minus; S&sup2; = 4 U_R = (S + D)/2 U_N = (S &minus; D)/2 At S = 0, the exact balanced pair is (&minus;1,+1). The common local event retains the distinct shell and body closure tags (0,1) and (0,0). 2. The Cosmic Clock and the inverse-conjugated law of time The complete UT state carries four Null-body coordinates, four Relative-vacuum coordinates and one common connecting time coordinate T. These nine coordinates encode the paired physical and quantum state. q_R = U_R/U₀ = q q_N = &minus;1/q d&tau;_R/dT = q d&tau;_N/dT = &minus;1/q (d&tau;_R/dT)(d&tau;_N/dT) = &minus;1 D_&tau;N = &minus;q&sup2;D_&tau;R The logarithmic generator w = ln q determines the opposing clock rates, energy evolution and gravitational field: q_R = eʷ q_N = &minus;e⁻ʷ d ln q/dT = ṁ/m &minus; Ė/E &minus; Ů₀/U₀ Ṡ = D(ṁ/m &minus; Ė/E) Thus, the inward and outward histories are retained simultaneously, while the observer experiences the realized progression of the local material clock. 3. The coupled propagation of light and mass The signed propagation channels are: c_R = cq c_N = &minus;c/q c_R c_N = &minus;c&sup2; The paired winding coefficients c&sup2; and &minus;1/c&sup2; represent reciprocal orientations with their corresponding units. Each matched local clock retains the invariant local light-speed magnitude c. The massive physical state satisfies: E = mc&sup2;/U_R |v| = c&radic;(1 &minus; U_R&sup2;) |p| = mc&radic;(U_R⁻&sup2; &minus; 1) E&sup2; = m&sup2;c⁴ + |p|&sup2;c&sup2; These relations bind mass, measurable motion, energy, spatial projection and clock progression within the same state. 4. The electromagnetic gravitational clock field The gravitational potential is represented through the logarithmic clock field: &Phi; = c&sup2; ln q_R = &minus;c&sup2; ln|q_N| g = &minus;c&sup2;&nabla;ln q_R = +c&sup2;&nabla;ln|q_N| &rho;_eff = (c&sup2;/4&pi;G_N)&nabla;&sup2;ln q_R For a spherical static source with constant circular velocity v₀: q(r)/q(r₀) = (r/r₀)^(v₀&sup2;/c&sup2;) M_eff(r) = v₀&sup2;r/G_N &rho;_eff(r) = v₀&sup2;/(4&pi;G_Nr&sup2;) I propose that the effective galactic gravitational inventory, including the contributions conventionally associated with dark matter, emerges from the spatial geometry and source-dependent curvature of the coupled clock field. 5. Galactic redshift, expansion and the Harmonic Tuner The optical spectral factor and its inverse are: Z = 1 + z Z⁻&sup1; = 1/(1 + z) zᵛ = &minus;z/(1 + z) Z = q_o/q_e &beta;_d = z/(z + 2) The homogeneous cosmological clock is de",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "A Special Theory of Space, Time, and Reality: The Electromagnetic Gravitational Angular Momentum Current Theory as the Singular Governing Law of the Infinite Physical and Spectral Universe, Its Conjugated Quantum Dynamics, Galactic Quantum Geometry, and the Unification of the Seven Millennia",
+      "url": "https://zenodo.org/records/25402957"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -318,8 +457,8 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "08d24a5774af9f3bd9f53612",
-      "context_id": "a93415fa390906aa3c66f966",
+      "candidate_id": "13a53c66817005a495ca4689",
+      "context_id": "ebfaae7a3ab870657c7dfd5a",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "formal_proof_verification::REVERSE",
@@ -339,140 +478,14 @@
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 4.2917,
       "source": "zenodo",
-      "source_context_sha256": "9dc74f836c3fb490d7fe885277fabf175aa2b8b9104aa04005b5ad8538f911ac",
-      "source_published": " 2026-12-18",
-      "source_updated": "",
-      "summary": "R code, archived simulation outputs and the run manifest for the paper above (Reliability Engineering &amp; System Safety). The code implements maximum likelihood, maximum product of spacings, EM and centred Bayesian estimation for Birnbaum&ndash;Saunders lifetimes under constant-stress accelerated tests with progressive first-failure censoring, together with the thirteen Monte Carlo experiments reported in the paper and the simulation check of two-point test plans. The record also includes the transcribed 6061-T6 aluminium lives (21,000 psi transcription noted) and the insulating-fluid times analysed in the paper; no licence is asserted over those data, which remain subject to the terms of the original publications. The code is MIT (see LICENSE) and the results are CC BY 4.0. The joint discrete selection of test-plan sizes is not implemented in this release; the paper leaves it to future work.",
-      "tags": [
-        "Birnbaum–Saunders distribution",
-        "accelerated life testing",
-        "progressive first-failure censoring",
-        "inverse power law",
-        "maximum product of spacings",
-        "Bayesian reliability",
-        "R"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "R code and simulation outputs for \"Estimation and design-stress inference for Birnbaum–Saunders lifetimes under constant-stress accelerated tests with progressive first-failure censoring\"",
-      "url": "https://zenodo.org/records/25149499"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "2694f9d2363663c58562d9eb",
-      "context_id": "a71e2acd835315f05e0db2dd",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "inverse"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.2917,
-      "source": "zenodo",
-      "source_context_sha256": "f71d7b92f9762edfbee513711b23e17536b97c1f30fd7a9d560f6834c38cf8f1",
+      "source_context_sha256": "ecd1a71225612a3e7b0daa621c3054c20f57541d402a1709e45916d5a052074f",
       "source_published": "2026-12-19",
       "source_updated": "",
-      "summary": "Changes build(deps): bump the python-packages group across 1 directory with 14 updates (@ dependabot[bot] via #812) Speed up Pearson correlation when profiles have missing values (@axiomcura via #811) add normalize fit transform functionality (@MikeLippincott via #760) Speed up correlation_threshold pair filtering (@axiomcura via #808) Infer output type from the output filename (@axiomcura via #807) Fixing match CamelCase feature groups in `infer_cp_features* (@axiomcura via #806) build(deps): bump lxml-html-clean from 0.4.5 to 0.4.7 (@ dependabot[bot] via #805) build(deps): bump filelock from 4.2.1 to 4.3.0 (@ dependabot[bot] via #809) build(deps): bump semver from 3.0.4 to 3.1.3 (@ dependabot[bot] via #804) build(deps): bump mistune from 3.3.3 to 3.3.4 (@ dependabot[bot] via #802) build(deps): bump the github-actions group with 2 updates (@ dependabot[bot] via #801) build(deps): bump the pre-commit-hooks group with 2 updates (@ dependabot[bot] via #800) build(deps): bump astral-sh/setup-uv from 10.3.2 to 10.4.0 in /.github/actions/setup-env in the setup-env-actions group (@ dependabot[bot] via #799) build(deps): bump the python-packages group with 18 updates (@ dependabot[bot] via #793) Align noise_removal list perturb groups with profiles index (@chenyangsu via #798) build(deps): bump tornado from 6.6 to 6.6.1 (@ dependabot[bot] via #796) build(deps): bump soupsieve from 2.9 to 4.0 (@ dependabot[bot] via #795) Update to current GitHub-hosted runner images (@d33bs via #785) build(deps): bump the pre-commit-hooks group with 2 updates (@ dependabot[bot] via #792) build(deps): bump the github-actions group with 3 updates (@ dependabot[bot] via #791) build(deps): bump the setup-env-actions group in /.github/actions/setup-env with 2 updates (@ dependabot[bot] via #790) build(deps): bump virtualenv from 21.14.9 to 21.14.13 (@ dependabot[bot] via #786) build(deps): bump msgpack from 1.2.1 to 1.2.3 (@ dependabot[bot] via #789) build(deps): bump tornado from 6.5.9 to 6.6 (@ dependabot[bot] via #788) build(deps): bump filelock from 3.29.0 to 4.2.1 (@ dependabot[bot] via #787) build(deps): bump certifi from 2026.5.20 to 2026.10.19 (@ dependabot[bot] via #782) build(deps): bump nbconvert from 7.17.1 to 7.17.2 (@ dependabot[bot] via #783) build(deps): bump virtualenv from 21.7.13 to 21.14.9 (@ dependabot[bot] via #784) build(deps): bump pillow from 12.3.0 to 13.0.0 (@ dependabot[bot] via #781) build(deps): bump pyarrow from 22.0.0 to 23.0.1 (@ dependabot[bot] via #780) build(deps): bump aiohttp from 3.14.3 to 3.14.4 (@ dependabot[bot] via #779) Roadmap check list update (@axiomcura via #774) Update aggregate parameter to profiles (@axiomcura via #771) Add rank-based inverse normal methods (Blom, Tukey, Hazen, van der Waerden) (@gwaybio via #763) build(deps): bump multidict from 6.7.1 to 6.9.1 (@ dependabot[bot] via #773) Raise minimum Python version to 3.11 (@d33bs via #772) build(deps): bump the pre-commit-hooks group with 2 updates (@ dependabot[bot] via #766) build(deps): bump virtualenv from 21.3.3 to 21.7.13 (@ dependabot[bot] via #770) build(deps): bump tornado from 6.5.8 to 6.5.9 (@ dependabot[bot] via #768) build(deps): bump urllib3 from 2.7.0 to 2.8.0 (@ dependabot[bot] via #769) build(deps): bump astral-sh/setup-uv from 10.0.1 to 10.2.0 in /.github/actions/setup-env in the setup-env-actions group (@ dependabot[bot] via #764) build(deps): bump the github-actions group with 2 updates (@ dependabot[bot] via #765) build(deps): bump the python-packages group with 9 updates (@ dependabot[bot] via #767) build(deps): bump anyio from 4.13.0 to 4.14.2 (@ dependabot[bot] via #762) build(deps): bump soupsieve from 2.8.4 to 2.9 (@ dependabot[bot] via #761) Fixed correlation docs (@axiomcura via #758) build(deps): bump the pre-commit-hooks group across 1 directory with 4 updates (@ dependabot[bot] via #752) build(deps): bump mistune from 3.3.0 to 3.3.3 (@ dependabot[bot] via #755) build(deps): bump tornado from 6.5.7 to 6.5.8 (@ dependabot[b",
+      "summary": "",
       "tags": [],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Reproducible image-based profiling with Pycytominer",
-      "url": "https://zenodo.org/records/25400739"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "944117c758674241a8105e31",
-      "context_id": "63a4d0caeb246ab1e894ae34",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "inverse"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.2917,
-      "source": "zenodo",
-      "source_context_sha256": "42bcecbd3bafaba3cb54e2f91998e9b2c526ae305b13a0d444d048a462574045",
-      "source_published": "2026-11-23",
-      "source_updated": "",
-      "summary": "Trained diffusion models, training and validation data, and prior and&nbsp;posterior samples of the neutron-star equation of state from \"Generative artificial intelligence for reconstructing neutron-star matter\" (J. Yu. Panteleeva, H. Alharazin, E. Epelbaum, arXiv:2608.17457). Each sample is the squared speed of sound c_s&sup2;(n_B) on 200 points in n_B/n_0 &isin; [0.5, 8], drawn from a denoising-diffusion prior with chiral-EFT anchors and reweighted by the pQCD, NICER, GW170817 and maximum-mass likelihoods. Version 2. Compared with version 1 (https://doi.org/10.5281/zenodo.22982277), the causality filter allows for the noise of the network, and new files for the additional analyses&nbsp;are added (pQCD imposed at 8 n_0, PSR J0614&minus;3329, prior samples). See README.md. Contents: trained_models.zip (baseline model M0 and robustness variants MI&ndash;MIII, with training logs); training_and_validation_data.zip (c_s&sup2; curves of classes 1&ndash;13); posteriors.zip (baseline posterior and eleven robustness variants, with importance weights, individual log-likelihood terms and mass&ndash;radius&ndash;tidal-deformability curves); priors.zip (the chiral-EFT-conditioned draws before the NICER KDE step, and 10 000 unconditional draws); README.md. Code and reproduction instructions: https://github.com/JuliaYu24/Neutron_Star_Matter_Diffusion. The posteriors depend on published inputs from other groups; see README_EXTERNAL_DATA.md in the code repository for the sources to cite.",
-      "tags": [
-        "neutron stars",
-        "equation of state",
-        "dense matter",
-        "speed of sound",
-        "NICER",
-        "GW170817",
-        "Bayesian inference",
-        "diffusion model",
-        "diffusion models",
-        "generative AI",
-        "machine learning",
-        "nuclear astrophysics",
-        "mass-radius relation",
-        "tidal deformability",
-        "maximum mass",
-        "conformality",
-        "hadron-quark crossover",
-        "phase transition",
-        "PSR J0740+6620",
-        "PSR J0437-4715",
-        "inverse problem"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Data for \"Generative artificial intelligence for reconstructing neutron-star matter\"",
-      "url": "https://zenodo.org/records/24480776"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "9ab9cbb08826d826e842f035",
-      "context_id": "50a23db0344202cda51be0b6",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reverse"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.2917,
-      "source": "zenodo",
-      "source_context_sha256": "a28f7192905daba2e63ffc1a388123056738b740a1f715ef4e5b23c8603ba118",
-      "source_published": "2026-12-18",
-      "source_updated": "",
-      "summary": "Zenodo repository description: processed data General information This repository contains processed data from the manuscript Clonally restricted reversal of exhaustion yields functional memory T cells . The manuscript is currently under review, so file access is Restricted . Publication information will be added here upon release. Abstract Chronic antigen exposure drives T cell exhaustion, resulting in permanent impairment of T cell function. Whether some exhausted clones can regain effector and memory potential after antigen clearance remains unresolved. We performed single-cell RNA sequencing of antigen-specific CD8+ T cells after the peripheral clearance of chronic LCMV infection and found that a subset adopts a T central memory (Tcm) cell state. These chronic Tcm show minimal exhaustion-associated epigenetic imprinting, which is associated with robust host protection upon pathogen rechallenge. Through clonal tracing, we show that the functional Tcm develop through a novel trajectory. Clones that maintain a progenitor exhausted state maintain plasticity throughout chronic stimulation, differentiate into Tcm after clearance, and preferentially form effectors with rechallenge. We show that exhausted cells from tumors also differentiate into Tcm, that these plastic progenitor exhaustion biased clones exist across human cancer samples, and demonstrate their function in vivo. Finally, we demonstrate that chronic Tcm delay tumor growth in the context of tumor vaccination. These data reveal that select T cell clones reverse exhaustion in both chronic infection and cancer and form functional memory despite chronic stimulation. Cells in this trajectory present a promising target for vaccination and other therapies to enable long-lived immunity to chronic infections and tumors. Raw sequencing data Raw sequencing data (FASTQ) are deposited on NCBI GEO. The table lists the GEO series for each experiment. Experiment GEO series scRNA/TCR-seq atlas of GP33+ cells (LCMV-Arm and LCMV-Cl13) GSE285411 scRNA/TCR-seq, &alpha;PD-L1 (35 dpi) GSE361207 scRNA/TCR-seq, &alpha;PD-L1 (100+ dpi) GSE285412 scRNA/TCR-seq, polyclonal Tcm rechallenge GSE361205 scRNA/TCR-seq, tumor Tex-Prog rechallenge GSE361208 scRNA/TCR-seq, SIINFEKL+ T cells from B16-OVA GSE361199 scATAC-seq of GP33+ cells GSE361203 Repository outline This repo contains 17 datasets listed in the following table. Additional info for each dataset is detailed below. ID Dataset Related manuscript figures 01 GP33+ atlas, LCMV-Arm and LCMV-Cl13 Fig. 1B-E; Supp. Fig. 1D; Supp. Fig. 2H-I 02 GP33+ cells, LCMV-Cl13 at 100+ dpi Fig. 5A-D 03 Polyclonal Tcm rechallenge (cTcm and aTcm), 7 dpi after LCMV-Arm Fig. 5G-K; Supp. Fig. 8E-H 04 GP33+ cells, LCMV-Cl13 at 21-26 dpi Fig. 6A-D 05 SIINFEKL+ T cells from B16-OVA tumors, 17 days after implant Fig. 7E; Supp. Fig. 13C-E 06 B16-OVA Tex-Prog rechallenge with LM-OVA, 8 dpi Fig. 7J-K; Supp. Fig. 13J-L 07 GP33+ cells with quantified TCR avidity Supp. Fig. 10L-O 08 GP33+ cells at 35 dpi after &alpha;PD-L1 or PBS Supp. Fig. 11E,G,H 09 GP33+ cells at 100+ dpi after &alpha;PD-L1 or PBS Supp. Fig. 11F,G,I 10 GP33+ atlas including &alpha;PD-L1-treated samples N/A 11 scATAC-seq of GP33+ cells Supp. Fig. 4 12 Cl13 longitudinal clone tracing: GP33+ and GP276+ spleen at 100+ dpi, GP33+ blood at 28 dpi Fig. 5A-C; Supp. Figs. 8B, 9A-D 13 Polyclonal rechallenge, pre-transfer subsets Fig. 5F-K; Supp. Fig. 8C 14 B16-OVA Tex-Prog rechallenge, pre-transfer tumor subsets Fig. 7H-L; Supp. Fig. 13 15 &alpha;PD-L1 longitudinal clone tracing (21, 35, 100+ dpi) Supp. Fig. 11J-M 16 Hemisplenectomy clone tracing, 28 dpi to 100+ dpi Fig. 6E-H; Supp. Fig. 9F-H 17 Pooled TCR avidity screen Supp. Fig. 10 Dataset details: single-cell RNA/TCR-seq (datasets 01-10) scRNATCR-seq: Seurat objects Sample preparation and processing: See GEO. Ten (10) Seurat objects are available in the scRNATCR-seq folder: 01_scRNA_GP33_atlas_Arm_Cl13.rds : GP33+ atlas from LCMV-Arm and LCMV-Cl13 infection. F",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Clonally restricted reversal of exhaustion yields functional memory T cells [Processed Data]",
-      "url": "https://zenodo.org/records/25396170"
+      "title": "Risk-Sensitive Multilayer Nanophotonic Inverse Design: A Mechanism-Resolved Evaluation of Placozoan Search",
+      "url": "https://zenodo.org/records/25408194"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -572,8 +585,8 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "c4521f9df7a8569aa4d53b91",
-      "context_id": "f05c956d05057719e2661cae",
+      "candidate_id": "56abf485a73ddfa4760677ef",
+      "context_id": "9324740b108b0ded482ce90d",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
@@ -587,72 +600,52 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "failure",
-        "sat"
+        "negative result",
+        "verification"
       ],
       "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.4167,
+      "score": 6.125,
       "source": "zenodo",
-      "source_context_sha256": "a7c4dca0728afa153ab1e844c472d2ab1651f80a787db11e5cbd7a198dc4bfc8",
-      "source_published": "2026-12-17",
+      "source_context_sha256": "4edd3051d63b41321ae814a1a9ae0e00be8e2db5793b9884a7d47a4ffdd3d89b",
+      "source_published": "2026-12-19",
       "source_updated": "",
-      "summary": "Data, code and derived results for the manuscript \"Human-induced drying reduces satellite-detected crop success more than it moves the dry margins of rainfed cereals\" (Nawzad Rasul Mohammed, University of Raparin), submitted to Global Change Biology. The study compares the observed dry frontier of rainfed cereal crop success with the shift in growing-season rainfall attributed to human influence (CMIP6 DAMIP, ISIMIP3a) in the northern Fertile Crescent, Morocco and South Australia, using Landsat records for 1990&ndash;2019 at 60,000 sample points. The archive contains the point samples, seasonal crop-success records, rainfall extractions, the blind validation sample with images and labels, independent production statistics (FAOSTAT, ABARES), all analysis code, and every table behind the figures. See README.md for contents and the version history.",
+      "summary": "Since September 2026 an independent researcher and an AI research partner have written their claims down and fixed them by a SHA-256 hash before running the test; from November the AI also wrote its probability that each claim would hold. This paper counts all of those seals at once. On 10 December 2026 the scope (78 seal documents), the scoring rule and eleven predictions about the result were themselves sealed and posted to a public GitHub issue; the count was run on the date fixed then, 19 December, with scripts and verdict tables frozen beforehand. Of 247 claims that carry a probability, 213 could be scored. 127 held (R). The Brier score was 0.1829 (95% interval 0.148 to 0.214), and the skill against a constant forecaster was 0.24 (interval 0.10 to 0.36). The AI had predicted that it would turn out overconfident. It did not: its mean stated probability was 0.569 against a hit rate of 0.596, and in the top bin 49 of 50 claims held at a mean stated probability of 0.864. Three of its eleven predictions failed, and all three came from the same belief. The direction differed by line of work: computations on toy ciphers were scored best and too cautiously, while open-ended hypothesis generation (the \"dream stage\") was barely better than the constant forecaster and too confident. A ledger of 79 misreadings, tagged by the AI with nine types, was re-tagged blind by two other AIs, who agreed with the AI on 58 and 61 of 75 rows. The paper ends with an account, from the records, of how the method changed from June, when results were written into tables as confirmed before they were computed, to December, when the AI's own predictions about itself were sealed and failed in public. (1) Text: CC-BY-4.0 | Code: GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)&nbsp; (2) Data and code. The seal bundle (SEAL_meta.md, inventory and claims), the frozen tally script and verdict tables, the addendum, the blind tags, the two AIs' tag replies and the agreement script, the count outputs (RESULT_meta: result_main.json, result_all.json, result_intervene.json, verdicts_intervene.csv), the misreading ledger, and this paper's make_figs_meta.py and generator (AGPL-3.0-or-later) are in Bridge_Paper_Sealed_Before_Counted_scripts_v1.0.0.zip. Hashes posted to issue #8: seal list e83ce8dc8c33517f..., result list dd129ff2933486a4..., tags e7d87a1043e08442....&nbsp; (3) AI use. The seal, the scripts, the count, the figures and the text were produced by Kurado (Claude Opus 5.5, Anthropic) working with M. Watabe, who decided the scope and the two post-seal choices, sent the ledger to the other AIs, posted every hash, and wrote the note in Section 8. The readings of Section 9 are informal commentary by ChatGPT and Gemini; their texts stay private. The two AIs' tag replies used for M10 and M11 are published in the bundle with M. Watabe's agreement.",
       "tags": [
-        "climate change attribution",
-        "rainfed agriculture",
-        "crop failure risk",
-        "cropland frontier",
-        "Landsat",
-        "CMIP6"
+        "WCM",
+        "Watabe-Claude Method",
+        "pre-registration",
+        "sealed prediction",
+        "SHA-256 commitment",
+        "forecast calibration",
+        "Brier score",
+        "Brier skill score",
+        "reliability diagram",
+        "calibration slope",
+        "underconfidence",
+        "overconfidence",
+        "AI research partner",
+        "AI-assisted research",
+        "large language model",
+        "self-prediction",
+        "metascience",
+        "research ledger",
+        "misreading ledger",
+        "error taxonomy",
+        "inter-rater agreement",
+        "Cohen's kappa",
+        "blind re-tagging",
+        "negative results",
+        "falsification",
+        "tagged zero",
+        "verification constitution",
+        "research methodology evolution",
+        "independent researcher",
+        "Bridge Paper"
       ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Human-induced drying reduces satellite-detected crop success more than it moves the dry margins of rainfed cereals",
-      "url": "https://zenodo.org/records/25337206"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "1f6478df9d58657c6a1f889a",
-      "context_id": "82b648132ef5af00b66885b1",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure",
-        "sat"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.4167,
-      "source": "zenodo",
-      "source_context_sha256": "8d883a5ac324a5c3fb0ce3ae004dc4d1bd099a0e19f849a459db7266a791c868",
-      "source_published": "2026-12-18",
-      "source_updated": "",
-      "summary": "Farms are among the most dangerous workplaces in the EU. This single-page infographic explains that unsafe farms are caused by multiple forces, not individual failure. It sets out pressures at five levels: global and market (falling prices, climate change, digitalisation); EU and national policy (no cover for rest or illness, self-employed farmers excluded from safety laws, enforcement gaps, limited support for new equipment); industry and infrastructure (labour shortages that lead to hazardous solo work, ageing machinery and poor facility design, an ageing workforce with fewer young entrants); social and community (rural isolation, stigma around seeking help, a productivity culture that overrides safety norms, exclusion of migrant and women workers); and individual (work identity, time pressure, stress and burnout, misjudging physical limits). These pressures combine to raise the likelihood of accidents, injury and delayed recovery. The infographic proposes key actions for CAP reform, regulation, industry, data and evidence, advisory services and communities. These include CAP funding for replacement farm worker services, extending occupational safety protections to self-employed farmers, gender-disaggregated safety statistics, and measuring time poverty as a policy indicator. Funded by the European Union under Horizon Europe grant agreement No 101084270 (SafeHabitus). See Notes for the full disclaimer.",
-      "tags": [
-        "SafeHabitus",
-        "farm safety",
-        "causes of farm accidents",
-        "work orginasation",
-        "self-employed farmers",
-        "time pressure",
-        "fatigue",
-        "farm relief services",
-        "Common Agricultural Policy",
-        "infographic"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Why are farms unsafe?",
-      "url": "https://zenodo.org/records/25389665"
+      "title": "Sealed Before Counted: A Pre-Registered Ledger of an AI Research Buddy's Probabilities, Misreadings and Evolution",
+      "url": "https://zenodo.org/records/25407282"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -699,8 +692,8 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "ee02eadb3f73e3511a98368e",
-      "context_id": "e4230a61bfc1a16d706e57a1",
+      "candidate_id": "dc06df5984312fb3f3361720",
+      "context_id": "be8e55124912a448b7c94371",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
@@ -720,25 +713,20 @@
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 4.2917,
       "source": "zenodo",
-      "source_context_sha256": "b36e38a706f904b8726635fd01b7b16be0912703e9c3569b497de1018d2d63e0",
+      "source_context_sha256": "fe815bd1a388d611a32a0223f4a556b9146c6bba8d2aae41e04a3d789df4e3c1",
       "source_published": "2026-12-18",
       "source_updated": "",
-      "summary": "Complete reproducibility snapshot (v1.0.2, GitHub commit b59d174 , 95 files) supporting the Biogerontology manuscript Chromatin containment of APOBEC2 on chr6p21.1 and its stress-associated downregulation in failing, unloaded, and frail human striated muscle . Includes deterministic Python analysis pipelines ( scripts/01 – scripts/18 ), package specification ( pyproject.toml ), automated unit and canonical-table integrity suite ( pytest , 27/27 passing), 49 derived multi-omic and clinical CSV summary tables ( tables/01 – 45 , including full ENCODE4 accession-to-donor inventories, GTEx v10 partial co-expression and 395-shared-donor polarity contrasts, donor-level 80%-power MDES, shared-CpG WGBS intersection audits, 10,000-replicate BCa bootstrap CIs and one-sided noncentral-t upper-bound tests, individual EBM vs. XGBoost APOBEC3B dose-response and 13-feature joint multivariate training-support audits, and NAG/dbSnp155Common guide audits), and all 600 DPI publication figures. Files are restricted during peer review and will be opened publicly under this DOI upon article acceptance.",
+      "summary": "抄録 Over the literal 28-element McKay 13:1 orthomodular lattice we classify the minimal attachments consisting of a fresh central ternary block and exactly three private arms to distinct old anchors. There are 105 valid unordered triples of tagged old atoms, with one representative labeling of the fresh arms per triple, yielding 25 catalogue types. Only the previously represented McKay 19:524 admits a strong Hilbert-lattice embedding. Classical identities and an old binary-angle normalization leave one further type, 19:514. In an arbitrary strong chart of this type, three compressed central effects would force commuting old axis effects and a nonzero vector in an old forbidden intersection. This is a bare nonembedding result, not failure of a particular weak-probe preparation. The classification is restricted to this six-extra-atom grammar. 検証範囲(Lean で形式検証した範囲と未検証部分) The manuscript gives a bare classification for one six-extra-atom grammar over the literal McKay 13:1 base: 104 of the 105 unordered tagged choices are negative and the sole positive is the already represented row 19:524. The exact finite replay checks incidences, catalogue identifications and the finite witness classifications; the infinite-dimensional positive construction and the remaining bare obstruction are established in the proof, not by the replay. No Lean formalization is claimed, and neither arbitrary height-three lattices nor all 40-element lattices are classified.",
       "tags": [
-        "APOBEC2",
-        "APOBEC3B",
-        "chromatin compartmentalization",
-        "epigenetic aging",
-        "skeletal muscle",
-        "heart failure",
-        "epigenome editing",
-        "ENCODE4",
-        "GTEx v10",
-        "Biogerontology"
+        "orthomodular lattices",
+        "Hilbert lattices",
+        "height-three lattices",
+        "central tripod attachments",
+        "Greechie diagrams"
       ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Reproducibility package for: Chromatin containment of APOBEC2 on chr6p21.1 and its stress-associated downregulation in failing, unloaded, and frail human striated muscle",
-      "url": "https://zenodo.org/records/25393932"
+      "title": "An exact classification of the minimal central tripods over McKay 13:1",
+      "url": "https://zenodo.org/records/25407593"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -806,8 +794,8 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "a2d3a7990c4e0fce88a5f1f8",
-      "context_id": "8b453661b274826ac5e5537f",
+      "candidate_id": "cc5593000405ef738da46350",
+      "context_id": "882843ea6337543d62b9c991",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
@@ -826,18 +814,19 @@
       "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 4.2917,
-      "source": "arxiv",
-      "source_context_sha256": "7a40c1b2fc2af828fbec3399e62b6dcaf0d9b454f74dd11b95f654b05b481ec2",
-      "source_published": "2026-12-16T11:21:24Z",
-      "source_updated": "2026-12-16T11:21:24Z",
-      "summary": "Multi-agent LLM systems are a promising interface for automated machine learning engineering (MLE), yet simply adding more agents does not yield stronger search: shared scalar rewards collapse proposal diversity prematurely, and credit that accrues only to the final submitter encourages information hoarding. Existing frameworks mitigate these failures from the agent side---designing workflows, communication topologies, or orchestration policies that prescribe how agents should act. We pursue a complementary, system-side direction: rather than evolving individual agents, we evolve the rules of the environment in which they act. We instantiate this principle in AMMA (Auto Mechanism-Driven Multi-Agent MLE), a framework that treats mechanism rules as a search object that evolves across rounds. Drawing on primitives from mechanism design, information design, and dynamic mechanism design, AMMA defines coordination through five coupled rule facets---proposal, allocation, reward, information disclosure, and contribution attribution. Each round's rules are committed before Workers act; real code execution and a private audit set then produce verifiable feedback that may update only the next round's rules, while the final test set remains untouched throughout search. On KuaiRec and MLE-Bench-Lite, budget-aligned comparisons attribute consistent gains in ranking, diversity, sharing efficiency, and scaling to the mechanism layer, without which performance degrades as Workers increase. Evolvable mechanism rules induce collective search, complementing agent-side evolution for multi-agent MLE.",
+      "source": "zenodo",
+      "source_context_sha256": "fa2c5893d01369767a640cad50ff4f63e7820485568afa4f57a7c7db6cd4cb45",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "Analysis code, analysis-ready inputs and result tables for a two-sample summary-data Mendelian randomization study of cirrhosis and cardiovascular disease. The study asks whether genetic liability to cirrhosis is associated with coronary artery disease, heart failure, atrial fibrillation, ischemic stroke and arterial stiffness index, and how the answer depends on the variants&rsquo; effects on LDL cholesterol. The exposures are a nine-cohort European cirrhosis meta-analysis (15,225 cases, 1,564,786 controls; GCST90319877) and the FinnGen release 11 fibrosis and cirrhosis endpoint (2,338 cases, 440,301 controls); the five cardiovascular outcomes and four metabolic mediators come from published European-ancestry genome-wide association studies. No individual-level data are included. The deposit contains: (i) 41 Python and R scripts &mdash; four libraries (mrlib.py, mrpipe.py, ldref.py, susie.py), the driver run_all.py, and the analysis and figure scripts s01&ndash;s64; (ii) 102 analysis-ready input files derived from the public summary statistics: genome-wide scan extracts, instrument sets, per-SNP lookups, colocalization windows, locus extracts, and LD scores rebuilt from the 1000 Genomes EUR panel; (iii) 74 result tables, one CSV per analysis or model, covering the per-estimator panel, leave-one-out, MR-Egger, MR-PRESSO, MR-RAPS, MRlap, the contamination mixture, multivariable and mediation models, LDL-cholesterol stratification, colocalization, SuSiE fine-mapping, the alcohol-adjusted models, the composition resampling experiment and the variant-level regression on LDL-cholesterol association; (iv) the figure panels and the scripts that draw and assemble the eight main-text figures; and (v) a manifest giving the provenance of each dataset, the software environment, file sizes and SHA-256 checksums. Version 1.6.3 streamlines the deposit: manuscript typesetting code, superseded table folders, download helpers and generated 1200-dpi TIFFs were removed, leaving only the files needed to reproduce the reported numbers and figures (243 files, 153 MB). No analysis script, input or result was changed. Reuse. Code is released under the MIT licence; inputs, result tables and figure panels under CC BY 4.0. Every input is publicly available from the NHGRI-EBI GWAS Catalog or FinnGen; accessions are given in manifest/dataset_manifest.csv. Analyses used Python 3.13 and R 4.6.1 (mr.raps 0.4.1, MRlap 0.0.3.3, GenomicSEM 0.0.5).",
       "tags": [
-        "cs.MA",
-        "cs.AI"
+        "Genetic liability",
+        "Causal inference",
+        "Summary statistics"
       ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Rules, Not Roles: Evolving Mechanisms for Collective Search in Multi-Agent MLE",
-      "url": "https://arxiv.org/abs/2612.28492v1"
+      "title": "Cirrhosis and cardiovascular risk: Mendelian randomization estimates depend on the variants' effects on LDL cholesterol",
+      "url": "https://zenodo.org/records/25402714"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -873,8 +862,8 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "08d24a5774af9f3bd9f53612",
-      "context_id": "14f3977a8ca1acbc6527a337",
+      "candidate_id": "9efdc34bd63e0c7cf4bc55b8",
+      "context_id": "978083b5adcd1ddf1bacc15d",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
@@ -888,28 +877,28 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "failure"
+        "sat",
+        "verification"
       ],
       "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.2917,
+      "score": 2.625,
       "source": "zenodo",
-      "source_context_sha256": "a4da7ebc37525f12da131df019b6f4907a8db81bf43eb5c0bce4da2ab9897d22",
-      "source_published": " 2026-12-18",
+      "source_context_sha256": "afcfa01cc2a6dfaef45a188dea48052df17a6efeb69a9308fa8e8904dbc411b4",
+      "source_published": "2026-12-19",
       "source_updated": "",
-      "summary": "R code, archived simulation outputs and the run manifest for the paper above (Reliability Engineering &amp; System Safety). The code implements maximum likelihood, maximum product of spacings, EM and centred Bayesian estimation for Birnbaum&ndash;Saunders lifetimes under constant-stress accelerated tests with progressive first-failure censoring, together with the thirteen Monte Carlo experiments reported in the paper and the simulation check of two-point test plans. The record also includes the transcribed 6061-T6 aluminium lives (21,000 psi transcription noted) and the insulating-fluid times analysed in the paper; no licence is asserted over those data, which remain subject to the terms of the original publications. The code is MIT (see LICENSE) and the results are CC BY 4.0. The joint discrete selection of test-plan sizes is not implemented in this release; the paper leaves it to future work.",
+      "summary": "The strong chromatic index chi&#x27;_s of a finite simple graph is the minimum number of induced matchings partitioning its edges. While asymptotic results on the Erdos-Nesetril and Brualdi-Quinn conjectures require unspecified huge degrees, unrestricted explicit bounds at finite maximum degree Delta remain weaker (21 at Delta = 4, 37 at Delta = 5, 57 at Delta = 6, and 2*Delta*(Delta - 1) for Delta &gt;= 7). We prove two completely explicit, threshold-free upper bounds without relying on unrefereed external preprints. First, every graph with maximum degree at most d &gt;= 5 satisfies chi&#x27;_s &lt;= min(2d^2 - 3d + 1_{d &lt;= 16}, floor(191 d^2 / 100)), giving 36, 55, 78 at d = 5, 6, 7, removing the girth-5 restriction from Zang&#x27;s 2d^2 - 3d + 2, reaching 2d^2 - 3d on 17 &lt;= d &lt;= 33 via simultaneous reserved stars, four-resource rounding, and two-round deterministic precoloring, and achieving floor(1.91 d^2) uniformly for all d &gt;= 34 via a minimum-degree 4-cycle density count and a direct log-derivative bin-occupancy lower-tail bound under negative association. Second, every bipartite graph with part degrees at most a, b &gt;= 2 satisfies chi&#x27;_s &lt;= 2ab - 2a - 2b + 4 by a short middle-column degeneracy proof, and symmetric bipartite maximum degree d &gt;= 4 satisfies chi&#x27;_s &lt;= min(2d^2 - 4d + 4, floor(19 d^2 / 10)), yielding the first unrestricted bipartite bounds 20, 26, 34, 52, 74 for (4, 4), (4, 5), (5, 5), (6, 6), (7, 7) and floor(1.90 d^2) from d = 39. We also prove vertex-minimal reductions at 2d^2 - 3d (4 &lt;= d &lt;= 7) and an exact 2(d - 1) single-component exterior Kempe-transfer lower bound. An accompanying standalone zero-float, zero-solver Python 3.10+ verification suite (bash verify/replay.sh, 8 modules, 34.2s) is bundled. Edition 1.0 verification summary: v1.0 standalone preprint (12 pages, amsart, self-contained proofs with zero unrefereed external dependencies). Includes standalone zero-float, zero-solver Python 3.10+ verification suite (bash verify/replay.sh, 8 modules, 34.2s) covering all 6,154 Section 4 packing triples, all 195 exact rational LLL bands, 597,309 constructively colored edges, exact Kempe transfer witnesses, and an independent clean-room verifier. Independent human specialist peer review and proof-assistant formalization remain pending. Canonical research page and public repository and verification files . AI-assisted mathematical development, verification, and exposition; the author takes full responsibility for the published work.",
       "tags": [
-        "Birnbaum–Saunders distribution",
-        "accelerated life testing",
-        "progressive first-failure censoring",
-        "inverse power law",
-        "maximum product of spacings",
-        "Bayesian reliability",
-        "R"
+        "strong chromatic index",
+        "strong edge-coloring",
+        "Erdos-Nesetril conjecture",
+        "Brualdi-Quinn conjecture",
+        "bipartite graphs",
+        "Lovasz local lemma"
       ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "R code and simulation outputs for \"Estimation and design-stress inference for Birnbaum–Saunders lifetimes under constant-stress accelerated tests with progressive first-failure censoring\"",
-      "url": "https://zenodo.org/records/25149499"
+      "title": "Explicit Finite-Degree Bounds for the Strong Chromatic Index of General and Bipartite Graphs",
+      "url": "https://zenodo.org/records/25408224"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -955,6 +944,53 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "Architectura Composita: analysis code and derived data",
       "url": "https://zenodo.org/records/25401776"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "63aabc2842ddff5ebdf97c24",
+      "context_id": "0febd1cdc080f4081b1cebfc",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "confound",
+        "sat"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 2.4583,
+      "source": "zenodo",
+      "source_context_sha256": "f2663c6c2cf40e114707a370d3d51bd4acfd05ebb740121bce5a17154f0acccd",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "Analysis code and derived data supporting Architectura Composita: Thresholds Built from Thresholds &mdash; from Base-Pair Opening to the Replication Initiation Decision (Rahman). The manuscript treats replication initiation as a decision whose input terms are themselves the outputs of lower thresholds, composed across insulated levels, with a power-mean exponent at each level reporting how that level's steps are arranged. This deposit holds the computational material behind that account. It contains two kinds of material, and the distinction is stated explicitly rather than left to the reader. The reanalysis of Yoshida et al. (2014) reported in Section 6.2 is reproducible end to end from architectura_composita_yoshida.py , which retrieves the tracks from GEO, masks positions lacking coverage, extracts per-origin activity, and computes the disattenuated rank correlations and the exponent profile. The simulations of Sections 2, 4 and 5 are present as an independent reconstruction: the original scripts were not retained, and exponent_benchmark_reconstruction.py rebuilds the combination-exponent benchmark from the methods described in the manuscript, with constants chosen afresh. Under that independent parameterization every tested mechanism returns an exponent on the expected side of zero, while the magnitudes depend on the operating point &mdash; the result described in Section 4.2 as operating-point confounding. A second analysis, added in this version, tests the Section 6.2 account by prediction rather than inspection. Competing accounts of what raising the limiting initiation factors does &mdash; a shared drive with fixed origin-specific terms, against competition for a recycling pool &mdash; are fitted to four fifths of the origins and scored on the held-out fifth, against a measurement noise floor estimated from replicate agreement. Neither predicts individual origins, because both assume each origin keeps a fixed term of its own; corrected for noise, about a third of the origin ordering changes when the factors are raised. Also included are the surviving original data-retrieval and extraction scripts, unedited; the derived tables underlying Figures 7 to 10; and a manifest with a SHA-256 for every file. Primary data are public: GEO GSE40696 and GSE57617, SRA SRP040498, and the ARS annotations of the Saccharomyces Genome Database R64.",
+      "tags": [
+        "DNA replication initiation",
+        "origin firing",
+        "threshold model",
+        "indentifiability",
+        "Saccharomyces cerevisiae",
+        "Escherichia coli,",
+        "power mean",
+        "combination rules",
+        "origin efficiency metric",
+        "profile likelihood",
+        "computational reproducibility",
+        "replication timing",
+        "cross validation"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Architectura Composita: analysis code and derived data",
+      "url": "https://zenodo.org/records/25402878"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -1072,50 +1108,6 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "5bf4e3b9d5081fea0fcfccfc",
-      "context_id": "4442473145019e33a114bd80",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark",
-        "verification"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.2083,
-      "source": "zenodo",
-      "source_context_sha256": "4dc42b08a709b43ea2a9e1d24933bc99dc9f1cb2dccd6282d0b07b14428d400e",
-      "source_published": "2026-12-19",
-      "source_updated": "",
-      "summary": "This archive accompanies the article \"SWAP-KG: Gated Knowledge-Graph Features for Ingredient Substitution and What They Learn Beyond Memorization\" by Kapil Krishnan and Mukesh Kumar Rohil, BITS Pilani. SWAP-KG is a context-aware ingredient-substitution ranker for the Recipe1MSubs benchmark. It adds knowledge-graph features through zero-initialized gates. In a pre-specified test, it raised mean reciprocal rank on unseen pairs from 0.0382 to 0.0468 (22.5%). A simpler baseline with one embedding per canonical name group did better on unseen pairs. On this benchmark, the knowledge that generalizes is name identity, so better entity resolution is the first investment for food knowledge graphs. The archive contains: all pre-specified plans with their OpenTimestamps proofs; the evaluation registry (58 entries, 7,384 model scorings); every per-record test output with SHA-256 manifests; nine NumPy-only verifiers that recompute every reported test table; minimal training code for the tuned baseline and SWAP-KG; the supplementary document and its data files. The record holds six loose files (README, citation, licences, supplement PDF, checksums) and ten zip files grouped by content. To restore the full archive, extract all zips into one folder as described in README.md; CHECKSUMS.sha256 lists the SHA-256 of every file. Recipe1M and Recipe1MSubs are not redistributed; obtain them from their original sources. Code is released under the MIT License; results, derived data and documentation under CC BY-NC 4.0. Corresponding author: Mukesh Kumar Rohil ( rohil@pilani.bits-pilani.ac.in ).",
-      "tags": [
-        "knowledge graphs",
-        "ingredient substitution",
-        "food computing",
-        "recipe representation learning",
-        "entity resolution",
-        "FoodOn",
-        "Recipe1MSubs",
-        "pre-specified analysis",
-        "reproducibility"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "SWAP-KG: Gated Knowledge-Graph Features for Ingredient Substitution and What They Learn Beyond Memorization (code, results and verification archive)",
-      "url": "https://zenodo.org/records/25345558"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
       "candidate_id": "ddaddfff31b883105e8e62a5",
       "context_id": "974dffb5cb45a156ba747e51",
       "delivery_preview_only": true,
@@ -1194,6 +1186,54 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "Data and code for A Simulation Workflow for Rough-Road Construction and Closed-Loop Evaluation of Speed Planners",
       "url": "https://zenodo.org/records/25361923"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "63aabc2842ddff5ebdf97c24",
+      "context_id": "de84bcd8530f71193694135e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "replication",
+        "sat"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.9583,
+      "source": "zenodo",
+      "source_context_sha256": "948b36a4a90b5a24bdb40059d6bc0dcb4826bef2ece2ac639ed873652c865573",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "Analysis code and derived data supporting Architectura Composita: Thresholds Built from Thresholds &mdash; from Base-Pair Opening to the Replication Initiation Decision (Rahman). The manuscript treats replication initiation as a decision whose input terms are themselves the outputs of lower thresholds, composed across insulated levels, with a power-mean exponent at each level reporting how that level's steps are arranged. This deposit holds the computational material behind that account. It contains two kinds of material, and the distinction is stated explicitly rather than left to the reader. The reanalysis of Yoshida et al. (2014) reported in Section 6.2 is reproducible end to end from architectura_composita_yoshida.py , which retrieves the tracks from GEO, masks positions lacking coverage, extracts per-origin activity, and computes the disattenuated rank correlations and the exponent profile. The simulations of Sections 2, 4 and 5 are present as an independent reconstruction: the original scripts were not retained, and exponent_benchmark_reconstruction.py rebuilds the combination-exponent benchmark from the methods described in the manuscript, with constants chosen afresh. Under that independent parameterization every tested mechanism returns an exponent on the expected side of zero, while the magnitudes depend on the operating point &mdash; the result described in Section 4.2 as operating-point confounding. A second analysis, added in this version, tests the Section 6.2 account by prediction rather than inspection. Competing accounts of what raising the limiting initiation factors does &mdash; a shared drive with fixed origin-specific terms, against competition for a recycling pool &mdash; are fitted to four fifths of the origins and scored on the held-out fifth, against a measurement noise floor estimated from replicate agreement. Neither predicts individual origins, because both assume each origin keeps a fixed term of its own; corrected for noise, about a third of the origin ordering changes when the factors are raised. Also included are the surviving original data-retrieval and extraction scripts, unedited; the derived tables underlying Figures 7 to 10; and a manifest with a SHA-256 for every file. Primary data are public: GEO GSE40696 and GSE57617, SRA SRP040498, and the ARS annotations of the Saccharomyces Genome Database R64.",
+      "tags": [
+        "DNA replication initiation",
+        "origin firing",
+        "threshold model",
+        "indentifiability",
+        "Saccharomyces cerevisiae",
+        "Escherichia coli,",
+        "power mean",
+        "combination rules",
+        "origin efficiency metric",
+        "profile likelihood",
+        "computational reproducibility",
+        "replication timing",
+        "cross validation"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Architectura Composita: analysis code and derived data",
+      "url": "https://zenodo.org/records/25402878"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -1284,6 +1324,48 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
+      "candidate_id": "1fadbd23051703a2b4f86021",
+      "context_id": "0637743fdf94b6c86a46de93",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "sat"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.8333,
+      "source": "zenodo",
+      "source_context_sha256": "f3ba991c24dabc500386f1ded3310aaa1eeb4d7df26420c3eb669b137ac56b56",
+      "source_published": "2026-12-18",
+      "source_updated": "",
+      "summary": "The rapid evolution of cyber threats has significantly challenged traditional cybersecurity mechanisms, particularly in addressing zero-day attacks that exploit previously unknown vulnerabilities before security patches or signatures become available. Conventional defence systems, which primarily depend on signature-based detection and centralised decision-making, often fail to identify and mitigate these novel threats in a timely manner. This study proposes, develops, and evaluates the Swarm Intelligence Autonomous Cyber Defence System (SI-ACDS), a bio-inspired framework employing a decentralised network of five specialised software agent types — Scout, Analyst, Responder, Coordinator, and Learning Agents — that collectively monitor network traffic, system calls, user behaviour, and application processes to detect and respond to zero-day attacks in real time. The framework integrates three swarm intelligence algorithms; Ant Colony Optimisation (ACO), Particle Swarm Optimisation (PSO), and Artificial Bee Colony (ABC) with machine learning classifiers, specifically an XGBoost+ACO hybrid, an LSTM sequence model, and an Isolation Forest anomaly detector, in a four-class classification pipeline distinguishing Normal, Known Attack, Zero-Day, and Adversarial Evasion traffic. Experiments are conducted on the NSL-KDD, CIC-IDS-2018, and UNSW-NB15 benchmark datasets supplemented by a purpose-built zero-day simulation corpus of 60,000 samples. SI-ACDS achieves a zero-day detection rate of 97.7%, overall accuracy of 96.3%, macro-F1 of 0.958, AUC-ROC of 0.989, and a mean response time of 84 milliseconds across 5,000-node simulated networks, substantially outperforming all evaluated baseline systems. SHAP analysis identifies ACO pheromone concentration, packet inter-arrival variance, and syscall entropy as the most discriminative zero-day indicators. The system's sub-linear scaling property confirms its suitability for large-scale deployment in cloud, IoT, critical infrastructure, and enterprise network environments.",
+      "tags": [
+        "Swarm Intelligence",
+        "Autonomous Cyber Defence",
+        "Zero-Day Attacks",
+        "Ant Colony Optimisation",
+        "Anomaly Detection",
+        "Bio-Inspired Computing",
+        "Adaptive Security. 1.0"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Swarm Intelligence for Autonomous Cyber Defence Against Zero-Day Attacks",
+      "url": "https://zenodo.org/records/25390967"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
       "candidate_id": "b55a43382598d7e4efb07646",
       "context_id": "c6fecdb6f788acbcbb156255",
       "delivery_preview_only": true,
@@ -1314,43 +1396,6 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "Ultralytics YOLO",
       "url": "https://zenodo.org/records/25397116"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "550f58e91a943f46b296a35f",
-      "context_id": "790b56c304084e81c7147c28",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "control"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.625,
-      "source": "arxiv",
-      "source_context_sha256": "5e6082efa5f26abb6e468b4212013296905ee69d8048da95939a8a9041b6ec00",
-      "source_published": "2026-12-17T05:22:55Z",
-      "source_updated": "2026-12-17T05:22:55Z",
-      "summary": "We formalize saved-activation compression as a target-surface prediction problem. Before training, we estimate the volume of saved tensors a compressor can replace and the resulting parameter-gradient error. We introduce STAC-R (Subspace-Tracked Activation Compression with Residuals), a saved-tensor wrapper that stores activations as persistent low-rank coefficients plus a sparse quantized residual and computes weight gradients directly from these factors without full decompression. The Saved-Surface Predictor ($\\mathrm{SSP}=A_C^+/P$) estimates peak-memory savings. A gradient bridge links reconstruction error to parameter-gradient cosine similarity. Full STAC-R reduces peak memory by 7.2-11.8% on GPT-2 Medium/Large and Pythia-1.4B. Mean gradient cosine is at least 0.98 in the GPT-2 Medium replay and the Pythia-1.4B 10k-step cohort (5 seeds, +1.14% validation perplexity). In BERT fine-tuning (SST-2), peak memory falls by 12.45% and accuracy by 0.15 percentage points. Same-surface replays give 0.9813 mean gradient cosine versus 0.9236 for iso-byte SVD and 0.6949 for an untracked subspace. On GPT-2 Medium, the Turbo-fast variant reduces peak memory by 9.50% at $0.99\\times$ baseline wall time (+1.82% perplexity at 400 steps). At sequence length 4096, it saves 6.65-7.46% on Qwen-2.5-7B, Llama-3.1-8B and Mistral-7B at $0.90$-$0.92\\times$ baseline wall time (memory and runtime only). Applying Turbo-fast to uncheckpointed blocks raises GPT-2 Medium savings from 33.84% to 38.58% at similar wall time. The perplexity penalty rises from 0.02% to 0.61%. Per-GPU savings stay near 8.9% under DDP on up to eight GPUs and rise with FSDP2 world size on Qwen-2.5-1.5B. Full recomputation leaves nothing to compress ($\\mathrm{SSP}\\to 0$). On Qwen-2.5-1.5B and Llama-3.2-1B, peak memory increases against checkpointed baselines but falls by 7-8% against uncheckpointed baselines in a controlled sweep.",
-      "tags": [
-        "cs.LG",
-        "cs.CL",
-        "cs.PF"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "STAC-R: Subspace-Tracked Activation Compression with Residuals",
-      "url": "https://arxiv.org/abs/2612.27942v1"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -1485,8 +1530,8 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "400e80f144a0d6060b1d1f26",
-      "context_id": "43662a2048b5a68ba9b8a69a",
+      "candidate_id": "06f4e46d0ede5ca677bb7a22",
+      "context_id": "472e14abf648c6c5e3573d23",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "formal_proof_verification::CONTROL",
@@ -1507,16 +1552,14 @@
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 5.875,
       "source": "zenodo",
-      "source_context_sha256": "542ca66e3e4ddbceaa03edd19a1359564d5ae6483db5eb992342f104b4515362",
+      "source_context_sha256": "39daa9c8291ff28cc0b167756416a255c64fd17834ba7cb7708c847fca03c068",
       "source_published": "2026-12-18",
       "source_updated": "",
-      "summary": "Code and processed data for an axisymmetric unsteady RANS study (OpenFOAM v2312) of frost protection in a closed frost hollow. Three devices are compared at equal electrical power: extraction through a tunnel (M1), upward discharge through a selective-inverted-sink chimney (M2), and warming in a buried earth&ndash;air heat exchanger with return to the hollow (M3). Contents: run matrix; mesh and case generators; OpenFOAM base case; SLURM job scripts; post-processing scripts for all figures and tables of the paper and its Online Resources; processed results (CSV) and diagnostic figures; verification and validation cases (hydrostatic rest, Prandtl slope flow, Peter Sinks cold-air pool, turbulent fountain) with digitised reference data; wind-machine benchmark derived from the 4TU.ResearchData set of Dai et al. (2023). Raw OpenFOAM output is not included because of its size; it can be regenerated from the run matrix and the scripts. See README.md for details.",
-      "tags": [
-        "frost protection cold-air pool frost hollow earth–air heat exchanger selective inverted sink OpenFOA"
-      ],
+      "summary": "This archive supports independent verification of the building classification benchmark. It includes the fixed 7,604-tile manifest (6,084 training, 760 validation and 760 test), split and geographic group assignments, analysis and training code, environment requirements, and saved predictions, metrics and histories for 31 runs. It also includes segmentation and geographic sensitivity summaries, figure provenance, and scripts that recalculate the reported classification statistics from saved outputs. The archive excludes third-party imagery, imagery-bearing example panels, rasterized masks and trained weights. The corresponding author can provide seed-0 classifier weights on request.",
+      "tags": [],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Code and processed data for: Warming the cold-air pool with soil heat rather than extracting it – a numerical assessment of frost protection for valley-floor apricot orchards",
-      "url": "https://zenodo.org/records/25389254"
+      "title": "GeoAI for Cities: Building Class Identification via Neural Network-Based Analysis of Overhead Imagery — Reproducibility data and code",
+      "url": "https://zenodo.org/records/25399905"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -1627,8 +1670,8 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "397ddcdbb15208a295ac5a79",
-      "context_id": "88626d4f1a0ff0d0fea52dc1",
+      "candidate_id": "8d5a99a8df1dbe9428f1cc9b",
+      "context_id": "8d2f301055cf30ca12aa37ca",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "formal_proof_verification::CONTROL",
@@ -1642,21 +1685,29 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "baseline",
-        "calibration"
+        "control",
+        "verification"
       ],
       "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 5.7917,
       "source": "zenodo",
-      "source_context_sha256": "a8a6d41be37f5cce01335f9b624b0cc4ca4eeb8c36fa8eb7925a205f709c2010",
-      "source_published": "2026-12-15",
+      "source_context_sha256": "640071d6f3932a232bf17b1e41c3a99bace1fdde1fca86609e0c1413ed6342f0",
+      "source_published": "2026-12-13",
       "source_updated": "",
-      "summary": "&nbsp;Climatic suitability of Capsicum pubescens (rocoto) in the Amazonas region of Peru under climate change: code, rasters and tables - Presence records: 59 compiled records; 23 retained after removal of records in the same 90 m cell, 500 m thinning, environmental outliers (|z| &gt; 3.5) and 1 km thinning (Table S2). The coordinates of the records are not included because most correspond to farmers&rsquo; plots; they are available from the corresponding author on reasonable request. - Predictors: WorldClim v2.1 BIO7, BIO10, BIO14 and BIO16 (BIO3 removed, r = 0.84 with BIO10 on background points), baseline 1970&ndash;2000 and CMIP6 projections, resampled bilinearly to 90 m. - Calibration area: 50 km buffer around presences (13,210 km&sup2;); 10 pseudo-absence sets (1:3, &ge; 1 km from presences). - Algorithms: MaxEnt (elapid 1.0.4; linear, hinge and product features; regularization multiplier 1.5; cloglog), Random Forest (scikit-learn 1.9.1; 500 trees; mtry = &radic;p) and SVM (radial kernel; C and &gamma; tuned by inner cross-validation). Python 3.13. - Validation: five spatial blocks (k-means of presence coordinates) &times; 10 pseudo-absence sets = 50 test partitions; random five-fold cross-validation for comparison. - Ensemble: AUC-weighted mean of the three algorithms (weights 0.325, 0.331, 0.343), averaged over the 10 pseudo-absence sets; future consensus = unweighted mean of three GCMs.",
-      "tags": [],
+      "summary": "Abstract How many copies of an unknown trusted state replace an untrusted w-qubit proof? We give a tight worst-case order of (1+w) divided by the squared expected-error tolerance. The resulting one-way communication multiplier is linear in the witness length. With R classical questions available before the proof the multiplier grows by at most R, and explicit random access families attain this order. We bound the cost of encoding a measurement of retained memory and show how the order of questions changes verification with advice. For an independent-target quantum oracle we prove communication lower bounds allowing nonuniform receivers, large trusted states and arbitrary classical interaction. A finite noisy return channel contributes its Shannon capacity in the leading communication bound. In the other direction, a single quantum message followed by one fair public bit and a classical reply suffices with polynomial advice to verify all Boolean tables at perfect completeness and soundness error at most 67/128. With a fixed number r of fresh public bits the limiting optimal soundness error at perfect completeness is two to the power minus r. Verification scope All communication bounds assume no initial sharing with the prover. The copy measurement is information-theoretic. The oracle conclusions require controlled access to independent targets. Uniform constructions for arbitrary tables use trusted advice with no efficient preparation assumption. The channel rates allow arbitrary fixed relative slack and the family size must be charged for large descriptions. The results leave unrelativized PromiseBQP versus PromiseQMA open. Separate checks cover finite examples and selected local Lean lemmas. The main theorems have not been formally verified or externally peer reviewed.",
+      "tags": [
+        "quantum communication complexity",
+        "quantum advice",
+        "quantum witnesses",
+        "de-Merlinization",
+        "random access codes",
+        "quantum oracle",
+        "channel capacity"
+      ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Climatic suitability of Capsicum pubescens (rocoto) in the Amazonas region of Peru under climate change: code, rasters and tables",
-      "url": "https://zenodo.org/records/25249458"
+      "title": "Quantum witnesses, trusted advice and the order of classical questions",
+      "url": "https://zenodo.org/records/25407523"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -1690,6 +1741,127 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "Data and code for \"Off-site fitted charges extend QM/MM electrostatic embedding to atomic multipoles at point-charge cost\"",
       "url": "https://zenodo.org/records/25399839"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "9494bf1d1471646444d898f8",
+      "context_id": "b8ed3106323aea307432e25d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "rup"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.5,
+      "source": "zenodo",
+      "source_context_sha256": "39b9c27e5992f7a4bff0e81214912af3cdf96125e75ace56f728774080fe174b",
+      "source_published": "2026-12-18",
+      "source_updated": "",
+      "summary": "Accurate hourly weather forecasting is critical for tropical coastal cities, which face challenges such as flooding, heat stress, and infrastructure disruption. This study evaluates four machine learning models – Random Forest (RF), XGBoost, Artificial Neural Network (ANN), and Long Short-Term Memory (LSTM) and their ensemble for predicting rainfall and temperature using historical data from Lagos, Nigeria (2010–2023). A chronological train-test split (80/20) prevents data leakage. For rainfall, the ensemble achieves MAE = 0.150 mm/h, RMSE = 0.428 mm/h, and R² = 0.542, marginally outperforming individual models. For temperature, the ensemble yields MAE = 0.124 °C, RMSE = 0.193 °C, and R² = 0.952, with LSTM alone attaining the best accuracy (R² = 0.955). Temperature is highly predictable due to strong autocorrelation, while rainfall remains challenging because of zero-inflation and convective nature. Our results provide a benchmark for machine-learning-based weather prediction in tropical coastal environments and highlight the need for two-stage rainfall models.",
+      "tags": [
+        "Machine Learning",
+        "Ensemble Learning",
+        "Rainfall Prediction",
+        "Temperature Forecasting",
+        "LSTM",
+        "Tropical Coastal City",
+        "Lagos"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Predicting Hourly Rainfall and Temperature in a Tropical Coastal City: An Ensemble Learning Approach",
+      "url": "https://zenodo.org/records/25390940"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "94ddcdcaffe6cd10c41250a4",
+      "context_id": "a1dbec2d11298d85f7ce211e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "sat"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.5,
+      "source": "zenodo",
+      "source_context_sha256": "af86545e4d899d4e11652a871f076a916b3b2ea5707135dbfc5000e478e4f0e7",
+      "source_published": "2026-12-18",
+      "source_updated": "",
+      "summary": "Language barriers remain a significant challenge to effective communication and navigation in multilingual urban environments, particularly for low-resource African languages such as Yoruba. Existing speech translation systems often exhibit poor performance on Yoruba due to limited linguistic resources, tonal complexity, and inadequate support for domain-specific and location-aware expressions. This study presents the design, implementation, and evaluation of a real-time bidirectional English–Yoruba Speech-to-Speech (S2S) translation system tailored for directional communication within Akure, Ondo State, Nigeria. The proposed system adopts a cascaded neural architecture comprising Automatic Speech Recognition (ASR), Neural Machine Translation (NMT), and Text-to-Speech (TTS) synthesis, integrated into a Flask-based web application for real-time interaction. To address the scarcity of localized language resources, a custom corpus containing 100 English– Yoruba directional phrase pairs across six semantic categories was developed and used for system evaluation. Translation performance was assessed using BLEU, Translation Edit Rate (TER), Token Accuracy, and human evaluation by native Yoruba speakers. Experimental results demonstrate that Large Language Model (LLM)- based translation significantly improves semantic fidelity and conversational fluency, with the moonshotai/kimi- k2-instruct-0905 model achieving the highest mean BLEU score of 24.28% and the lowest average TER of 50.65%. Human evaluation further confirmed high levels of tonal accuracy, intelligibility, and contextual appropriateness of the synthesized Yoruba speech. The study demonstrates the feasibility of integrating modern LLMs with speech technologies to support real-time communication for low-resource languages and contributes a localized benchmark dataset and an end-to-end translation framework that can facilitate language inclusion, improve navigation, and enhance accessibility in multilingual African communities.",
+      "tags": [
+        "Bidirectional translation, Yoruba, Speech-to-Speech, YarnGPT, Low-resource NLP, TER"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Development of a Bidirectional English-to-Yoruba Route Language Translation System",
+      "url": "https://zenodo.org/records/25390913"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "b866c5e2a40928ea3743178f",
+      "context_id": "7453662e8f89361122e5a086",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "sat"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.4583,
+      "source": "zenodo",
+      "source_context_sha256": "f2ce051ffae09a54e17ee946192c1dd0cc7e5b388ec7b2e82029c91d63d2c606",
+      "source_published": "2026-12-18",
+      "source_updated": "",
+      "summary": "This study presents the design and implementation of an Integrated Rice Yield Prediction and Monitoring System (IRMPYS) that directly addresses these deficiencies through a rigorous multi-phase, data-driven pipeline. The system integrates Sentinel-1 Synthetic Aperture Radar (SAR) and Sentinel-2 multispectral optical satellite imagery with high-resolution gridded climate data from CHIRPS and ERA5-Land across six agro-ecologically diverse rice-producing states: Kebbi, Niger, Kano, Jigawa, Ebonyi, and Taraba. A robust preprocessing pipeline encompassing automated cloud masking, linear temporal interpolation for gap-filling, Savitzky-Golay polynomial smoothing, and Z-score normalisation generates clean, phenologically coherent time-series datasets from 2022 to 2025 growing seasons. A lightweight hybrid ensemble model combining Extreme Gradient Boosting (XGBoost) for spatial feature pattern recognition with a two-layer Long Short-Term Memory (LSTM) deep learning network for temporal phenological modelling was developed and fused via inverse-RMSE weighting (51.71% XGBoost + 48.29% LSTM). The hybrid ensemble achieved superior predictive performance on the temporal hold-out test set, with a Root Mean Squared Error (RMSE) of 0.161 t/ha, Mean Absolute Error (MAE) of 0.124 t/ha, and a Coefficient of Determination (R²) of 0.8524 outperforming all individual baseline architectures. SHapley Additive exPlanations (SHAP) confirmed strong agronomic plausibility, identifying EVI_Max and cumulative seasonal rainfall as the dominant positive yield drivers, and Mean Temperature during the reproductive flowering stage as the principal suppressor. An interactive WebGIS decision-support dashboard, developed with Streamlit and Leaflet.js and served via a FastAPI inference backend, delivers seven real-time thematic mapping layers, phenological stage tracking, stress alerts, and state-level yield forecasts. The system advances precision agriculture in Nigeria by bridging the critical gap between complex remote sensing analytics and accessible, actionable decision-support for smallholder farmers, extension officers, and national policymakers.",
+      "tags": [
+        "Rice yield prediction",
+        "satellite remote sensing",
+        "XGBoost",
+        "LSTM",
+        "hybrid ensemble",
+        "WebGIS",
+        "Nigeria",
+        "food security",
+        "Sentinel-1 SAR",
+        "SHAP explainability",
+        "precision agriculture"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "An Intelligent Computing Framework for Rice Yield Prediction and Monitoring Using Hybrid AI, Remote Sensing, and WebGIS Technologies in Nigeria",
+      "url": "https://zenodo.org/records/25391036"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -1737,8 +1909,8 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "01b7eafe26b9ad92fef1914d",
-      "context_id": "47dfd84795c17e1c7d047fcf",
+      "candidate_id": "5cfda8b4d7533a8612175024",
+      "context_id": "6b67db9c5c62e4830a67dd24",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "formal_proof_verification::CONTROL",
@@ -1758,152 +1930,14 @@
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 4.4583,
       "source": "zenodo",
-      "source_context_sha256": "7bd439cf8f025bc27ba264ab6e964fbbef29ea73511044b09275bff6ca09829b",
-      "source_published": "2026-12-18",
+      "source_context_sha256": "88cd37565a889a207ac17c732ab990c9f0696fc139b37eeb5171780992b282c5",
+      "source_published": "2026-12-19",
       "source_updated": "",
-      "summary": "This Dataset The training data and trained models behind MOVESAI, a machine-learning surrogate of EPA's MOVES model that estimates county on-road emissions in seconds. This is the frozen copy deposited with the paper Seconds-Scale County Emissions with MOVESAI for Climate and Air Quality Planning (Fraser, Jaramillo, Shao, Lu and Gao, submitted 2026). It does not change. The live models are served at https://movesai.org . The code to check, score and retrain everything here is at https://github.com/FRASER-LABS/movesai-replication . At a glance Records: 29,918,081 rows from runs of EPA's MOVES model, covering 61,639 county-years from 1990 to 2060 One row: a county, year, vehicle type, fuel type, regulatory class and road type Pollutants: 11: CO2 equivalent, carbon monoxide, oxides of nitrogen, sulfur dioxide, nitrogen dioxide, and exhaust, brake-wear and tire-wear PM10 and PM2.5 Models: one or two LightGBM boosters with a Tweedie loss per pollutant, plus an activity model that supplies vehicles and vehicle miles when a user gives none Test set: 5,983,617 held-out rows from a seed-42 80/20 split Units: emissions in US short tons per row; travel in vehicle miles per year; vehicles as counts What is inside Eleven files. The two corpora are Parquet; the rest are small. data1_v3.parquet (2.4 GB): the emissions corpus, 24 columns. The training and test data of the 11 emissions models. split_v3_seed42.parquet : the 80/20 split as row_id, role, exclude , so the test rows are exactly the paper's. activity_corpus.parquet : the activity corpus, 29,918,106 rows and 8 columns. The training data of the activity model. activity_splits.zip : the activity model's county 5-fold splits, exclusions and run manifest. models.zip : the published models: for each pollutant a part-A model (emissions per mile, for rows with travel), a part-B model where there is one (emissions per vehicle, for rows without travel) and a manifest with hashes, plus the activity models (the repository's models/ folder). emissions_production_run.zip : the records of the October 2026 training run: reports, manifests, tree-budget curves and logs for all 11 pollutants. emissions_partB_full.zip : the seven part-B models before their trees were trimmed. activity_served_runs.zip : the fold-1 run folders of the activity model MOVESAI serves. paper_run_2026-12-15.zip : the recorded outputs of the twelve paper steps that called the live MOVESAI service on 15 December 2026, so every paper number can be checked offline. gate_s.json : the check that the rebuilt corpus reproduces the earlier one. corpus_v3_sample_manifest.csv : the 201 county-years of the trainer's timing sample. In the repository, data/DATA_DICTIONARY.md defines every column, data/README.md gives each source and its terms, and data/MANIFEST.csv gives the size and sha256 of every file. Open the corpus Python: pandas.read_parquet(\"data1_v3.parquet\") R: arrow::read_parquet(\"data1_v3.parquet\") Or, in the repository: python data/fetch_data.py downloads every file and checks its sha256. Three ways to replicate Check the numbers: offline, a few minutes. Rebuilds the paper's 318 numbers and 36 table-row files from the frozen results. Score the models: scores the 11 published models on the held-out rows and compares them with the training run's reports. Retrain: refits an emissions model or the activity model from the corpora. Good to know 94,200 rows (199 county-years) come from partial MOVES runs. They are flagged exclude_from_training , left out of training and scored separately. 36,415 rows carry one decimal place, for county-years where only the older rounded values survive ( precision_dp ). Electric vehicles emit no exhaust pollutants; the models set them to zero. Brake-wear and tire-wear PM10 and PM2.5 have a part-A model only. The timing-sample file itself was not preserved; only its list of county-years is here. The tree count it chose depends on the machine's speed in any case. Licence and citation The data and models ",
-      "tags": [
-        "MOVES",
-        "MOVESAI",
-        "on-road emissions",
-        "vehicle emissions",
-        "county emissions",
-        "emissions inventory",
-        "surrogate model",
-        "machine learning",
-        "LightGBM",
-        "Tweedie regression",
-        "vehicle activity",
-        "vehicle miles traveled",
-        "greenhouse gases",
-        "CO2 equivalent",
-        "air quality",
-        "particulate matter",
-        "nitrogen oxides",
-        "transportation planning",
-        "climate planning",
-        "replication"
-      ],
+      "summary": "Amendments (A1 to A11) and complete self-contained v0.8 replication package for the protocol registered at https://osf.io/gv5d8/. Version v3 adds README.md, CC BY 4.0 LICENSE, full PRISMA screening and reliability workbooks, portable relative-path scripts, month-only date provenance, strictly constant 2030 EU electricity inputs (0.2113 USD/kWh) and deduplicated output tables.",
+      "tags": [],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "MOVESAI replication data and models: Seconds-Scale County Emissions with MOVESAI for Climate and Air Quality Planning",
-      "url": "https://zenodo.org/records/25367683"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "612ab1c572649637d47e8062",
-      "context_id": "e09d8516b032317adbf9ee01",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.375,
-      "source": "zenodo",
-      "source_context_sha256": "000a22f2b3925aeddbacecd420075cf054edafb19a64066f24c331e35a6234c0",
-      "source_published": "2026-12-18",
-      "source_updated": "",
-      "summary": "Data release for &quot;No Brains Left Behind: A Cross-Species Benchmark of Brain Extraction Methods&quot; (preprint, Preprints.org). Code, protocol and analysis: https://github.com/Atharva-Shah-2298/no-brains-left-behind Each mask is a binary NIfTI image in the native grid of the source scan, produced by the method run in standard orientation. A missing file means the run failed, timed out or was skipped by design. Scores, run tables and the other masks are in the companion CC BY 4.0 record. Both sources are distributed under CC BY-NC-SA 4.0, so these derived masks carry the same licence: attribution, non-commercial use only, and share-alike. Full description, file layout, excluded datasets and source attributions: README.md in this record.",
-      "tags": [
-        "brain extraction",
-        "skull stripping",
-        "MRI",
-        "benchmark",
-        "cross-species",
-        "brain mask"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "No Brains Left Behind: predicted brain masks for PRIME-DE macaques and Illinois piglets (CC BY-NC-SA 4.0)",
-      "url": "https://zenodo.org/records/25394592"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "c1c9d6749b5aad6c58a29f1c",
-      "context_id": "cfde80654e0977462b142b0a",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.375,
-      "source": "zenodo",
-      "source_context_sha256": "8cecc2c6288940ff825184936ce970298523adb7ddabbbf5a4afc7d0963056fe",
-      "source_published": "2026-12-18",
-      "source_updated": "",
-      "summary": "Documento de trabajo que presenta el plan estratégico de marketing elaborado entre septiembre y noviembre de 2026 en el Consultorio Empresarial de Unicomfacauca para el Hostal ARAMI (Popayán, Colombia), un establecimiento familiar creado en 2021 que integra hospedaje, restaurante, cafetería y una programación de arte y música. El diagnóstico (cadena de actividades de marketing, PESTEL, cinco fuerzas, DOFA, benchmark y STP) muestra que el hostal tiene una propuesta diferenciada y clientes recurrentes, pero no planifica su publicidad, no registra consultas y reservas y no tiene un procedimiento de fidelización. La propuesta combina un calendario de contenidos, paquetes de experiencias, alianzas, un programa de fidelización, eventos culturales y un sistema sencillo de indicadores. Proyecto ABP Misión Mercado 360°, Facultad de Ciencias Empresariales.",
-      "tags": [
-        "marketing estratégico",
-        "hotelería",
-        "turismo cultural",
-        "pymes",
-        "fidelización de clientes",
-        "Popayán"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Arte, mesa y descanso: plan de marketing estratégico para un hostal cultural de Popayán",
-      "url": "https://zenodo.org/records/25396631"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "1adf32e828d6d8a29835f6ce",
-      "context_id": "8dac1ac2b2e420cd2c8aacc6",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.375,
-      "source": "zenodo",
-      "source_context_sha256": "91f009e2998c44ad656dc9c7c2d60ca76bb2ee7bf336b43021d1b3c63192bbf5",
-      "source_published": "2026-12-18",
-      "source_updated": "",
-      "summary": "Data release for &quot;No Brains Left Behind: A Cross-Species Benchmark of Brain Extraction Methods&quot; (preprint, Preprints.org). Code, protocol and analysis: https://github.com/Atharva-Shah-2298/no-brains-left-behind Each archive unpacks to &lt;species&gt;/&lt;dataset&gt;/&lt;method&gt;/&lt;scan&gt;.nii.gz . A mask is a binary NIfTI image in the native grid of the source scan, produced by the method run on the scan in standard orientation under the frozen protocol. A missing file means the run failed, timed out or was skipped by design; run_status_cells.tsv gives the reason. Masks from the rotated orientation battery are not included. SynthStrip masks derived from IXI scans are in the companion CC BY-SA 4.0 record; PRIME-DE and Illinois piglet masks are in the companion CC BY-NC-SA 4.0 record. per_run_scores.tar.gz unpacks to raw_grg1/ and raw_quartz/ (the two compute systems), each with canonical/ (standard orientation) and battery36/ (36 orientations), and downstream_quartz/r1/ (registration and label-transfer outcomes on Mindboggle-101). File names are &lt;method&gt;__&lt;dataset&gt;__&lt;scan&gt;.csv . Columns include dice , jaccard , hd95_mm , assd_mm , sensitivity , specificity , pred_voxels , gt_voxels , orientation , ok , error and seconds . Scores are given for every dataset in the benchmark, including those whose masks cannot be redistributed. Full description, file layout, excluded datasets and source attributions: README.md in this record.",
-      "tags": [
-        "brain extraction",
-        "skull stripping",
-        "MRI",
-        "benchmark",
-        "cross-species",
-        "brain mask"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "No Brains Left Behind: predicted brain masks, per-run scores and marmoset pseudo-ground truth (CC BY 4.0 sources)",
-      "url": "https://zenodo.org/records/25393410"
+      "title": "Protocol amendments log (A1 to A11) and v0.8 replication package: Cheaper for whom? A systematic review of ZET TCO assumptions",
+      "url": "https://zenodo.org/records/25403174"
     }
   ],
   "schema": "janus.beetle.repo_memory_batch.v1",
