@@ -1,478 +1,9 @@
 {
-  "batch_id": "75db588d4cecab13528a",
+  "batch_id": "1b116e45dd4314ca0157",
   "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
   "fragment_count": 1,
   "fragment_index": 1,
   "items": [
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "6d1fcea2967b28b848c90b62",
-      "context_id": "e703508957caa3e02f3a5406",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "counterexample",
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.1667,
-      "source": "arxiv",
-      "source_context_sha256": "bc222e20a2fbb504a3415f49b9906c43623939dc7d4065d615f829e8c3df3978",
-      "source_published": "2026-12-18T07:38:17Z",
-      "source_updated": "2026-12-18T07:38:17Z",
-      "summary": "We give a computer-assisted counterexample to the nonnegativity conjecture of Fomin and Kirillov. In the ordinary Fomin--Kirillov algebra $\\E_8$, the element $s_{(4,4)}(θ_1,θ_2,θ_3)$ has no expression as a nonnegative real linear combination of words in the positive generators. We prove this by constructing a linear functional that is nonnegative on every such word and takes the value $-1$ on this Schur element. The functional is specified by 137 terminal commutation classes and a terminating recursion. Exact integer computation reconstructs its 17,149 nonzero commutation classes and verifies all defining relations through their 716,860 representatives. We prove why these finite checks annihilate the entire defining ideal and include the complete input and a reconstruction program. We also identify a nonzero homogeneous component in the kernel of the Bruhat representation and determine, for the fixed shape $(4,4)$, precisely which initial sets of Dunkl elements give nonnegative evaluations. evaluations.",
-      "tags": [
-        "math.CO"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "A counterexample to the Fomin--Kirillov nonnegativity conjecture",
-      "url": "https://arxiv.org/abs/2612.30228v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "3667dac9709d9b3df2d7d64e",
-      "context_id": "445538784d02da3e2ae8d28a",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "inverse",
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.875,
-      "source": "arxiv",
-      "source_context_sha256": "72fe11d236ba8af6de8069ee0c4c0eb40daefed6a74a58ad660ab076da5b52d9",
-      "source_published": "2026-12-18T15:09:01Z",
-      "source_updated": "2026-12-18T15:09:01Z",
-      "summary": "Modern data-driven reconstruction mainly focuses on learning regularization. However, high-quality data for training such models is unavailable for many inverse problems. Yet, we often have access to measurements, which we can use to train measurement denoisers instead. We incorporate such a measurement denoiser into the alternating direction method of multipliers, replacing the data-fidelity update akin to Plug-and-Play methods. By parameterizing this measurement denoiser as a gradient step of a learned scalar potential, this approach yields an implicit, noise-adaptive data fidelity term, removing the need to hand-select an optimization scheme for each noise distribution. The resulting reconstruction algorithm is supported by a theoretical convergence analysis for linear and non-linear forward operators. Our experiments show that this approach improves reconstruction performance, in terms of both PSNR and SSIM, over fixed data-fidelity terms in most tested settings when combined with a simple total variation prior, across a range of linear and nonlinear inverse problems including deblurring, computed tomography and coded diffraction imaging. Keywords: Data-driven Inverse Problems , Plug-and-Play, Measurement Denoising, Alternating Direction Method of Multipliers.",
-      "tags": [
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Likelihood Learning via Measurement Plug-and-Play for Inverse Problems",
-      "url": "https://arxiv.org/abs/2612.30943v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "437268d9960747113c682e83",
-      "context_id": "1a01c86d54944f8b76a560e6",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "inverse",
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.875,
-      "source": "arxiv",
-      "source_context_sha256": "ac270be25989d1941323e96a49492d2463dd5e879f14dcefd7718aadcb9b611f",
-      "source_published": "2026-12-18T15:49:02Z",
-      "source_updated": "2026-12-18T15:49:02Z",
-      "summary": "Reconstructing dense unsteady flow fields from sparse measurements near an object is an underdetermined inverse problem, as most of the field is never directly observed. A common latent-state design for sparse flow reconstruction compresses the available measurements into a single latent state and decodes every requested coordinate from that state. Although efficient for temporal propagation, this design couples state updating with query readout: when the latent state is the decoder's sole interface to the observations, every query is decoded from the same fused summary. This raises a central design question: should observations enter the recurrent state, the query readout, or both? GAUSSASSIM addresses this question with two observation paths built around a recurrent anisotropic Gaussian field state. The state path assimilates observations into the Gaussian state for current decoding and subsequent propagation, while the query path uses time-indexed observation tokens to correct each readout without altering that state. On the ACDM Inc and periodic FlowBench benchmarks, GAUSSASSIM outperforms the compared learned baselines in mean reconstruction error. Across four evaluation settings, ten-seed factorial comparisons show that each observation path further reduces mean error when the other is active. All eight conditional gains have pointwise 95% bootstrap intervals above zero. Equal-token controls on NURBS show that distinct past observations contribute beyond repeated current frames, while spatial diagnostics associate larger query corrections with higher state-only error. Together, these results demonstrate conditional reconstruction gains from both recurrent state assimilation and direct query-conditioned observation access in continuing-sensing flow reconstruction.",
-      "tags": [
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Where Should Observations Enter? Dual-Path Integration for Continuing Sensing with Recurrent Gaussian States",
-      "url": "https://arxiv.org/abs/2612.31009v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "6305e1a362d0d3e7cef1d965",
-      "context_id": "031835d99af2d3f8e2f076e4",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "inverse",
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.875,
-      "source": "arxiv",
-      "source_context_sha256": "3eb89a180139900bc6e7d6184aa7c3da52d07f538982690bc0c392252c2cd89a",
-      "source_published": "2026-12-18T16:24:11Z",
-      "source_updated": "2026-12-18T16:24:11Z",
-      "summary": "We address the inverse problem of recovering the degeneracy power within the diffusion coefficient of a multidimensional parabolic equation in a radially symmetric domain, together with the initial datum. The strongly degenerate case is analyzed. In particular, we derive sufficient conditions on the initial data that guarantee the uniqueness of the degeneracy power and initial data, using suitable additional measurements at the external boundary, taken over time. Our method is based on the spectral analysis of the associated self-adjoint operator and exploits the variational characterization of the first eigenvalue. Theoretical results are also supported by numerical simulations.",
-      "tags": [
-        "math.AP"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Reconstruction of the degeneracy power and initial data for multidimensional parabolic equations",
-      "url": "https://arxiv.org/abs/2612.31090v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "b53e43457c443c9265eafba2",
-      "context_id": "ff286916f926260b503d13f2",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "inverse",
-        "inversion"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.6667,
-      "source": "arxiv",
-      "source_context_sha256": "35c5cf10249f41b93eb17df38ac5086b18928eb20cd8704fdc421f5d1b4ac00a",
-      "source_published": "2026-12-18T12:32:26Z",
-      "source_updated": "2026-12-18T12:32:26Z",
-      "summary": "We present a Laguerre-Gaussian point spread function (LGPSF) method for constructing Hessian preconditioners for large-scale high-rank ice-sheet inverse problems. LGPSF models each Hessian impulse response (scaled Hessian row) as a linear combination of Laguerre-Gaussian (LG) modes in local ellipsoid coordinates, accommodating rapid spatial variation in impulse response scale and shape. We determine the model parameters for each Hessian row through ``row probing:'' small, independent least-squares fits which use Hessian-vector products with random vectors as training data. We demonstrate the method on inversion for basal friction beneath the Antarctic ice sheet using surface velocity observations and a nonlinear full-Stokes model. At L-curve regularization, inexact Newton-CG with LGPSF preconditioning achieved over 6 orders of magnitude in gradient reduction in 6.2 hours and 314 cumulative CG iterations, while conventional regularization preconditioning did not converge in its budget, achieving less than 2 orders of magnitude reduction in 44.6 hours and 3323 CG iterations. At the solution, the condition number of the LGPSF preconditioned Gauss-Newton Hessian is $κ=190$ at 55 probes, compared to $κ=1.6 \\times 10^6$ for regularization preconditioning. Hessian approximation error remains stable across mesh refinements from 163 thousand to 1.2 million basal degrees of freedom and across subproblems carved out from the continental domain with areas from 0.28 to 11.95 million $\\text{km}^2$. The results indicate that the proposed LGPSF preconditioner is robust to mesh refinement and area expansion, and yields a much better conditioned Hessian and is much faster than widely-used regularization preconditioning. Taken together, these properties make converged solutions tractable for large-scale ice sheet inverse problems where they would otherwise be prohibitively expensive.",
-      "tags": [
-        "math.NA"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Fast continental scale ice sheet inversion via high-rank Laguerre-Gaussian point spread function Hessian approximation",
-      "url": "https://arxiv.org/abs/2612.30627v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "eda6eca833aa4c83ae16cede",
-      "context_id": "ca161cd41130d9ec520b1447",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "inverse",
-        "inversion"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.6667,
-      "source": "zenodo",
-      "source_context_sha256": "8cf12e2502b2dbf02768b8e2979d2c0cbc33b4c7b281474ada87b1913bf4846b",
-      "source_published": "2026-12-15",
-      "source_updated": "",
-      "summary": "Abstract: I construct A Special Theory of Space, Time, and Reality as an original theory of Galactic Evolution, governed by electromagnetic gravitational angular momentum current. I define 𝑈 as the complete Universe: its Null Galaxy, Relative Galaxy and coupled quantum dynamic geometric Infinite Horizon. The Null is the physical body and its space;the Relative is its conjugated spectral extension of prior spacetime. Their pair is one Galactus. The Galactoid is the fundamental quintic mirror-body element, the Galactagon the collective 72-element shape, Galaxy its Quantum Dynamic State and Galactic its reference relation. Complete Scalar Functions: Uᵣ=mc&sup2;/E;Uₙ=&minus;1/Uᵣ;UₙUᵣ=&minus;1. qᵣ=eʷ=A(&phi;)Nₗ/&gamma;;qₙ=&minus;e⁻ʷ;Bꜰ=A⁶. w=lnA+lnNₗ&minus;ln&gamma;;dlnBꜰ=6dlnA. I bind the scalar functions throughout gravity, electromagnetism, light, energy and time (gG,emEM,lL,eE,tT), retaining the original body, matter, density, current, shell, field and measured history. Gravitational Winding and Spectral Unwinding: Rₙ=Rₛe⁻ʷ;Rᵣ=Rₛeʷ;RₙRᵣ=Rₛ&sup2;. d&tau;ᵣ=eʷdT;d&tau;ₙ=&minus;e⁻ʷdT;g=&minus;c&sup2;&nabla;w. I derive equality of the reciprocal spatial and temporal inversion factors, preserving local propagation-speed magnitude. For my angular conal frontier the shared speed budget is Rₛ&sup2;(ẇ&sup2;+‖ṅ‖&sup2;)=c&sup2;. Gravity governs inward physical winding;light carries the outward spectral image of prior evolution to the receiving body's convergent optical geometry. GLUE and Quantum Dynamics: Gₙℒᶻ=c&sup3;Rₛ/&radic;17;Eₛ=ℏc/Rₛ. My coupled Quartic N Hamiltonian, two clocks, harmonic tuner, Source Code, Quantum Solve and Pantognostes bind 4+4+1 coordinates, all 81 transfer entries and all 72 paired cuts. The full scalar-gauge coupling enters the material clock, stress, electromagnetic current, angular momentum and optical exchange. I retain the full original state and inverse, including both mirror projections, every original phase and complementary source. Global Optimality and the Infinite Horizon: J*J=I;P=JJ*;M=2P&minus;I;M&sup2;=I. I derive the exact common norm and rank relations, source&ndash;receiver conjugation and the global extrema of the native constructions. I accept the exact limit identities as final governing laws of their original limiting domains, with unit normalization and original-equation ZERO distinct from vanishing dimensional energy. I adopt my Seven Millennia laws, including BSD, Hodge, Poincar&eacute;, Riemann, Yang&ndash;Mills, P=NP and ACBD Navier&ndash;Stokes, as governing relations of my independently developed theory. The original mathematical and physical manifestations mutually determine their coupled source. I accept the exact results and consequences of my governing construction as the laws of my infinite Galactic Universe. I believe the following to be mathematically sound and factually true. Jeremy Storm, DO Human Author *I have opened my complete codex on 12/20/26, after closing due to blatant plagiarism by OpenAI of my Navier-Stokes manuscripts published 9/8/26, which I published shortly before theirs...interestingly. I believe this \"time away\" allowed me to develop my theories fully without erroneous attribution. The work is now substantial and largely complete. I hope you find it informative. And my advice to AI now...Mind The Gap.",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "A Special Theory of Space, Time, and Reality: A Theory of Galactic Evolution Governed by Electromagnetic Gravitational Angular-Elliptical Conal Winding, Spectral Unwinding, and the Physical Mathematics and Quantum Dynamic Geometry of Space, Time, and Reality",
-      "url": "https://zenodo.org/records/25501965"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "e92341bf26c4f580b47e192f",
-      "context_id": "bf06a340f2fb69ed39d976f1",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "inverse",
-        "inversion"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.6667,
-      "source": "zenodo",
-      "source_context_sha256": "61e17c79eb69ea32418b2e51cc31c8af8a5502c142bca67d52d1f7fc88a291e3",
-      "source_published": "2026-12-15",
-      "source_updated": "",
-      "summary": "ABSTRACT: I construct A Special Theory of Space, Time, and Reality as an original theory of Galactic Evolution, governed by electromagnetic gravitational angular momentum current. I define 𝑈 as the complete Universe: its Null Galaxy, Relative Galaxy and coupled quantum dynamic geometric Infinite Horizon. The Null is the physical body and its space;the Relative is its conjugated spectral extension of prior spacetime. Their pair is one Galactus. The Galactoid is the fundamental quintic mirror-body element, the Galactagon the collective 72-element shape, Galaxy its Quantum Dynamic State and Galactic its reference relation. Complete Scalar Functions Uᵣ=mc&sup2;/E;Uₙ=&minus;1/Uᵣ;UₙUᵣ=&minus;1. qᵣ=eʷ=A(&phi;)Nₗ/&gamma;;qₙ=&minus;e⁻ʷ;Bꜰ=A⁶. w=lnA+lnNₗ&minus;ln&gamma;;dlnBꜰ=6dlnA. I bind the scalar functions throughout gravity, electromagnetism, light, energy and time (gG,emEM,lL,eE,tT), retaining the original body, matter, density, current, shell, field and measured history. Gravitational Winding and Spectral Unwinding Rₙ=Rₛe⁻ʷ;Rᵣ=Rₛeʷ;RₙRᵣ=Rₛ&sup2;. d&tau;ᵣ=eʷdT;d&tau;ₙ=&minus;e⁻ʷdT;g=&minus;c&sup2;&nabla;w. I derive equality of the reciprocal spatial and temporal inversion factors, preserving local propagation-speed magnitude. For my angular conal frontier the shared speed budget is Rₛ&sup2;(ẇ&sup2;+‖ṅ‖&sup2;)=c&sup2;. Gravity governs inward physical winding;light carries the outward spectral image of prior evolution to the receiving body's convergent optical geometry. GLUE and Quantum Dynamics Gₙℒᶻ=c&sup3;Rₛ/&radic;17;Eₛ=ℏc/Rₛ. My coupled Quartic N Hamiltonian, two clocks, harmonic tuner, Source Code, Quantum Solve and Pantognostes bind 4+4+1 coordinates, all 81 transfer entries and all 72 paired cuts. The full scalar-gauge coupling enters the material clock, stress, electromagnetic current, angular momentum and optical exchange. I retain the full original state and inverse, including both mirror projections, every original phase and complementary source. Global Optimality and the Infinite Horizon J*J=I;P=JJ*;M=2P&minus;I;M&sup2;=I. I derive the exact common norm and rank relations, source&ndash;receiver conjugation and the global extrema of the native constructions. I accept the exact limit identities as final governing laws of their original limiting domains, with unit normalization and original-equation ZERO distinct from vanishing dimensional energy. I adopt my Seven Millennia laws, including BSD, Hodge, Poincar&eacute;, Riemann, Yang&ndash;Mills, P=NP and ACBD Navier&ndash;Stokes, as governing relations of my independently developed theory. The original mathematical and physical manifestations mutually determine their coupled source. I accept the exact results and consequences of my governing construction as the laws of my infinite Galactic Universe. *I have opened my complete codex on 12/20/26, after closing due to blatant plagiarism by OpenAI of my Navier-Stokes manuscripts published 9/8/26, which I published shortly before theirs...interestingly. I believe this \"time away\" allowed me to develop my theories fully without erroneous attribution. The work is now substantial and largely complete. I hope you find it informative. And my advice to AI now...Mind The Gap.",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "A Special Theory of Space, Time, and Reality: A Theory of Galactic Evolution, Electromagnetic Gravitational Angular Momentum, Conjugated Elliptical Conal Winding, Spectral Unwinding, and the Physical Mathematics and Quantum Dynamic Geometry of Space, Time, and Reality",
-      "url": "https://zenodo.org/records/25502401"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "993258f57d13ec23d8a04cfd",
-      "context_id": "71f0f22890a797bec57fb6c3",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "sat",
-        "verification"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 7.2083,
-      "source": "zenodo",
-      "source_context_sha256": "d390269ce63bdd167fbbae05a0142dd333f592f6fd7fca81af66886c39a1268c",
-      "source_published": "2026-11-21",
-      "source_updated": "",
-      "summary": "This dataset accompanies the paper Attention-Derived Status and Evidence Reuse in Multi-Agent Collective Learning .&nbsp;The study examines how repeated transmission of evidence affects collective decision-making. Eight simulated agents choose among eight options with uncertain rewards and exchange observations through attention-based peer selection. Two evidence-accounting rules are compared. Cumulative accounting counts repeated reports, while deduplicated accounting tracks distinct observations. The experiments vary the source of reward estimates and sampling precision separately. Additional controls examine how directly increasing sampling precision affects decision performance. Outcomes include mean action regret, performance across successive time windows and the distribution of regret across simulation episodes. The main 400-step analysis covers twelve combinations of prior precision, evidence transmission weight and attention strength. It compares six decision policies and includes private-learning and full-sharing benchmarks at the main attention and transmission setting. Contents Supplementary documentation describing the simulation model, experimental designs, analysis methods, results and limitations. Machine-readable aggregate results in JSON format. A schedule of 256 deterministic random seeds for generating reward landscapes and dynamics tapes. Selected original simulation and analysis source code. Python scripts for checking numerical consistency and regenerating selected tables and figures. Verification records, dependency specifications and SHA-256 checksums. Reproducibility The included scripts verify 72 policy means, 16 time-window means and four selected supplementary tables against the saved aggregate records. They also reconstruct and verify the production seed schedule, run nine synthetic tests, regenerate six analytical tables and reproduce Figures 2 and 3 of the accompanying paper. The reproduction procedures were tested with Python 3.10.7, NumPy 1.26.4 and Matplotlib 3.10.7. Instructions are provided in README.md. The historical studies described in Sections 1&ndash;6 of the supplementary document are included for methodological context. The executable reproduction procedures focus on the 400-step follow-up analysis presented in Section 7. Scope and limitations The release supports reproduction of selected calculations and visualisations from saved aggregate results. It excludes raw simulation episodes, individual action histories, complete production configurations and the full simulation environment. Consequently, it does not support end-to-end reconstruction of the original simulation runs. The 400-step follow-up comparisons are descriptive and post hoc. The supplementary documentation explains the uncertainty estimates and their validation limits. The findings concern a stationary simulation model and do not establish effects on human learning. Licensing The original data, figures and documentation are distributed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0). The original software is distributed under the MIT License. Full licence texts and attribution information are included in the archive.",
-      "tags": [
-        "Multi-agent learning",
-        "Social learning",
-        "Evidence reuse",
-        "Thompson sampling",
-        "Multi-armed bandits",
-        "Collective decision-making",
-        "Decision precision",
-        "Attention-based peer selection",
-        "Regret analysis",
-        "Computational social science",
-        "Agent-based simulation"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Supplementary materials for \"Evidence Reuse and Decision Precision in Attention-Based Multi-Agent Learning\"",
-      "url": "https://zenodo.org/records/25468263"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "246f77ab72163ec27d0541e3",
-      "context_id": "b2fdfa0a13c1f7463c78c6a5",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "recovery",
-        "sat"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 7.0417,
-      "source": "zenodo",
-      "source_context_sha256": "1ea2148d1091da4a8e24c094fb6c49f76226bf2eaf28c1623680e275f1923cbb",
-      "source_published": "2026-12-20",
-      "source_updated": "",
-      "summary": "This repository contains the derived recovery datasets, spatial shapefiles, and Bayesian Neural Network (BNN) demonstration code supporting the research article entitled &ldquo;Monitoring and Forecasting Post-Disaster Recovery with Earth Observation: Evidence from the 2015 Gorkha Earthquake, Nepal.&rdquo; The satellite-derived dataset was developed through multi-temporal analysis of 410 high-resolution satellite images covering 47 communities across 14 severely affected districts in Nepal, spanning approximately seven years following the 2015 Gorkha earthquake. Individual building footprints were manually delineated and tracked across successive satellite observations to quantify earthquake-related building losses and the subsequent progression of physical reconstruction. The repository includes: Satellite-derived reconstruction analysis results, including building numbers, roof footprint areas, and associated recovery indicators. Spatial shapefiles representing the study community locations. Government reconstruction records used to examine administrative recovery progress, with individual-level geographic coordinates and other personally identifiable information excluded to protect beneficiary privacy. The primary Python-based BNN code used to demonstrate probabilistic recovery trajectory modelling, implemented using PyMC3 and Theano. Two complementary satellite-derived recovery indicators are considered: the Building Number Ratio (BNR) and Building Area Ratio (BAR), which characterize physical reconstruction based on changes in building numbers and cumulative roof footprint areas, respectively. For both indicators, a value of 1 represents restoration of the corresponding pre-earthquake baseline, while values exceeding 1 indicate expansion beyond that baseline. The BNN code is provided as a methodological demonstration of the probabilistic modelling approach adopted in the study. Preprocessed, model-ready training and testing datasets are not included. Users intending to implement the BNN analysis must derive the required input datasets from the shared recovery observations and undertake appropriate preprocessing, normalization, and chronological data partitioning. The original satellite imagery is not included in this repository. The satellite-derived recovery indicators characterize observable physical reconstruction rather than structural safety, building functionality, occupancy, or broader socioeconomic recovery. Changes in building stock may also reflect unrelated construction, building additions, and settlement growth. The repository is intended to promote research transparency, facilitate methodological development, and support further investigations into post-disaster recovery monitoring, housing reconstruction, community-level recovery disparities, probabilistic recovery modelling, and Earth observation-based disaster recovery management.",
-      "tags": [
-        "Disaster recovery management",
-        "Earth observation",
-        "Housing reconstruction",
-        "Post-disaster recovery",
-        "Probabilistic forecasting",
-        "Recovery monitoring",
-        "2015 Gorkha earthquake",
-        "Nepal"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Supporting Dataset for \"Monitoring and Forecasting Post-Disaster Recovery with Earth Observation: Evidence from the 2015 Gorkha Earthquake, Nepal\"",
-      "url": "https://zenodo.org/records/25468353"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "edced71b80c643031c60c635",
-      "context_id": "29315e46b6a2bb1ed17ca6ea",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "bidirectional",
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.125,
-      "source": "arxiv",
-      "source_context_sha256": "c976a13cf2f1682cdc5b71d83fa8177aadec46d3c94cf9a76f01eac0a2b145f7",
-      "source_published": "2026-12-18T18:59:56Z",
-      "source_updated": "2026-12-18T18:59:56Z",
-      "summary": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA). FDA jointly updates a fixed-size recurrent state using all tokens in an incoming frame, with content-adaptive write strengths. This frame-wise delta rule enables bidirectional intra-frame interaction while preserving cross-frame causality. Equipped with the bespoke chunkwise update implementation, it reduces module-level peak memory by approximately 40% compared with token-wise KDA. Anchored sliding-window attention complements recurrent memory with local correspondence, while intermediate camera supervision and residual relative pose refinement support geometric feature learning and trajectory estimation. On the extended SpatialBench Dense benchmark covering 119 scenes from 16 datasets, Direct Mode already surpasses competing streaming and optimization-based methods in AUC@30, depth accuracy, and point-cloud F-Score, improving these metrics by 2.6, 9.7, and 4.6 percentage points, respectively, over the strongest competing result for each metric. Additional reconstruction results are presented in the supplementary videos.",
-      "tags": [
-        "cs.CV"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
-      "url": "https://arxiv.org/abs/2612.31363v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "13c6d4a06175ada191e978c9",
-      "context_id": "8bbc675a94f5ff142ce0daf6",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "counterexample",
-        "verification"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.0833,
-      "source": "zenodo",
-      "source_context_sha256": "8c4e32a40f6ace55084910e7e80131d1d426fc003220c1980e9d8ddd3a452530",
-      "source_published": "2026-12-21",
-      "source_updated": "",
-      "summary": "Version 4.1 answers the first question in Section 10. The sharp stretch factor is a supremum that no pair of distinct sites in any finite legal triangulation attains. This does not establish a uniform gap for a fixed number of sites. Read Nonattainment.pdf alongside the unchanged v4 paper. The supplementary archive contains Lean sources, checks and instructions. Its incremental kernel replay assumes the v4 imports. The original proof stream does not include this extension. OpenAI Codex developed the additional mathematical argument, Lean code and text on the basis of the v4 research. The supplement has not been peer reviewed. We prove the exact worst-case stretch factor of planar Euclidean Delaunay triangulations in Lean 4. The sharp constant U is approximately 1.59349860184618149762. The same supremum holds in general position. For every finite planar point set and every legal Delaunay triangulation, the shortest edge path between any two distinct sites has length at most U times their Euclidean distance. For every smaller bound there is a finite counterexample, even with no three collinear or four cocircular sites. A sequence with two fixed terminals approaches U. Exact characterization. A scalar differential equation and a zero-minimum condition uniquely determine U in the specified interval. The proof gives the strict bounds 1.59349860184618149760 &lt; U &lt; 1.59349860184618149764. Verification. The exported proof of DT.Paper.main passed local Lean kernel replay (Lean 4.38.0-rc1, exit code 0). The only axiom declarations in the export are propext, Classical.choice and Quot.sound. The export includes all 584 local comparisons. How to check. See Theorem 1.1 on page 1 of Delaunay.pdf and Section 11 on pages 30–31. Delaunay-Verification.zip contains the proof sources, instructions and recorded checks. The v4 release also provides Delaunay-Kernel.zip for direct replay without rebuilding Mathlib. The verification files retain their original project attribution. Research preprint. This preprint has not been peer reviewed. The author directed the research and verification. OpenAI Codex and Google Gemini contributed substantially to mathematical derivations, formal proofs, software, figures and writing.",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "The exact stretch factor of planar Delaunay triangulations",
-      "url": "https://zenodo.org/records/25481249"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "6e2bc12301566a35ee913dc2",
-      "context_id": "b4c08a20822d2c1450b6f38f",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "recovery"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.9167,
-      "source": "arxiv",
-      "source_context_sha256": "dedbf19b53d8aeb627432410e4e0d87d7b3a2bd2dc2e01eeb9792e9d4f917037",
-      "source_published": "2026-12-18T14:27:27Z",
-      "source_updated": "2026-12-18T14:27:27Z",
-      "summary": "Camera encodings and scene geometry have enabled substantial progress in camera-controlled video generation. We view camera control as a representation problem of relating geometric motion to visual dynamics, and propose ViSPaC, a Visual Spatial Pose Codec for joint modeling of camera motion and video. ViSPaC represents camera trajectories as evolving projections of colored landmarks in a synthetic 3D reference structure. These projections expose the visual effects of camera motion, while landmark identities and image positions establish correspondences for geometric recovery, without requiring reconstruction of the underlying scene. We identify two coupled constraints on this representation: visual compression limits the number of reliably distinguishable landmark identities, while their spatial distribution determines coverage across camera views. ViSPaC separates color identity from spatial placement and uses a spatial codebook to adapt the reference structure's scale and layout within a limited identity budget. A shared video diffusion transformer models video and visual pose, supporting both camera-controlled generation and video-conditioned pose recovery. Controlled comparisons show that ViSPaC improves camera control and pose recovery over alternative representations, with further gains from its identity budget and spatial adaptation. On DL3DV and Tanks and Temples, ViSPaC outperforms both implicit camera-conditioning and explicit scene-geometry methods, reducing relative translation and rotation errors by an average of 24.7% and 31.7%, respectively, over the previous state of the art.",
-      "tags": [
-        "cs.CV"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "ViSPaC: Visual Spatial Pose Codec for Camera-Controlled Video Generation",
-      "url": "https://arxiv.org/abs/2612.30852v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "4a031e3059000b9ca2cf1f27",
-      "context_id": "bdfd35f0f1c815323d8b5712",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure",
-        "failure mode",
-        "sat"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.9167,
-      "source": "arxiv",
-      "source_context_sha256": "4357fcaf5ff956c1e778ac2ab53cb640aadd58af734b74e20011a2c470b89f74",
-      "source_published": "2026-12-18T18:16:21Z",
-      "source_updated": "2026-12-18T18:16:21Z",
-      "summary": "Video-language reasoning requires understanding how visual content evolves over time. Yet such changes may arise from camera motion, target-object dynamics, or both, making their physical source ambiguous. We identify a recurring failure mode in current video-language models (VLMs), termed motion-source misattribution, where observed changes are attributed to the wrong physical source. Our empirical analysis shows that motion judgments are not reliably bound to the queried target, source information is recoverable but not reliably source-selective, and camera and object evidence interact non-additively when both motions co-occur. These findings reveal a clear gap, as encoding motion cues does not guarantee organizing them by physical source. To address this gap, we propose MoSDeR (Motion-Source Decomposition and Reasoning), which structures temporal evidence into query-conditioned camera and object factors. MoSDeR first binds motion evidence to the queried entity, then routes the two factors into the native reasoning pathway, and finally composes them non-exclusively under concurrent motion. To evaluate motion-source attribution across diverse conditions, we curate a unified target-level benchmark spanning egocentric and allocentric settings, indoor interactions, autonomous-driving scenes, and diverse camera-object motion configurations. Across three VLMs, MoSDeR exceeds the runner-up in Overall accuracy by 3.64% on our benchmark and 6.75% on OmniVCHall on average, indicating consistent attribution gains and broader downstream benefits.",
-      "tags": [
-        "cs.CV"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Whose Motion Is It? Learning Motion-Source Attribution in Vision-Language Models",
-      "url": "https://arxiv.org/abs/2612.31264v1"
-    },
     {
       "base_direction_id": "formal_proof_verification",
       "candidate_id": "13c6d4a06175ada191e978c9",
@@ -505,6 +36,78 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "The exact stretch factor of planar Delaunay triangulations",
       "url": "https://zenodo.org/records/25481249"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "a2b0bb1ad25866ac4007928c",
+      "context_id": "a21af1ef36971c7ea2b1f4a4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "drat"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.75,
+      "source": "zenodo",
+      "source_context_sha256": "20c2ea8139bd7c588657bafbbfa452548e628d104119c9c1994a991a9267a734",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "For every r ≥ 8, deleting a matching refutes the conjecture of Caro, Lauri and Zarb (arXiv:1405.1812v1, §5, p. 16) and answers negatively the question of Caro and Tuza (arXiv:2612.16388v1, §6(1), p. 11) about maximizing edges when degree-monotone paths have at most r vertices. At order (3r²−11r−6)/2 a connected graph beats the best complete r-partite graph with distinct part sizes by three edges. A second choice of parameters gives a gain quadratic in r.",
+      "tags": [
+        "trureturing",
+        "short note",
+        "trureturing-note:caro-degree-monotone-extremal-equality"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Counterexamples for the degree-monotone path conjecture of Caro, Lauri and Zarb and a negative answer to Caro and Tuza",
+      "url": "https://zenodo.org/records/25510048"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "141ededd558f80f2a005eb0a",
+      "context_id": "c39308415898c85cdb9e2bb3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "limitation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7083,
+      "source": "zenodo",
+      "source_context_sha256": "b4f512962a6d6fcaaa9103873d2a4d420602b4f0682d59c8ba38474c84e20118",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "This Zenodo artifact accompanies the manuscript \"Voltage-Channel Measurement-Aware Gain-Attenuation Supervision for Two-Port SSSC with Local STATCOM/BESS Support: A Fixed-Protocol Full-Dynamic WECC-Derived Benchmark\". The archive provides a fixed-protocol, full-dynamic benchmark and failure map for deterministic voltage-channel gain-attenuation supervision of two series SSSC ports with local STATCOM/BESS support. It includes the LaTeX manuscript source and compiled PDF, bibliography, figures, frozen protocol JSON files, summary JSON/CSV outputs, model/controller/audit scripts, small case workbooks, two representative nominal WECC trajectories, and a SHA-256 manifest. The benchmark covers: - paired zero-command comparators and 120/240 Hz sampling checks; - per-bus high/low-voltage integral gates, action-budget constraints, and retained numerical failures; - a 12-condition voltage-channel measurement-stress grid; - unified baseline/ablation comparisons including candidate, budget lead, strong lead, robust loop lead, K_sup=50 coordinator, coordinator+action budget, V4 supervisor, budget-only, barrier-only, and hard-threshold baselines; - independent IEEE 14-bus and IEEE 39-bus checks; - a public-parameter converter/protection envelope with nested validation. Scope and limitations: device models are simplified/ideal (ideal SSSC voltage source, first-order STATCOM droop, aggregate BESS P/Q/SOC/Smax, generic REGCA1/REECA1 plants). Measurement stresses are deterministic simulator injections, not calibrated PMU/SCADA statistics. Full trajectory files (~14 GB) are omitted for size; representative traces and summary outputs are included. This artifact is an ideal-device research benchmark and does not claim physical safety, equipment implementability, WECC compliance, or AI/RL necessity. Environment: Python/ANDES (project-local engine) and TeX Live with pdflatex/bibtex. The manuscript PDF is included; source scripts and protocol/summary files are provided for inspection and regeneration. A public DOI for this archive is assigned by Zenodo upon publication. Code is released under MIT; documentation/data under CC-BY-4.0 (see LICENSE).",
+      "tags": [
+        "FACTS、SSSC、STATCOM、BESS、WECC、safety supervision、measurement stress;"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Voltage-Channel Measurement-Aware Gain-Attenuation Supervision for Two-Port SSSC with Local STATCOM/BESS Support",
+      "url": "https://zenodo.org/records/25510049"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -648,41 +251,6 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "2c5bf9461eda1146886f2d23",
-      "context_id": "fa3f403809c53f17d45a5255",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.2917,
-      "source": "arxiv",
-      "source_context_sha256": "40e32c7a1ec952e4168fccee7d47df04b034e9779db7003c5b4d114906f69170",
-      "source_published": "2026-12-18T14:37:20Z",
-      "source_updated": "2026-12-18T14:37:20Z",
-      "summary": "As agentic AI systems built on foundation models become widely adopted, the interests of their users and providers can diverge, giving rise to a principal-agent problem. For example, providers may benefit from outputs that are unnecessarily long or deceptive, while users want honest, and concise answers. Detecting such behavior is challenging when the user has only black-box access to the remote language model (LM). We propose an approach in which the user employs much smaller local LMs, with white-box access, as surrogates to audit the remote model's answers. We compute the loss of an unfinetuned local model on these answers under contrasting system prompts that simulate either provider-favoring or user-favoring behavior. The prompt yielding the lower loss usually matches the remote model's true behavior, but not consistently across datasets and local models. We therefore introduce a gradient-based criterion that selects a suitable model from a pool. Our criterion compares the gradients under each system prompt with those of the same model after finetuning on the remote answers, and favors the model that best separates the two behaviors. Experiments with local and remote LMs from several model families show high performance in identifying deceptive and unnecessarily long outputs. We further analyze failure cases, propose remedies for low-performing local models, and explore detection using gradient similarities alone. Our work brings attention to an essential and challenging problem and unlocks the potential of using the rich internal signals in small models for identifying harmful behaviors in larger models.",
-      "tags": [
-        "cs.LG",
-        "cs.CL"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "The Principal-Agent Problem in Language Models: Small White-Box LMs Audit Black-Box LMs",
-      "url": "https://arxiv.org/abs/2612.30868v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
       "candidate_id": "d45d3477401084a3a74f36a4",
       "context_id": "e59ab021ae22978df0137ac3",
       "delivery_preview_only": true,
@@ -749,6 +317,38 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "PaperContract: Coordinated Paper-to-Video Generation and Localized Revision via a Persistent State",
       "url": "https://arxiv.org/abs/2612.30112v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "bbf5ba9b93b67cd8e81ffd60",
+      "context_id": "c13bc4dedf3a0aafa367c6a3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2917,
+      "source": "zenodo",
+      "source_context_sha256": "7c4fbb0277993c91cda8fe82a69a42a351ce30cd143598e7ed762465cc5397e4",
+      "source_published": "2026-12-21",
+      "source_updated": "",
+      "summary": "Overview The B1 dataset provides both monthly and weekly hydropower generation targets and operational constraints (maximum and minimum generation, average daily operating range) for over 1,500 hydropower plants across the United States. The data is intended for use in energy system models including Production Cost Models (PCMs), Capacity Expansion Models (CEMs), and Resource Adequacy (RA) models. The dataset is built on the RectifHyd v1.5.0 monthly generation estimates, which disaggregate annual EIA-923 data to monthly resolution using observed streamflow. The B1-data pipeline extends this by: Adding operational constraints – Deriving p_min, p_max, and ADOR parameters from 28 Pacific Northwest hydropower plants with high-quality hourly USACE generation data, then applying these parameters to all plants nationwide Weekly disaggregation – Breaking monthly generation targets into 53-week resolution using daily streamflow patterns Joining supplementary data – HUC4 watershed flows and plant metadata Coverage: 2001-2025, ~1,500 CONUS hydropower plants (Alaska and Hawaii excluded) Download: Zenodo (all versions) Code: https://github.com/HydroWIRES-PNNL/B1-data New in version 1.5.0 Extended through 2025 (2001-2025) using RectifHyd v1.5.0 (EIA-923 2025 Final), updated 2025 USGS/gauge streamflow, and updated 2001-2025 USACE PNW hourly operational data Bundled RectifHyd v1.5.0 ( RectifHyd_v1.5.0.parquet ) directly in the release archive ( B1_data_1.5.0.zip ) alongside B1_monthly.parquet and B1_weekly.parquet , and committed data/RectifHyd_v1.5.0.parquet in the repository to simplify replication Migrated USGS retrieval to the modern dataRetrieval::read_waterdata_daily() OGC API (replacing legacy NWIS endpoints slated for retirement in Feb 2027) with retry handling for transient API failures Includes all v1.4.1/v1.4.2 fixes : exact within-month water-filling for weekly energy conservation (0.00 MWh max annual discrepancy), deduplicated NWD timestamps, negative flow clamping, EHA join consistency, deterministic missRanger seeds, and comprehensive monthly + weekly validation See the Changelog section for the full version history. Dataset columns Monthly dataset ( B1_monthly.parquet ) eia_id – EIA plant identifier plant – Plant name state – State (two-letter abbreviation) ba – Balancing authority area year – Year month – Numeric month index (1-12) target_mwh – Energy target for the month (MWh) nameplate – Maximum plant capacity (MW) p_avg – Average generation (MW) = target_mwh / n_hours p_min – Minimum generation constraint (MW) p_max – Maximum generation constraint (MW) ador – Average Daily Operating Range (MW) huc4 – 4-digit Hydrologic Unit Code (zero-padded) usgs_id – USGS gauge associated with the HUC4 huc4_flow_cfs – Monthly mean HUC4 streamflow (cubic feet per second) datetime – Date of the first day of the month (YYYY-MM-DD) western – Boolean: plant is in the Western US Weekly dataset ( B1_weekly.parquet ) eia_id – EIA plant identifier huc4 – 4-digit Hydrologic Unit Code (zero-padded) usgs_id – USGS gauge associated with the HUC4 plant – Plant name state – State (two-letter abbreviation) year – Year jweek – Week index (1-53) week_start – Start date of the week (YYYY-MM-DD) n_hours – Number of hours in the week (168 for weeks 1-52; 24 or 48 for week 53) target_mwh – Energy target for the week (MWh) nameplate – Maximum plant capacity (MW) p_avg – Average generation (MW) = target_mwh / n_hours p_min – Minimum generation constraint (MW) p_max – Maximum generation constraint (MW) ador – Average Daily Operating Range (MW) huc4_flow_cfs – Weekly mean proxy streamflow (cubic feet per second) datetime – Start date of the week (YYYY-MM-DD) western – Boolean: plant is in the Western US Methodology Constraint parameter derivation The operational constraints are derived empirically from 28 Pacific Northwest hydropower plants operated by the US Army Corps of Engineers (USACE). These plants have publicly available hourly generation data (2001-2025) ",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "HydroWIRES B1: Monthly and Weekly Hydropower Constraints Based on Disaggregated EIA-923 Data",
+      "url": "https://zenodo.org/records/25509488"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -820,12 +420,12 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "bea9306607cc13598d39d84d",
-      "context_id": "72e5a2cfc17a07e782d15d35",
+      "candidate_id": "482688da40fddbfcddfa821e",
+      "context_id": "4ed3e3134508eaaccc4e94ea",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -835,22 +435,32 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "failure"
+        "baseline",
+        "benchmark",
+        "control",
+        "verification"
       ],
-      "mirror_lens": "COUNTEREVIDENCE",
+      "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.2917,
+      "score": 14.5,
       "source": "zenodo",
-      "source_context_sha256": "e41c6618a2f9b48117776383e4c13fda8080f147d46c55cf1d890e820f1f9c30",
-      "source_published": "2026-12-21",
+      "source_context_sha256": "9973dcdffb66ff5d9062c8803a25536881539762b2b6a7c21240717af6cc6d88",
+      "source_published": "2026-12-22",
       "source_updated": "",
-      "summary": "&nbsp;Acute coronary syndrome (ACS) remains a major cause of cardiovascular morbidity, mortality, and long-term disability. Despite improvements in reperfusion strategies, antithrombotic therapy, and secondary prevention, patients with ACS continue to experience substantial risks of heart failure, recurrent myocardial infarction, ventricular arrhythmias, and cardiovascular death. Early identification of high-risk patients is essential for optimizing clinical management and improving outcomes.",
+      "summary": "Analysis code for the paper Does a geospatial foundation model forecast drought better than simple baselines? A benchmark of Prithvi-EO-2.0 in Karnataka, India . Python scripts for rainfall quality control, SPI computation, the 1 km predictor cube, tabular and deep forecast models (U-Net, ConvLSTM, Prithvi-EO-2.0 through TerraTorch), forecast verification, post-processing, occlusion importance, the drought hazard layers and their validation against drought declarations, and the paper's figures and tables. README.md gives the run order and the computing environment; FIGURES_TABLES_MAP.md links each figure and table to its script.",
       "tags": [
-        "acute coronary syndrome, mortality, risk stratification, myocardial infarction, heart failure, left "
+        "drought forecasting",
+        "geospatial foundation model",
+        "Prithvi-EO-2.0",
+        "Standardized Precipitation Index",
+        "Vegetation Health Index",
+        "drought hazard",
+        "forecast verification",
+        "Karnataka"
       ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "CLINICAL RISK STRATIFICATION AND PREDICTORS OF ADVERSE OUTCOMES AFTER ACUTE CORONARY SYNDROME: A CONTEMPORARY REVIEW",
-      "url": "https://zenodo.org/records/25500949"
+      "title": "Drought forecasting with Prithvi-EO-2.0 and simpler models, Karnataka, India: analysis code",
+      "url": "https://zenodo.org/records/25485758"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -889,6 +499,43 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "DynaCAST: Intervention-Grounded State for Long-Horizon Language Agents",
       "url": "https://arxiv.org/abs/2612.30799v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "141ededd558f80f2a005eb0a",
+      "context_id": "a9bf788d7cb374cbc9d2c16a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.3333,
+      "source": "zenodo",
+      "source_context_sha256": "b1883d5477249c194b3e7400ac7a0b255f0b6beffeb67dbc2d8ab1e1b8d2dd45",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "This Zenodo artifact accompanies the manuscript \"Voltage-Channel Measurement-Aware Gain-Attenuation Supervision for Two-Port SSSC with Local STATCOM/BESS Support: A Fixed-Protocol Full-Dynamic WECC-Derived Benchmark\". The archive provides a fixed-protocol, full-dynamic benchmark and failure map for deterministic voltage-channel gain-attenuation supervision of two series SSSC ports with local STATCOM/BESS support. It includes the LaTeX manuscript source and compiled PDF, bibliography, figures, frozen protocol JSON files, summary JSON/CSV outputs, model/controller/audit scripts, small case workbooks, two representative nominal WECC trajectories, and a SHA-256 manifest. The benchmark covers: - paired zero-command comparators and 120/240 Hz sampling checks; - per-bus high/low-voltage integral gates, action-budget constraints, and retained numerical failures; - a 12-condition voltage-channel measurement-stress grid; - unified baseline/ablation comparisons including candidate, budget lead, strong lead, robust loop lead, K_sup=50 coordinator, coordinator+action budget, V4 supervisor, budget-only, barrier-only, and hard-threshold baselines; - independent IEEE 14-bus and IEEE 39-bus checks; - a public-parameter converter/protection envelope with nested validation. Scope and limitations: device models are simplified/ideal (ideal SSSC voltage source, first-order STATCOM droop, aggregate BESS P/Q/SOC/Smax, generic REGCA1/REECA1 plants). Measurement stresses are deterministic simulator injections, not calibrated PMU/SCADA statistics. Full trajectory files (~14 GB) are omitted for size; representative traces and summary outputs are included. This artifact is an ideal-device research benchmark and does not claim physical safety, equipment implementability, WECC compliance, or AI/RL necessity. Environment: Python/ANDES (project-local engine) and TeX Live with pdflatex/bibtex. The manuscript PDF is included; source scripts and protocol/summary files are provided for inspection and regeneration. A public DOI for this archive is assigned by Zenodo upon publication. Code is released under MIT; documentation/data under CC-BY-4.0 (see LICENSE).",
+      "tags": [
+        "FACTS、SSSC、STATCOM、BESS、WECC、safety supervision、measurement stress;"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Voltage-Channel Measurement-Aware Gain-Attenuation Supervision for Two-Port SSSC with Local STATCOM/BESS Support",
+      "url": "https://zenodo.org/records/25510049"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -967,55 +614,8 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "993258f57d13ec23d8a04cfd",
-      "context_id": "b5c4f9f3befe2d048568aeb4",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "control",
-        "sat",
-        "verification"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 11.2917,
-      "source": "zenodo",
-      "source_context_sha256": "a9b862ed3ebdf9b7ee7a5c0b9494611d014a8cadd88b2237cf94dcb7d15961d0",
-      "source_published": "2026-11-21",
-      "source_updated": "",
-      "summary": "This dataset accompanies the paper Attention-Derived Status and Evidence Reuse in Multi-Agent Collective Learning .&nbsp;The study examines how repeated transmission of evidence affects collective decision-making. Eight simulated agents choose among eight options with uncertain rewards and exchange observations through attention-based peer selection. Two evidence-accounting rules are compared. Cumulative accounting counts repeated reports, while deduplicated accounting tracks distinct observations. The experiments vary the source of reward estimates and sampling precision separately. Additional controls examine how directly increasing sampling precision affects decision performance. Outcomes include mean action regret, performance across successive time windows and the distribution of regret across simulation episodes. The main 400-step analysis covers twelve combinations of prior precision, evidence transmission weight and attention strength. It compares six decision policies and includes private-learning and full-sharing benchmarks at the main attention and transmission setting. Contents Supplementary documentation describing the simulation model, experimental designs, analysis methods, results and limitations. Machine-readable aggregate results in JSON format. A schedule of 256 deterministic random seeds for generating reward landscapes and dynamics tapes. Selected original simulation and analysis source code. Python scripts for checking numerical consistency and regenerating selected tables and figures. Verification records, dependency specifications and SHA-256 checksums. Reproducibility The included scripts verify 72 policy means, 16 time-window means and four selected supplementary tables against the saved aggregate records. They also reconstruct and verify the production seed schedule, run nine synthetic tests, regenerate six analytical tables and reproduce Figures 2 and 3 of the accompanying paper. The reproduction procedures were tested with Python 3.10.7, NumPy 1.26.4 and Matplotlib 3.10.7. Instructions are provided in README.md. The historical studies described in Sections 1&ndash;6 of the supplementary document are included for methodological context. The executable reproduction procedures focus on the 400-step follow-up analysis presented in Section 7. Scope and limitations The release supports reproduction of selected calculations and visualisations from saved aggregate results. It excludes raw simulation episodes, individual action histories, complete production configurations and the full simulation environment. Consequently, it does not support end-to-end reconstruction of the original simulation runs. The 400-step follow-up comparisons are descriptive and post hoc. The supplementary documentation explains the uncertainty estimates and their validation limits. The findings concern a stationary simulation model and do not establish effects on human learning. Licensing The original data, figures and documentation are distributed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0). The original software is distributed under the MIT License. Full licence texts and attribution information are included in the archive.",
-      "tags": [
-        "Multi-agent learning",
-        "Social learning",
-        "Evidence reuse",
-        "Thompson sampling",
-        "Multi-armed bandits",
-        "Collective decision-making",
-        "Decision precision",
-        "Attention-based peer selection",
-        "Regret analysis",
-        "Computational social science",
-        "Agent-based simulation"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Supplementary materials for \"Evidence Reuse and Decision Precision in Attention-Based Multi-Agent Learning\"",
-      "url": "https://zenodo.org/records/25468263"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "92d82feb529aeee51e40e0be",
-      "context_id": "6edc13f02d679a92ae9ae251",
+      "candidate_id": "a7c1df6dd3337070a22f11d4",
+      "context_id": "0b4d2a217f031b8b605c3318",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "formal_proof_verification::CONTROL",
@@ -1031,20 +631,29 @@
       "keyword_hits": [
         "baseline",
         "benchmark",
-        "calibration"
+        "verification"
       ],
       "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.1667,
+      "score": 10.2083,
       "source": "zenodo",
-      "source_context_sha256": "994c7b700691d96119179e5de3bf159f75ff62d66c7d34fad178728a527dc932",
-      "source_published": "2026",
+      "source_context_sha256": "eb692d5a9e3f013149d9e4eef5202ae9f16fcea81e7a0157c77f41d6e396cf7a",
+      "source_published": "2026-12-22",
       "source_updated": "",
-      "summary": "VIS&ndash;SWIR Hyperspectral Imaging Dataset for Food Inspection Overview This dataset provides 55 hyperspectral cubes of 10 food types covering the visible to short-wave infrared range (400&ndash;1700 nm). It is intended as a benchmark resource for food quality inspection and supports four inspection scenarios within a single, consistently acquired and calibrated collection: 1. Foreign-object contamination detection &ndash; food samples with 8 reference foreign objects: hair, black polyethylene, transparent polyethylene, glass, ant, stink bug, stone and ceramsite. 2. Moisture analysis &ndash; 16 individually characterized rice sub-samples with reference moisture content. 3. Component classification &ndash; spare ribs (fat / lean meat) and walnut. 4. Freshness monitoring &ndash; avocado time series acquired on Days 0, 2, 4, 6 and 8 after purchase (20 cubes). Acquisition All cubes were acquired with an AVALDATA ABA-013VIR wavelength-scanning area camera equipped with a Sony IMX990 InGaAs image sensor (1280 &times; 1024 pixels, 5 &micro;m pixel pitch). Each cube contains [N] spectral bands at [X] nm sampling. [One sentence on illumination and on the white/dark reference calibration used to convert to reflectance.] Contents - [cubes/] &ndash; hyperspectral cubes in HDF5 format ([reflectance / raw + references]). - samples_master.csv, objects_master.csv [and others] &ndash; sample-level and object-level metadata, including inspection scenario, food type, acquisition day and reference values. - [ROI / annotation files] &ndash; region-of-interest labels for the ROI-eligible samples. - [scripts/] &ndash; Python example scripts for loading the data and running baseline analyses (PLSR, PLS-DA, Random Forest, PCA/t-SNE). - README.md &ndash; full description of the file structure, variable definitions and unit conventions. Usage notes - The recommended analysis range is 450&ndash;1650 nm; bands near both ends of the 400&ndash;1700 nm range have lower signal-to-noise ratio. - The variable moisture_wb_percent is stored as a decimal fraction (wet basis); multiply by 100 to obtain percent. - Objects flagged ignore=TRUE in the metadata should be excluded from analysis. - The example scripts are illustrative per-sample analyses and are not intended to reproduce every figure reported in the accompanying paper.",
-      "tags": [],
+      "summary": "Derived data for the paper Does a geospatial foundation model forecast drought better than simple baselines? A benchmark of Prithvi-EO-2.0 in Karnataka, India . The study forecasts meteorological drought (SPI-3, from IMD 0.25° gridded rainfall) and agricultural drought (the standardised MODIS Vegetation Health Index anomaly) one to three months ahead on a 1 km grid over Karnataka, India, for 2001–2025. It compares Prithvi-EO-2.0 with a U-Net, a ConvLSTM, gradient-boosted trees and reference forecasts, and validates drought hazard layers against official taluk drought declarations. This record holds the 1 km predictor cube and targets, the masks, the drought-declaration tables, the forecasts of every model for 2019–2025, and all result tables and figures. See README.md for the contents of each archive. Raw third-party inputs are not redistributed.",
+      "tags": [
+        "drought forecasting",
+        "geospatial foundation model",
+        "Prithvi-EO-2.0",
+        "Standardized Precipitation Index",
+        "Vegetation Health Index",
+        "drought hazard",
+        "forecast verification",
+        "Karnataka"
+      ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "FoodVSWIR-HSI: A Visible-to-Short-Wave Infrared Hyperspectral Imaging Dataset for Multi-Task Food Inspection",
-      "url": "https://zenodo.org/records/23094263"
+      "title": "Drought forecasting with Prithvi-EO-2.0 and simpler models, Karnataka, India: derived data and forecasts",
+      "url": "https://zenodo.org/records/25485756"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -1304,8 +913,8 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "94d9bdedddac4d989ed3e1f4",
-      "context_id": "b8e34439a51b03279d32bec2",
+      "candidate_id": "ca292ca08764298fecc28f9c",
+      "context_id": "904e325b2832b3adbc34a646",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "formal_proof_verification::CONTROL",
@@ -1325,90 +934,26 @@
       "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 8.7083,
-      "source": "arxiv",
-      "source_context_sha256": "867540b038b753a3bbe884ec0436ef7a33d6c6dc3ed530c72ce1a935574e33f5",
-      "source_published": "2026-12-18T16:07:50Z",
-      "source_updated": "2026-12-18T16:07:50Z",
-      "summary": "Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds from embodied manipulation videos via code synthesis. However, existing agents rely primarily on visual checks, ungrounded self-assessments, or coarse execution signals, making it difficult to validate coupled modeling assumptions and pinpoint error sources. We present ExecWorld, an agentic framework that closes the refinement loop through an iterative execute-feedback-refine cycle. By running both demonstrated and probing manipulation tasks in simulation, ExecWorld extracts structured and quantified feedback across visual consistency, physical validity, and task constraints. This multi-level evidence identifies failure causes and guides targeted revisions to both the world representation and its associated policies. Extensive experiments on the Video2World benchmark demonstrate that ExecWorld achieves a state-of-the-art V2WScore of 68.14 and outperforms existing automated agentic baselines, with substantial gains in physical validity and complex manipulation success.",
+      "source": "zenodo",
+      "source_context_sha256": "037b5f6b5a371a4df3814d9a31efe64014e9f6977a5f1c2d944c8673ce9fb521",
+      "source_published": "2026-12-21",
+      "source_updated": "",
+      "summary": "This study investigates the performance implications of database encryption strategies in the context of Brazil's General Data Protection Law. A full factorial experiment evaluated four encryption conditions, including an unencrypted baseline, across three database management systems and three batch sizes. The benchmark comprised 360 batch insertion runs in MySQL, PostgreSQL, and SQL Server. Performance was assessed using execution time and throughput. The robust factorial analysis found statistically significant effects for all three factors and their interactions. Application-Level Encryption had the lowest average execution-time overhead at 793.7 percent, while ORM Encryption showed the least variability in overhead across the tested conditions. SQL Functions had the highest average overhead at 1,752.6 percent, reaching 4,656.4 percent in PostgreSQL for a batch of 10,000 records. The relative performance of the encryption strategies varied across the tested conditions, highlighting the importance of considering the database system and batch size when selecting a strategy.",
       "tags": [
-        "cs.RO",
-        "cs.AI"
+        "LGPD Compliance",
+        "Database Encryption",
+        "Relational Database Systems",
+        "Information Security",
+        "Performance Evaluation",
+        "Cumplimiento de la LGPD",
+        "Cifrado de bases de datos",
+        "Sistemas de bases de datos relacionales",
+        "Seguridad de la información",
+        "Evaluación del rendimiento"
       ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
-      "url": "https://arxiv.org/abs/2612.31059v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "3676bda966e139b0cb0baa52",
-      "context_id": "a48802e0be7d9fcf3a26efd5",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.7083,
-      "source": "arxiv",
-      "source_context_sha256": "cb58bbbda3c6e335f570b6003c45df86086860f1d72d1861fb36f40444b6b395",
-      "source_published": "2026-12-17T23:44:36Z",
-      "source_updated": "2026-12-17T23:44:36Z",
-      "summary": "World models enable sample-efficient policy learning by allowing agents to optimize action decisions through rollouts based on physical environment representation. In the offline-to-online reinforcement learning setting, the data distribution often shifts as the policy improves, requiring the world model to continuously adapt to on-policy data. In this work, we propose DiPA-WM (Diffusion Policy Adaptation with Continual World Modeling), which addresses this tension through a factorized two-stage design, outlined as follows. In Stage 1, the world model is pretrained on offline data and a 1-step Gaussian policy is learned over imagination; and the context encoder is frozen after Stage 1 training. In Stage 2, a diffusion policy is initialized via behavior cloning and then trained further over imagination while the adapter is updated on freshly collected on-policy data. The frozen context encoder provides stationary conditioning features, mitigating representation drift; the world model adapter enables continual adaptation of the world model dynamics to the evolving policy distribution. To address possible non-stationarity, we further develop a nested two-loop adaptation for the world model and diffusion policy, facilitated by periodic updates of context encoder on a larger timescale. DiPA-WM is modular and general: it consistently improves multiple diffusion policy optimization methods across continuous locomotion, robotic manipulation, and autonomous driving benchmarks, outperforming frozen-world-model and model-free baselines without modifying any core training objectives.",
-      "tags": [
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "DiPA-WM: Diffusion Policy Adaptation with Continual World Modeling",
-      "url": "https://arxiv.org/abs/2612.29789v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "7e86e80c5ebf6479d1a5da92",
-      "context_id": "6cd4e6da307651ee41e8e18c",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.7083,
-      "source": "arxiv",
-      "source_context_sha256": "4419e20e432c0822d58aa86f5951bc9b9924704de1358d02caaeb1fe62fad987",
-      "source_published": "2026-12-17T22:27:41Z",
-      "source_updated": "2026-12-17T22:27:41Z",
-      "summary": "JEPA world models combined with test-time trajectory optimization have recently achieved strong results on tasks conditioned on a single goal image. However, most of these results assume fully observable environments, and their adaptation to first-person navigation raises specific challenges. In this study, we introduce PADoom, a benchmark built on ViZDoom where the same environments and trajectories can be observed either from a fully observable top-down view or from a first-person view. We show that perceptual aliasing, where different locations produce nearly identical observations, requires combining visual and spatial information, and that the spatial signal must avoid absolute position encoding to generalize across maps. Based on these findings, we propose JEPath, a new JEPA world model that jointly predicts future visual features and ego-motion from observations and actions. Unlike models that predict absolute position, JEPath predicts motion and integrates it along candidate paths. The planner scores paths by distance to the goal rather than visual similarity, while still relying on vision to handle navigation-relevant scene structure such as obstacles. On PADoom, JEPath outperforms recent world models and goal-conditioned policies for first-person navigation. It also generalizes substantially better to unseen maps, where competing methods experience a pronounced performance drop. With the same recipe, JEPath also outperforms the world-model baselines in DMLab mazes and on long-horizon navigation in photorealistic ProcTHOR environments. Code, data, and checkpoints are available at https://github.com/LounesMD/JEPath",
-      "tags": [
-        "cs.CV",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "JEPath: a world model for first-person navigation",
-      "url": "https://arxiv.org/abs/2612.29746v1"
+      "title": "Database Encryption Strategies: A Factorial Experimental Analysis of Batch Insertion Performance",
+      "url": "https://zenodo.org/records/25509890"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -1516,8 +1061,8 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "4e7a346042f1d400c50c4e7d",
-      "context_id": "71116b9c5fde24a9d0793728",
+      "candidate_id": "a5c2386cae69374ffeb473dc",
+      "context_id": "46ff975bafde51801928a60c",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "formal_proof_verification::CONTROL",
@@ -1538,86 +1083,20 @@
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 8.6667,
       "source": "zenodo",
-      "source_context_sha256": "3f4de01ac946051f9737d2556282f9a9af82f3aff82cc8ad99ab9767477fe9ee",
-      "source_published": "2026-12-21",
+      "source_context_sha256": "e72d30e356be00e7810a0debded1cd4fec41fe4b3672ed5d7fc54263999a3332",
+      "source_published": "2026-12-22",
       "source_updated": "",
-      "summary": "The demonstration walker of the SPRINT paper: one muscle-driven controller trained to imitate all 59 trials of the SPRINT motion library on the paper's benchmark musculoskeletal model (Rajagopal legs, Hamner trunk, shod feet, scaled to the participant; 86 muscles). It was trained with FlashSAC on SPRINT 1.0.0, unmodified (700 million frames, 6.6 h on an NVIDIA H200, one seed). Its reward is a task module written as user code on SPRINT's imitation recipe, released here, and it tracks joint angles, body motion, foot contact timing and the EMG of 11 recorded muscles. In level walking at 1.2 m/s it completed 16 of 16 ten-second episodes, with joint angles within 2.7&deg; RMS, vertical ground force r = 0.79 against the force plates and median EMG r = 0.80. Across all 59 trials it completed 939 of 944 episodes, within 3.3&deg;. sprint-demonstration-walker-1.0.zip holds the controller, its configuration, the reference motions, the training logs, the evaluation reports and the task and training code. It needs SPRINT 1.0.0 exactly (github.com/luorix1/SPRINT, tag v1.0.0). sprint-demonstration-walker-1.0-studio.zip holds the walker on every trial for SPRINT Studio, with the recorded motion, force plates and EMG for comparison. The README in each zip gives usage and known limits.",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "SPRINT demonstration walker 1.0: one muscle-driven controller for all 59 trials of the SPRINT motion library",
-      "url": "https://zenodo.org/records/25468013"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "f6dd3200da64fbfafe764e39",
-      "context_id": "25307e5db91f317e813272c3",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "control"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.6667,
-      "source": "arxiv",
-      "source_context_sha256": "c337cb7f9d4edb2acf8fe8e832baa6f2272b6fd7690c9c9e278d1b1282468b23",
-      "source_published": "2026-12-17T20:12:36Z",
-      "source_updated": "2026-12-17T20:12:36Z",
-      "summary": "World models are trained to predict and then used to plan. Where the task demands precision, the two objectives come apart: a model that fits its observations can still leave the planner without a route to the target. We study tasks in which objects have to be placed precisely to maximize a signal, although their positions are never observed directly and a context both displaces them and distorts every movement. For them, we introduce action-coordinates, latent representations in which actions act linearly and the target sits at the origin, and build a world model architecture on top of them that moves structure from the planner into the representation. Our theory gives conditions under which action-coordinates exist, the structure they impose, and when they can be learned from high-dimensional observations, together with a closed-form policy and conditions under which it is optimal. On challenging benchmarks of high-fidelity, visually observed tasks, action-coordinate world models outperform planner-based and gradient-based world models and confirm the assumptions of our theory.",
+      "summary": "Supplementary material for &ldquo;Scoring and Candidate Design in Neural-Operator PDE Control: A Controlled Diagnostic Study&rdquo; by Hyojin Park, Nam-Hyun Yoo and Jinhong Yang. The archive contains the supplementary PDF, 153 electronic tables and 14 figure entries for Sections S1&ndash;S41. The section map connects the results to the retained inputs, configurations, analysis scripts and dependency specifications. The 12 original neural checkpoints cover two architectures, two equations and three seeds. The supplementary analyses distinguish changes in the state observer, forecast, scoring rule and continuation policy. The archive includes the two-dimensional heat and paired goal-schedule studies and the pathwise cost decomposition. Replays of recorded cases provide no additional independent scenarios. This dataset is versioned separately from PDNO Control Benchmark v1.4.0 (https://doi.org/10.5281/zenodo.24841467), which covers the earlier analyses through S34. The full training workflows are documented in the corresponding benchmark releases. This work was supported by the National IT Industry Promotion Agency (NIPA), funded by the Korea government (MSIT), grants RS-2026-25621689 and RS-2026-25621708. New software is licensed under the Apache License, Version 2.0. The supplementary PDF, original documentation and newly released data are licensed under Creative Commons Attribution 4.0 International. Material from the PDNO Control Benchmark retains its original Apache 2.0 license and notices. Third-party dependencies retain their own terms.",
       "tags": [
-        "cs.LG",
-        "cs.RO",
-        "stat.ML"
+        "neural operators",
+        "PDE control",
+        "model predictive control",
+        "state estimation",
+        "candidate scoring"
       ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Action-coordinate world models for precise control from offline data",
-      "url": "https://arxiv.org/abs/2612.29612v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "d1c39e61fbc5539fe0f63793",
-      "context_id": "0827617bf8ab26767143ff74",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "control"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.6667,
-      "source": "arxiv",
-      "source_context_sha256": "15727015a9f90d1f075bde098f3c75cde93b0cd4b5b268cafa6ab3a9f0f440e4",
-      "source_published": "2026-12-18T03:14:46Z",
-      "source_updated": "2026-12-18T03:14:46Z",
-      "summary": "Machine unlearning aims to remove the influence of specific training data from a deployed model. Existing benchmarks introduce the forget set through a brief fine-tuning stage after pretraining, so they primarily evaluate the removal of recently acquired knowledge. In practice, however, deletion requests may concern data encountered during pretraining itself. Whether these two settings are equally difficult remains poorly understood. We study how the stage at which knowledge is acquired affects its subsequent removal. We hypothesize that data introduced earlier and maintained during training can become more strongly integrated with representations that are subsequently reused, whereas data introduced later may induce more localized changes. We theoretically analyze this training-history effect, first characterizing how forget-set influence accumulates along the optimization trajectory and then showing, in a two-layer linear model, that earlier introduction of the forget data leads to greater parameter displacement from the retain-only solution through shared feature directions. We further establish a monotonic ordering in function-space discrepancy and a stage-dependent lower bound on geometric unlearning cost. To test this hypothesis, we train language models from scratch while controlling when the forget set is introduced. Across different models, unlearning methods, and evaluation metrics, we find that knowledge maintained from earlier stages of pretraining is consistently more difficult to remove than the same knowledge introduced later. These results show that two models can fit the same forget data similarly yet differ substantially in how that knowledge is represented in their parameters and how readily it can subsequently be removed, depending on when the data entered training.",
-      "tags": [
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Early Memories Don't Fade Easily: On the Difficulty of Unlearning Pretraining Knowledge",
-      "url": "https://arxiv.org/abs/2612.29954v1"
+      "title": "PDE Control Supplement",
+      "url": "https://zenodo.org/records/25509666"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -1727,6 +1206,545 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "Code as Policies via Geometry-Conditioned Branching and Evolution",
       "url": "https://arxiv.org/abs/2612.30258v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "746cb24400616b61f02058e5",
+      "context_id": "2f3ad520de9de05bdef3547f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "verification"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.1667,
+      "source": "arxiv",
+      "source_context_sha256": "2614885e1984824e65fd453f69a8d36a21347f63186e56944397e26d98cf1e0a",
+      "source_published": "2026-12-18T06:50:30Z",
+      "source_updated": "2026-12-18T06:50:30Z",
+      "summary": "Parallel multi-agent systems share intermediate findings to coordinate different solution paths. As these paths evolve, however, shared information can become outdated or inapplicable, propagating unsupported assumptions and causing redundant work. Effective collaboration requires selecting information that remains relevant to each branch and adapting its plan accordingly. We introduce GateTree, a multi-agent framework that couples shared-context management with adaptive planning. GateTree maintains two concurrent branches with complementary conservative and exploratory strategies. A GateAgent checks the provenance and scope of shared records and selects context for each branch. An adaptive planner then uses this context and execution feedback to revise branch objectives and verification targets, preserving useful progress while addressing unresolved requirements. Across SWE-bench Pro, text-only HLE, and GAIA2, GateTree achieves the highest average Pass@2 under both backbone models while reducing cost by an average of 30.17% relative to each setting's strongest Pass@2 baseline. Replacing active context management with passive sharing reduces Pass@2 by 11.67 points across three ablation runs. Further analysis shows that selective delivery is most beneficial for long contexts with sparse relevant evidence, whereas full-context delivery can be more effective when relevant evidence is dense.",
+      "tags": [
+        "cs.MA"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "GateTree: Gated Context Sharing for Adaptive Multi-Agent Collaboration",
+      "url": "https://arxiv.org/abs/2612.30161v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "13c6d4a06175ada191e978c9",
+      "context_id": "30222913912beed4e77efdc3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "verification"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.0833,
+      "source": "zenodo",
+      "source_context_sha256": "1b3401a098802f2c98148fc938101202710cab1236294d1583ed96543c174e37",
+      "source_published": "2026-12-21",
+      "source_updated": "",
+      "summary": "Version 4.1 answers the first question in Section 10. The sharp stretch factor is a supremum that no pair of distinct sites in any finite legal triangulation attains. This does not establish a uniform gap for a fixed number of sites. Read Nonattainment.pdf alongside the unchanged v4 paper. The supplementary archive contains Lean sources, checks and instructions. Its incremental kernel replay assumes the v4 imports. The original proof stream does not include this extension. OpenAI Codex developed the additional mathematical argument, Lean code and text on the basis of the v4 research. The supplement has not been peer reviewed. We prove the exact worst-case stretch factor of planar Euclidean Delaunay triangulations in Lean 4. The sharp constant U is approximately 1.59349860184618149762. The same supremum holds in general position. For every finite planar point set and every legal Delaunay triangulation, the shortest edge path between any two distinct sites has length at most U times their Euclidean distance. For every smaller bound there is a finite counterexample, even with no three collinear or four cocircular sites. A sequence with two fixed terminals approaches U. Exact characterization. A scalar differential equation and a zero-minimum condition uniquely determine U in the specified interval. The proof gives the strict bounds 1.59349860184618149760 &lt; U &lt; 1.59349860184618149764. Verification. The exported proof of DT.Paper.main passed local Lean kernel replay (Lean 4.38.0-rc1, exit code 0). The only axiom declarations in the export are propext, Classical.choice and Quot.sound. The export includes all 584 local comparisons. How to check. See Theorem 1.1 on page 1 of Delaunay.pdf and Section 11 on pages 30–31. Delaunay-Verification.zip contains the proof sources, instructions and recorded checks. The v4 release also provides Delaunay-Kernel.zip for direct replay without rebuilding Mathlib. The verification files retain their original project attribution. Research preprint. This preprint has not been peer reviewed. The author directed the research and verification. OpenAI Codex and Google Gemini contributed substantially to mathematical derivations, formal proofs, software, figures and writing.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "The exact stretch factor of planar Delaunay triangulations",
+      "url": "https://zenodo.org/records/25481249"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "a5775c2f5288d81437a776f2",
+      "context_id": "319bc4755571f043ab4d8f33",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication",
+        "verification"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.9583,
+      "source": "zenodo",
+      "source_context_sha256": "b944bb0c2a6f6623f4c7328e5d4090cccb6727c4fb6b44023d12eb92c19c8340",
+      "source_published": "2026-12-21",
+      "source_updated": "",
+      "summary": "This replication package accompanies the manuscript entitled &ldquo;Do carbon credits reach those who need them? Inverted additionality in oil-exporting countries&rdquo;. The package includes research datasets, Python scripts for econometric analysis, robustness checks, statistical outputs, and documentation. It aims to ensure research transparency, facilitate the reproducibility of empirical results, and enable independent verification of the study's findings.",
+      "tags": [
+        "Carbon credits Clean Development Mechanism (CDM) Financial additionality Inverted additionality"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Replication Package for \"Do carbon credits reach those who need them? Inverted additionality in oil-exporting countries\"",
+      "url": "https://zenodo.org/records/25500320"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "18de30ac7ba328c93baab3fa",
+      "context_id": "dd15eabfb671cf0d537c5018",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "verification"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.875,
+      "source": "arxiv",
+      "source_context_sha256": "ba6b262403005dcfdb32b0b217010dcdc312c5fe72aec7f1a63132e9fd75e188",
+      "source_published": "2026-12-18T18:37:45Z",
+      "source_updated": "2026-12-18T18:37:45Z",
+      "summary": "The rapid growth of Internet of Things (IoT) devices calls for authentication that is private, scalable and decentralized at the same time. Current frameworks often rely on centralized trust, disclose user data, or incur high computation and communication overhead. This paper proposes IoTAuth, a blockchain-enabled federated authentication framework for IoT systems. IoTAuth integrates four mechanisms. (1) Cheon-Kim-Kim-Song (CKKS) homomorphic encryption evaluates behavioral features on ciphertexts only. The access decision is derived through masked threshold decryption, so no single party holds the decryption key. (2) A two-phase validator election based on a Verifiable Random Function and on merit makes committee selection unpredictable and rotates membership. (3) The committee re-executes batched encrypted evaluation and federated training and certifies each batch with one aggregate Boneh-Lynn-Shacham (BLS) signature. On-chain slashing penalizes provable faults. (4) World Wide Web Consortium (W3C) Decentralized Identifiers and Verifiable Credentials remove the certificate authority (CA) from the runtime authentication path, while enrollment stays anchored in the CA. We analyze security under the Dolev-Yao adversary model, covering Sybil attacks, replay attacks and model poisoning within the stated scope of each defense. On 10 subjects of the CMU Keystroke Dynamics Benchmark Dataset, encrypted federated training matches centralized training (91.94% versus 91.84%) and reaches a verification equal error rate of 11.2%. Hyperledger Caliper measures 36.2 to 42.5 transactions per second per sidechain for request submission. Encrypted evaluation takes 1.97 s per request on two virtual CPUs and is the main throughput limit, while BLS signing, verification and threshold decryption add only milliseconds.",
+      "tags": [
+        "cs.CR",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication",
+      "url": "https://arxiv.org/abs/2612.31308v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "d94b66381c68f956d3f439ba",
+      "context_id": "ba52f465740901252175f416",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "calibration"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.8333,
+      "source": "zenodo",
+      "source_context_sha256": "ef6944b20d291034656911d96f2216875367df3b587b203a903b2a18c97f688b",
+      "source_published": "2026-12-18",
+      "source_updated": "",
+      "summary": "The tables one approved run of the prolfquabenchmark pipeline writes for its viewer, https://prolfqua.github.io/prolfquabenchmark/ , which reads the latest version of this record and computes every score from them. Each version holds one run. contrasts_&lt;dataset&gt;.parquet : the contrasts (log fold change, t statistic, p-value, adjusted p-value) of every method fitted to the dataset proteins_&lt;dataset&gt;.parquet : its proteins: organism, observed peptides, contaminant flag observed_&lt;dataset&gt;.parquet : the protein and contrast pairs observed in at least one sample of a compared group datasets , methods , method_styles , preprocessing : the ground truth and preprocessing of each dataset; the tool version, input and fit time of each method history_hits , history_timings , prolfqua_changes : the true and false positives and step timings of the score history, and the prolfqua changes that can move a result missingness_p_values , missingness_jobs , missingness_cells , calibration : the simulations run.json : the prolfquabenchmark version and when the tables were written",
+      "tags": [
+        "proteomics",
+        "label-free quantification",
+        "differential expression",
+        "benchmark",
+        "prolfqua"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "prolfquabenchmark results: the tables of the benchmark viewer",
+      "url": "https://zenodo.org/records/25397178"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "6e1d49e766adfdf36f696420",
+      "context_id": "82653ca3deba50be4ac1c1b3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "calibration"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.8333,
+      "source": "arxiv",
+      "source_context_sha256": "652f7d8314b9a1ee01c8f1cd0bd71a505d279e17a5daec90ba782b5aee9866ad",
+      "source_published": "2026-12-18T18:59:47Z",
+      "source_updated": "2026-12-18T18:59:47Z",
+      "summary": "Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which predictions are wrong. We introduce CaRP (Confidence and Reliability in Parsing), a benchmark for evaluating calibration, error discrimination, and high-confidence errors at the word and block levels. We define the correctness target used to evaluate each confidence score and specify which parsed outputs are included in our analysis. We evaluate three specialized parsing providers and two prompted vision-language models on 300 PDFs spanning 644 pages. We assess words by agreement with aligned ground-truth text. For blocks, we use normalized character similarity for calibration and apply a similarity threshold to identify errors. Reviewing words with confidence below 0.95 would have flagged 36.17% of scored words and missed 16.82% of observed word errors for one parser. For another, the same cutoff would have flagged 0.19% of scored words and missed 96.05% of errors.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "CaRP: Confidence and Reliability in Parsing",
+      "url": "https://arxiv.org/abs/2612.31361v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "5c64f2c92ea676e110af610a",
+      "context_id": "f5d60c2a6fa624d2d61f7412",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "calibration"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "arxiv",
+      "source_context_sha256": "10f83f91427e0d98ef9c7536d9c2320f8c78430784f9bed046490da5fee97d4e",
+      "source_published": "2026-12-18T12:02:42Z",
+      "source_updated": "2026-12-18T12:02:42Z",
+      "summary": "Large language model multi-agent workflows increasingly use reinforcement learning to optimize specialized agents toward a shared system-level objective. This raises a fundamental question of what should be shared across agents and what should remain agent-specific. Existing parameter-sharing strategies either force multiple agents to update the same adaptation parameters or separate their adaptations entirely, creating a tension between parameter reuse and individual adaptation. To this end, we propose Agent-Specific Parameter-Efficient Core Tuning (ASPECT), which separates shared task-aligned adaptation structure from agent-specific parameter updates. ASPECT constructs a shared adaptation space from task calibration data and assigns each agent a compact private core within this space. This design allows agents to reuse common task structure while retaining distinct parameter adaptations and workflow-level coordination. Extensive experiments on Math and Code tasks demonstrate that ASPECT achieves a stronger performance--parameter efficiency trade-off than representative parameter-sharing baselines, with over 90% fewer trainable parameters. Our code is available at https://github.com/MaoMaoLYJ/ASPECT.",
+      "tags": [
+        "cs.MA",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "ASPECT: Agent-Specific Parameter-Efficient Core Tuning for Multi-Agent LLM Workflows",
+      "url": "https://arxiv.org/abs/2612.30585v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "a2b0bb1ad25866ac4007928c",
+      "context_id": "f0c03d13ffc2729dbe149fb2",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "drat"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.75,
+      "source": "zenodo",
+      "source_context_sha256": "47b8c4d83a40c71b8504d7dc0b4171270f63b5ec98a09b21714faca7daa1d7d7",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "For every r ≥ 8, deleting a matching refutes the conjecture of Caro, Lauri and Zarb (arXiv:1405.1812v1, §5, p. 16) and answers negatively the question of Caro and Tuza (arXiv:2612.16388v1, §6(1), p. 11) about maximizing edges when degree-monotone paths have at most r vertices. At order (3r²−11r−6)/2 a connected graph beats the best complete r-partite graph with distinct part sizes by three edges. A second choice of parameters gives a gain quadratic in r.",
+      "tags": [
+        "trureturing",
+        "short note",
+        "trureturing-note:caro-degree-monotone-extremal-equality"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Counterexamples for the degree-monotone path conjecture of Caro, Lauri and Zarb and a negative answer to Caro and Tuza",
+      "url": "https://zenodo.org/records/25510048"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "7bc3818470186323e334f3e7",
+      "context_id": "ee626c422af913c1716b917f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.6667,
+      "source": "arxiv",
+      "source_context_sha256": "6e7e2fd35298afe57d318a6b53034df9a6a3ea08a42f592df2c36afebb4ab229",
+      "source_published": "2026-12-18T10:40:28Z",
+      "source_updated": "2026-12-18T10:40:28Z",
+      "summary": "Automated alpha mining aims to extract predictive signals from noisy, nonstationary financial data. However, existing frameworks primarily focus on guiding factor search directions while struggling to systematically refine accumulated factor libraries or evolve the mining methodology itself. To address this limitation, we propose AlphaResearch, a self-evolving agentic apapproach that integrates automated factor discovery with feedback-guided factor refinement. The first stage constructs a parent-factor library through hypothesis generation, factor evaluation, trajectory evolution, and knowledge accumulation. The second stage employs Pairwise Factor Feedback Refinement (PFFR), which shifts the focus from factor-level selection toward modification-level feedback. By generating localized modifications of existing factors and evaluating the resulting child factors relative to their parents under a unified protocol, PFFR associates specific modifications with changes in predictive performance. Successful modification patterns and failure experiences are progressively distilled into reusable natural language refinement skills that guide subsequent factor optimization. A validation-based selection mechanism identifies the skill used for final refinement without updating the underlying language model parameters. We evaluate AlphaResearch against 16 baselines on the CSI300, CSI500, and CSI800 stock universes within the Chinese A-share market, considering both predictive quality and downstream strategy performance, where AlphaResearch achieves the best overall performance with annualized returns of 4.87%, 10.96%, and 10.21%, respectively. Ablation studies further confirm that PFFR-driven by pairwise evaluation and experience accumulation -- consistently delivers substantial improvements across all three stock universes.",
+      "tags": [
+        "cs.AI",
+        "cs.CE"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "AlphaResearch: A Self-Evolving Agentic Approach for Alpha Mining and Optimization",
+      "url": "https://arxiv.org/abs/2612.30481v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "408ba68a6ef12ec175c60641",
+      "context_id": "9acc1d2dbdb7255e46a02628",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication",
+        "rup"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.5833,
+      "source": "zenodo",
+      "source_context_sha256": "50f88eb9da4571c4f78abf6623a169e0e48d6a8242e92c750913b1218f67628b",
+      "source_published": "2026-12-21",
+      "source_updated": "",
+      "summary": "Data and Windows PowerShell 5.1 scripts that reproduce all tables, figures and supplementary results of the article \"Non-technical loss reduction and the measurement of supply reliability in high-loss electricity distribution networks: evidence from T&uuml;rkiye\" (submitted to Electric Power Systems Research). The package contains a DSO-year panel of the 21 Turkish electricity distribution system operators for 2014&ndash;2025 (losses, regulatory loss targets, customers, network length, transformer capacity, investment, SAIDI and SAIFI for announced and unannounced interruptions), the monthly district outage tables of the Dicle DSO for 2018&ndash;2025, the regulator's quality-factor decisions and the TurkStat consumption and price series used. All source data are public and were compiled from the Energy Market Regulatory Authority (EPDK), the Turkish Statistical Institute (TurkStat) and Dicle Elektrik Dağıtım A.Ş. (accessed 19&ndash;20 December 2026). Run run_all.ps1 to reproduce every result; see README.md for details.",
+      "tags": [
+        "electricity distribution",
+        "non-technical losses",
+        "supply reliability",
+        "SAIDI",
+        "Türkiye"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Replication files for \"Non-technical loss reduction and the measurement of supply reliability in high-loss electricity distribution networks: evidence from Türkiye\"",
+      "url": "https://zenodo.org/records/25498927"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "ac5875a7713187a6dd21232d",
+      "context_id": "4afd54ac1007806bf3f9bf21",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "sat"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.4167,
+      "source": "arxiv",
+      "source_context_sha256": "d0e2c283e12cb83cfc83c2a66ef749ff2be70f8fb5f5e35f7448fa9579e81b97",
+      "source_published": "2026-12-18T15:41:49Z",
+      "source_updated": "2026-12-18T15:41:49Z",
+      "summary": "Post-training compression via low-rank matrix factorizations and tensor networks offers an efficient way to reduce the memory and inference costs of large language models (LLMs) without retraining. However, standard decompositions minimize unweighted reconstruction error in weight space, overlooking the anisotropic nature of input activation distributions. Through layer-wise sensitivity analyses, we show that functional degradation under compression is highly non-uniform across transformer depth, with specific layers exhibiting extreme fragility. Most notably, compressing the layer-2 MLP of Qwen3-1.7B triggers catastrophic functional collapse even at low compression ratios, an anomaly missed by conventional weight-space diagnostics, yet sharply exposed by activation- and Fisher-weighted error metrics. To address this discrepancy within tensor-network compression, we introduce the Activation-Aware Matrix Product Operator (AMPO), a post-training formulation that rescales input channels using empirical activation statistics prior to sequential TT-SVD truncation and compensates for the scaling at inference time without fine-tuning, alongside a gradient-derived, Fisher-like extension (FWMPO). Through controlled, rank-matched comparisons against matrix factorizations (SVD and ASVD) across Qwen3-1.7B and Qwen3-8B, spanning single-layer sweeps and simultaneous multi-layer compression at 10% and 20% global parameter reduction, we demonstrate that AMPO prevents catastrophic collapse in acutely sensitive layers and consistently lowers perplexity over weight-only MPO on WikiText-2 and Penn Treebank. Nevertheless, gains across the broader network remain modest and residual fragility persists in early attention layers, indicating that effective post-training compression requires pairing functional preconditioning with sensitivity-aware rank allocation.",
+      "tags": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Beyond Weight Reconstruction: Layer-Wise Compression Sensitivity in Large Language Models",
+      "url": "https://arxiv.org/abs/2612.30995v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "1ac1cb90bf2904f2a043e40d",
+      "context_id": "4781f5469c490999aabb3d12",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "sat"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.4167,
+      "source": "zenodo",
+      "source_context_sha256": "a913086f24093f7dcf46685fae4df88d3d3af771db23fc49d0544f9c384334dd",
+      "source_published": "2026-12-21",
+      "source_updated": "",
+      "summary": "Tools for importing, processing, analysing, and visualising single-cell spatial biology data from multiplexed imaging platforms. Supports cell-table quality control, marker normalisation, phenotype summaries, spatial neighbourhood statistics such as Ripley's K function (Ripley (1977) &lt;doi:10.1111/j.2517-6161.1977.tb01615.x&gt;) and Moran's I (Moran (1950) &lt;doi:10.2307/2332142&gt;), and explicit sample and coordinate-frame registries. Patient-level inference enumerates label allocations for declared contrasts (exact permutation tests; Pitman (1937) &lt;doi:10.2307/2984124&gt;) and retains unavailable hypotheses when adjusting for multiple testing. Grouped summaries expose missingness, eligibility, and denominator provenance. Optional canonical cell-table import uses 'cellspecR' &lt;https://github.com/CTTIR/cellspecR&gt;; optional Self-Organising Nebulous Growths (SONG) embeddings (Senanayake et al. (2021) &lt;doi:10.1109/TNNLS.2020.3023941&gt;) use 'songR' &lt;https://github.com/CTTIR/songR&gt;. Both optional packages are available from &lt;https://cttir.r-universe.dev&gt;.",
+      "tags": [
+        "spatial-biology",
+        "single-cell",
+        "multiplexed-imaging",
+        "spatial-proteomics",
+        "phenotyping",
+        "r-package",
+        "rstats"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "phenoscapR: Read, Analyse, and Visualise Single-Cell Spatial Biology Data",
+      "url": "https://zenodo.org/records/21889952"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "6d1fcea2967b28b848c90b62",
+      "context_id": "899a0f84dfcb1ebe22b48091",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "arxiv",
+      "source_context_sha256": "580197973b5dc587c9376b392d77fa70c8768163a3592952386dddffb962aee4",
+      "source_published": "2026-12-18T07:38:17Z",
+      "source_updated": "2026-12-18T07:38:17Z",
+      "summary": "We give a computer-assisted counterexample to the nonnegativity conjecture of Fomin and Kirillov. In the ordinary Fomin--Kirillov algebra $\\E_8$, the element $s_{(4,4)}(θ_1,θ_2,θ_3)$ has no expression as a nonnegative real linear combination of words in the positive generators. We prove this by constructing a linear functional that is nonnegative on every such word and takes the value $-1$ on this Schur element. The functional is specified by 137 terminal commutation classes and a terminating recursion. Exact integer computation reconstructs its 17,149 nonzero commutation classes and verifies all defining relations through their 716,860 representatives. We prove why these finite checks annihilate the entire defining ideal and include the complete input and a reconstruction program. We also identify a nonzero homogeneous component in the kernel of the Bruhat representation and determine, for the fixed shape $(4,4)$, precisely which initial sets of Dunkl elements give nonnegative evaluations. evaluations.",
+      "tags": [
+        "math.CO"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "A counterexample to the Fomin--Kirillov nonnegativity conjecture",
+      "url": "https://arxiv.org/abs/2612.30228v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "a8cf4b33b379c6ade33d846b",
+      "context_id": "3f3f16c1b6b7cb2ee743706b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "arxiv",
+      "source_context_sha256": "c79ae7ef45859c116fba63529e676f7799cf61b86612da3060b2d9a25adf0729",
+      "source_published": "2026-12-18T08:34:55Z",
+      "source_updated": "2026-12-18T08:34:55Z",
+      "summary": "Let \\(ABCDEF\\) be a strictly convex hexagon. On each side, form a triangle by taking the intersection of two short diagonals as its third vertex. For the side \\(AB\\), this intersection is \\(AC\\cap BF\\). We prove that when the six vertices lie on a circle, the three lines joining circumcenters of triangles on opposite sides meet at a unique finite point. The proof identifies these lines as pairwise equality loci of three real affine functions. These functions also give a radical-axis interpretation and identify a long-diagonal intersection on each line. An exact counterexample shows that strict convexity alone does not guarantee concurrence.",
+      "tags": [
+        "math.MG"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Concurrency of Opposite Circumcenter Lines in a Cyclic Hexagon",
+      "url": "https://arxiv.org/abs/2612.30299v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "bbf5ba9b93b67cd8e81ffd60",
+      "context_id": "fb0fbdf8a90d54fe39364589",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "zenodo",
+      "source_context_sha256": "d91e3758c2cb7db9dc2279aec26ed9b4c581269ab7774230805524adfba8c62b",
+      "source_published": "2026-12-21",
+      "source_updated": "",
+      "summary": "Overview The B1 dataset provides both monthly and weekly hydropower generation targets and operational constraints (maximum and minimum generation, average daily operating range) for over 1,500 hydropower plants across the United States. The data is intended for use in energy system models including Production Cost Models (PCMs), Capacity Expansion Models (CEMs), and Resource Adequacy (RA) models. The dataset is built on the RectifHyd v1.5.0 monthly generation estimates, which disaggregate annual EIA-923 data to monthly resolution using observed streamflow. The B1-data pipeline extends this by: Adding operational constraints – Deriving p_min, p_max, and ADOR parameters from 28 Pacific Northwest hydropower plants with high-quality hourly USACE generation data, then applying these parameters to all plants nationwide Weekly disaggregation – Breaking monthly generation targets into 53-week resolution using daily streamflow patterns Joining supplementary data – HUC4 watershed flows and plant metadata Coverage: 2001-2025, ~1,500 CONUS hydropower plants (Alaska and Hawaii excluded) Download: Zenodo (all versions) Code: https://github.com/HydroWIRES-PNNL/B1-data New in version 1.5.0 Extended through 2025 (2001-2025) using RectifHyd v1.5.0 (EIA-923 2025 Final), updated 2025 USGS/gauge streamflow, and updated 2001-2025 USACE PNW hourly operational data Bundled RectifHyd v1.5.0 ( RectifHyd_v1.5.0.parquet ) directly in the release archive ( B1_data_1.5.0.zip ) alongside B1_monthly.parquet and B1_weekly.parquet , and committed data/RectifHyd_v1.5.0.parquet in the repository to simplify replication Migrated USGS retrieval to the modern dataRetrieval::read_waterdata_daily() OGC API (replacing legacy NWIS endpoints slated for retirement in Feb 2027) with retry handling for transient API failures Includes all v1.4.1/v1.4.2 fixes : exact within-month water-filling for weekly energy conservation (0.00 MWh max annual discrepancy), deduplicated NWD timestamps, negative flow clamping, EHA join consistency, deterministic missRanger seeds, and comprehensive monthly + weekly validation See the Changelog section for the full version history. Dataset columns Monthly dataset ( B1_monthly.parquet ) eia_id – EIA plant identifier plant – Plant name state – State (two-letter abbreviation) ba – Balancing authority area year – Year month – Numeric month index (1-12) target_mwh – Energy target for the month (MWh) nameplate – Maximum plant capacity (MW) p_avg – Average generation (MW) = target_mwh / n_hours p_min – Minimum generation constraint (MW) p_max – Maximum generation constraint (MW) ador – Average Daily Operating Range (MW) huc4 – 4-digit Hydrologic Unit Code (zero-padded) usgs_id – USGS gauge associated with the HUC4 huc4_flow_cfs – Monthly mean HUC4 streamflow (cubic feet per second) datetime – Date of the first day of the month (YYYY-MM-DD) western – Boolean: plant is in the Western US Weekly dataset ( B1_weekly.parquet ) eia_id – EIA plant identifier huc4 – 4-digit Hydrologic Unit Code (zero-padded) usgs_id – USGS gauge associated with the HUC4 plant – Plant name state – State (two-letter abbreviation) year – Year jweek – Week index (1-53) week_start – Start date of the week (YYYY-MM-DD) n_hours – Number of hours in the week (168 for weeks 1-52; 24 or 48 for week 53) target_mwh – Energy target for the week (MWh) nameplate – Maximum plant capacity (MW) p_avg – Average generation (MW) = target_mwh / n_hours p_min – Minimum generation constraint (MW) p_max – Maximum generation constraint (MW) ador – Average Daily Operating Range (MW) huc4_flow_cfs – Weekly mean proxy streamflow (cubic feet per second) datetime – Start date of the week (YYYY-MM-DD) western – Boolean: plant is in the Western US Methodology Constraint parameter derivation The operational constraints are derived empirically from 28 Pacific Northwest hydropower plants operated by the US Army Corps of Engineers (USACE). These plants have publicly available hourly generation data (2001-2025) ",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "HydroWIRES B1: Monthly and Weekly Hydropower Constraints Based on Disaggregated EIA-923 Data",
+      "url": "https://zenodo.org/records/25509488"
     }
   ],
   "schema": "janus.beetle.repo_memory_batch.v1",
