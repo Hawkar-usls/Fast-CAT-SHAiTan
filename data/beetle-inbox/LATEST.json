@@ -1,474 +1,9 @@
 {
-  "batch_id": "4ec21dde1717773aa378",
+  "batch_id": "27edc643793a4ea0a55b",
   "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
   "fragment_count": 1,
   "fragment_index": 1,
   "items": [
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "44b201c378e77c59f350c5ac",
-      "context_id": "a28d87099058e4ac379fdc61",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::FORWARD",
-      "direction_title": "Formal proof / SAT / verification / counterexample [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "counterexample",
-        "verification"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.0833,
-      "source": "arxiv",
-      "source_context_sha256": "f34be5555db645977cf4ce8c873b982a57a0ac60fdeff1b238c6c35a8deeea86",
-      "source_published": "2026-12-21T03:16:27Z",
-      "source_updated": "2026-12-21T03:16:27Z",
-      "summary": "Agentic harnesses can be modeled as interacting extended state machines that assemble context, maintain persistent memory, and coordinate tools and concurrent tasks. Coupled through events and shared state, these components determine what a model observes and which actions take effect. Checking their correctness contracts requires reasoning about subtle edge cases that can elude unit tests. We present KiroLean, a workflow in which coding agents construct executable Lean models, attempt proofs, and connect model results to implementations through differential testing and counterexample replay. Applied to open-source KiroCrew, the workflow exposes correctness failures in context management, concurrent execution, and tool-use enforcement. Proofs establish scoped guarantees for ownership, tool permissions, persistence, and cancellation, while counterexamples flag potential implementation bugs. The analysis resulted in merged harness fixes, demonstrating a practical path from formal Lean contracts to harness repair in production. Our work suggests that model proofs and reproduced counterexamples can provide checkable evidence about harness properties and guide verification-driven harness improvement.",
-      "tags": [
-        "cs.AI",
-        "cs.SE"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses",
-      "url": "https://arxiv.org/abs/2612.33911v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "168a8672a7f19d07f62500f8",
-      "context_id": "8406a6a7908171ca8d1dce7f",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::FORWARD",
-      "direction_title": "Formal proof / SAT / verification / counterexample [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "counterexample",
-        "verification"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.0833,
-      "source": "arxiv",
-      "source_context_sha256": "5b52a8f03c9fb7a767fbe7f567bb72ffc34f66d8bbfac4bed65beda9efd4656f",
-      "source_published": "2026-12-21T17:50:24Z",
-      "source_updated": "2026-12-21T17:50:24Z",
-      "summary": "Verifier-gated loops can repair errors or damage correct work in agentic workflows. We establish conditions under which locally non-harmful loops jointly preserve final accuracy relative to one-pass execution, under binary correctness and stated dependence assumptions. In chains with fixed conditional mechanisms and input-independent loop rates, isolated local non-harm checks suffice when downstream steps are at least as accurate on correct inputs as on wrong ones. For general directed acyclic graphs (DAGs), our guarantee requires non-harm for every parent-correctness configuration. Counterexamples show how local improvements can be reversed downstream and why pooled checks across task types can fail. We analyze fixed-round loops and stopping at first acceptance, and derive criteria for loop placement, verifier quality, and certification from finite data. Lean~4 with Mathlib checks central results under these assumptions; written extensions are identified separately. Exploratory experiments on Grade School Math 8K (GSM8K) found equal observed accuracy across four policies and the lowest realized cost for one-pass generation. A controlled tool-call study compares checking and repair policies across several settings with injected errors.",
-      "tags": [
-        "cs.AI",
-        "cs.SE"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them",
-      "url": "https://arxiv.org/abs/2612.35337v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "a2b0bb1ad25866ac4007928c",
-      "context_id": "47a4d224cc86ce8695090bcc",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::FORWARD",
-      "direction_title": "Formal proof / SAT / verification / counterexample [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "counterexample",
-        "drat"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.75,
-      "source": "zenodo",
-      "source_context_sha256": "5badb67562db6e5f6989bf70cee512e163951ec8b0a73e6cfe25bfd8b1ddd024",
-      "source_published": "2026-12-22",
-      "source_updated": "",
-      "summary": "For every r ≥ 8, deleting a matching refutes the conjecture of Caro, Lauri and Zarb (arXiv:1405.1812v1, §5, p. 16) and answers negatively the question of Caro and Tuza (arXiv:2612.16388v1, §6(1), p. 11) about maximizing edges when degree-monotone paths have at most r vertices. At order (3r²−11r−6)/2 a connected graph beats the best complete r-partite graph with distinct part sizes by three edges. A second choice of parameters gives a gain quadratic in r.",
-      "tags": [
-        "trureturing",
-        "short note",
-        "trureturing-note:caro-degree-monotone-extremal-equality"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Counterexamples for the degree-monotone path conjecture of Caro, Lauri and Zarb and a negative answer to Caro and Tuza",
-      "url": "https://zenodo.org/records/25510048"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "60ceab4342421fc52626cfb1",
-      "context_id": "de7e29ee0390f2528677024d",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::FORWARD",
-      "direction_title": "Formal proof / SAT / verification / counterexample [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "counterexample"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.5833,
-      "source": "arxiv",
-      "source_context_sha256": "27011d5608b54171ea86ff0d2cc63a5e190a3d204fc84f70e9b0e3aee8b86635",
-      "source_published": "2026-12-21T07:43:20Z",
-      "source_updated": "2026-12-21T07:43:20Z",
-      "summary": "Large language models (LLMs) are increasingly applied to programmable logic controller (PLC) programming, yet existing work focuses almost exclusively on textual Structured Text (ST). In industrial practice, and in process automation in particular, much control logic is engineered in Function Block Diagram (FBD), where proven control strategies are kept as reusable templates. Generating FBD is substantially harder than generating ST. An FBD is a typed dataflow graph whose correctness depends on global topological properties, and a single unresolved reference renders a diagram unimportable. As a result, LLMs rarely obtain the compiler and runtime feedback that has made closed-loop ST generation successful, and existing FBD approaches remain open-loop, leaving correction and testing to the engineer. We present a dual-loop agentic framework that generates FBD programs without human intervention. In the inner loop, an agent retrieves block definitions on demand and incrementally constructs a typed FBD graph under deterministic topological guardrails; the graph is then compiled into PLCopen XML and schema-validated, aiming for an importable candidate. In the outer loop, CODESYS imports and compiles the program and executes it on a soft PLC against requirement-linked test cases, and compiler diagnostics and functional counterexamples are returned to the agent for evidence-grounded repair. We evaluated the framework on 294 FBD task specifications, with one repetition per task. We also compared targeted variants that disable knowledge retrieval, incremental construction, structural interception, or industrial-feedback repair. The framework passed the end-to-end functional evaluation on 290 tasks (98.64%). Its mean per-task resource use was 50,240 tokens and 111.65 seconds of time.",
-      "tags": [
-        "cs.SE"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "A Dual-loop Agentic Framework for Automated Generation of Industrial FBD Programs",
-      "url": "https://arxiv.org/abs/2612.34216v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "79f75cd16070b8d5e8f4deb5",
-      "context_id": "ef3d027908c0e0939351ffff",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::FORWARD",
-      "direction_title": "Formal proof / SAT / verification / counterexample [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "drat",
-        "sat"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 2.2917,
-      "source": "arxiv",
-      "source_context_sha256": "78e75458f212efeba2491a69fd6749a7c0a696ebe6dcd411133f725fd6c17de2",
-      "source_published": "2026-12-21T09:48:28Z",
-      "source_updated": "2026-12-21T09:48:28Z",
-      "summary": "Automated discovery of numerical optimization algorithms is limited from two sides: hand-coded component libraries are confined to preset variable structures, and unconstrained symbolic search is overwhelmed by dimensionally inconsistent or algebraically duplicate expressions. We construct a typed operator algebra that enforces state-space compatibility and physical dimensional balance by construction and merges equivalent expressions only when their mathematical premises hold. Because standard algorithmic transformations do not commute, a solver depends on the order in which operations are composed, rather than solely on the set of problem attributes. With top-down type-guided generation and diversity-preserving evolution (and no classical templates), our search finds a self-regularized rank-one secant update. Replacing the gradient difference $y$ by the updated gradient $g^+$ inside $s - Hy$ in the classical symmetric rank-one denominator preserves positive definiteness on convex quadratics, satisfies an explicit finite-step superlinear convergence bound, and more than doubles the positivity margin on smooth nonlinear convex objectives. The search also identifies three sensitivity regimes for algorithm constants: flat scale invariants, smooth basins, and discrete integer cusps. Finally, motivated by a quotient-space generalization bound that factors out unit changes, we compile symmetry-preserving operators into matrix-free solvers and construct a rank-based online method for derivative-free problems. Both remove unit-rescaling failure across partial differential equation control, structural topology, and analog circuit design.",
-      "tags": [
-        "math.OC"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Physical symmetry, non-commuting operator order, and the autonomous discovery of optimization algorithms",
-      "url": "https://arxiv.org/abs/2612.34410v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "8952122414df084abba037e6",
-      "context_id": "efb7391924bc02533fcc26a1",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::FORWARD",
-      "direction_title": "Formal proof / SAT / verification / counterexample [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "verification"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 1.5,
-      "source": "zenodo",
-      "source_context_sha256": "0b44906b62eda264c4e442aeab6d941217df8d069b3309ce7096b7d33918790e",
-      "source_published": "2026-12-22",
-      "source_updated": "",
-      "summary": "Replication package for \"An Empirical Study of Repair and Verification in LLM-Assisted SIMD Code Migration\" (submitted to Empirical Software Engineering). Includes: (1) Tier 1 offline verification scripts, frozen analysis snapshots, per-task JSONL execution logs, pre-output SHA-256 protocol freeze manifests, sensitivity recomputation (analysis_addendum/recompute_workflow_sensitivity.py for Online Resource 1 Appendix C.5 / Table C.20), and figure-generation scripts reproducing all 14 scripted manuscript/appendix figures without target hardware or LLM API keys; (2) Tier 2 archived LLM outputs and AArch64 NEON / RISC-V RVV 1.0 evaluation harnesses; and (3) Tier 3 portable live experiment runners.",
-      "tags": [
-        "Code migration",
-        "Large language models",
-        "Test-time reasoning",
-        "SIMD intrinsics",
-        "Automated program repair"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Replication Package for \"An Empirical Study of Repair and Verification in LLM-Assisted SIMD Code Migration\"",
-      "url": "https://zenodo.org/records/25524923"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "5bc68c8f97c3436b1600d223",
-      "context_id": "e9e69ca718a1e730c2449a44",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::FORWARD",
-      "direction_title": "Formal proof / SAT / verification / counterexample [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "verification"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 1.5,
-      "source": "zenodo",
-      "source_context_sha256": "4501c0444e249cc25ff8218f179a2d6d38350b356c90faaafcd9fa90e2b4697f",
-      "source_published": "2026-12-21",
-      "source_updated": "",
-      "summary": "This dataset accompanies the article &ldquo;Detecting co-occurring causes of non-stationarity with statistical and topological features&rdquo; by İsmail G&uuml;zel and Ceylan Yozgatlıgil. It contains simulated time series, class labels, statistical and topological features, and model predictions for investigating the detection of multiple, co-occurring causes of non-stationarity in time series. The dataset includes: Two development samples and a separate replication sample. Matched samples with events occurring at different temporal positions. External simulation datasets for evaluating cross-generator generalization. Extracted statistical and topological features. Out-of-fold predictions and calibration predictions. Each BeTiSe sample consists of 36,000 simulated time series of 500 observations. External simulations include GutenTAG and additional volatility models. The data are distributed in eight TAR archives. File checksums are provided for integrity verification. The accompanying code repository contains the simulation configurations, data inventory, preprocessing procedures and instructions for reproducing the analyses. Code and results: https://doi.org/10.5281/zenodo.25497753 GitHub repository: https://github.com/ismailguzel/tda-nonstationarity-code",
-      "tags": [
-        "Synthetic time series",
-        "Multi-label classification",
-        "Benchmark dataset"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Data for \"Detecting co-occurring causes of non-stationarity with statistical and topological features\"",
-      "url": "https://zenodo.org/records/25496345"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "eb88c888799530aaac4ee0ff",
-      "context_id": "e4d37c314344edbac1be184c",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::FORWARD",
-      "direction_title": "Formal proof / SAT / verification / counterexample [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "verification"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 1.5,
-      "source": "zenodo",
-      "source_context_sha256": "4778d53966c665467e7c11ce48fcf8a971d3cf9daf9132f1db16aac4174a5bd6",
-      "source_published": "2026-12-19",
-      "source_updated": "",
-      "summary": "This deposit supports a methodological article that audits the authors' own withdrawn replication deposit. It contains the verification apparatus and its fault injections, the pre-registration and its twenty-one amendments, the error ledger recording every error the project made and what found it, the census instrument and its results, and the study population as Global Terrorism Database eventid values together with a script that regenerates the analysis matrix from a reader's own licensed copy of the release. No GTD field values are reproduced. The deposit carries identifiers and the authors' own code only. This form was confirmed in writing by START (National Consortium for the Study of Terrorism and Responses to Terrorism) on 30 November 2026, in reply to a letter setting out three options. A build check (code/check_no_gtd_values.py) fails if a release column name or a release field value appears anywhere in the deposit, and a second (code/freeze_deposit.py) records every file's digest at publication so that the version this DOI resolves to stays identifiable. To reproduce the study population you need your own licensed copy of globalterrorismdb_0522dist, obtainable from START at https://www.start.umd.edu/gtd START (National Consortium for the Study of Terrorism and Responses to Terrorism). (2022). Global Terrorism Database, 1970-2020 [data file]. https://www.start.umd.edu/gtd Copyright University of Maryland 2022. The license applied to this record covers the authors' own materials. The Global Terrorism Database itself is obtained from START under its own terms and is not redistributed here. v5 (December 2026). This version supersedes v4. The error ledger has grown to 170 rows as the manuscript was retargeted from one journal to another and the verification apparatus was audited against itself; 165 of those rows are the authors' own errors and five are the audited deposit's. The additions since v4 include an exhaustive equivalence judgement over the mutation study's injections, with a positive control built to be equivalent on all three recorded observables; a recount of that judgement on every subset of the observables, which shows the verdict rests on the strictest of them; and the deposited record of what the coding-scheme battery returned when run on this project's own scheme. The frozen digest of this version's tree is recorded in DEPOSIT_FROZEN.json.",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Replication package: mutation testing a deposited verification script, with a census of replication packages",
-      "url": "https://zenodo.org/records/25432957"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "c8daa166a9ab46e07c3ae0e7",
-      "context_id": "d40057c1d8378dd36a2dd1cc",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::FORWARD",
-      "direction_title": "Formal proof / SAT / verification / counterexample [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "verification"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 1.5,
-      "source": "zenodo",
-      "source_context_sha256": "190c9455e2a51bd1be8db5ab71cec8b82d7added46783f57898b7f50bb8bb52d",
-      "source_published": "2026-12-22",
-      "source_updated": "",
-      "summary": "EIRAL (Embedding Integrity and Recovery Across Layers) is an evaluation framework for studying silent embedding errors in vector search. It compares exact search results on intended and stored vectors and tracks individual neighbours through detection, repair and delivery to distinguish the effects of embedding errors, index approximation and result delivery. The study shows that high approximate nearest-neighbour (ANN) recall against stored vectors can conceal substantial losses of intended neighbours. It also shows that accurate fault localization does not necessarily make quarantine beneficial. In exploratory comparisons across three text corpora, changing the delivery rule reversed the ranking of two repair methods by mean net gain in intended neighbours. On SCIDOCS, adding ranking certificates to vector integrity checks improved recovery while retaining every unaffected intended neighbour from the pre-repair response. The artifact includes research software, experimental protocols and configurations, frozen experimental inputs, query-level observations, evaluation and figure-generation scripts, reproduction instructions, reference figures and table fragments, and a standalone supplementary document (EIRAL_Supplement.pdf). It covers experiments on FiQA, TREC-COVID, SCIDOCS and SIFT, additional controlled studies, and an application-level replay of a documented embedding decoding error in AnythingLLM. The reproduction workflow supports recomputation of metrics from saved search results, repeated queries against retained indexes, detection and recovery experiments from frozen vectors, evaluation of response protection, and operational cost analysis. The artifact also provides instructions for obtaining external dependencies and separately distributed benchmark inputs where required. Start with README.md for environment requirements, input restoration, verification procedures and experimental commands. The file code/PAPER_RESULT_MAP.json inside EIRAL_Resources.zip maps the figures and tables in the paper and supplementary material to their supporting evidence and reproduction commands. Different licenses apply to different components of this artifact. Original software developed by the authors is distributed under the MIT License. Original reproduction documentation and citation metadata are licensed under CC BY 4.0. The supplementary material, reference figures and table fragments are covered by CC BY-NC-ND 4.0. Third-party materials, datasets, models and derived experimental inputs remain subject to their respective applicable terms. Detailed licensing information and attribution requirements are provided in code/LICENSE.md, code/THIRD_PARTY_NOTICES.md and application/THIRD_PARTY_NOTICES.md within EIRAL_Resources.zip.",
-      "tags": [
-        "vector database",
-        "Approximate Nearest Neighbor Search",
-        "Embedding Integrity",
-        "Fault Detection",
-        "Data Recovery",
-        "Reproducibility"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "EIRAL: Silent Embedding Errors in Vector Search — Impact, Detection, and Recovery (Reproducibility Artifact)",
-      "url": "https://zenodo.org/records/25157406"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "ca549ae525b840ed83f7b7fa",
-      "context_id": "c53f9099b0b0253d7b538b83",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::FORWARD",
-      "direction_title": "Formal proof / SAT / verification / counterexample [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "verification"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 1.5,
-      "source": "arxiv",
-      "source_context_sha256": "85096fe20f0dd03952b2992e8db80dd688cfcd16f2b30ff4a9bec413c0fa83b7",
-      "source_published": "2026-12-19T15:32:36Z",
-      "source_updated": "2026-12-19T15:32:36Z",
-      "summary": "Bad outcomes do not always mean bad actions. Policy-gradient methods update policies using advantage estimates and TD errors, while failure-memory approaches often retain experiences based on observed failures or their severity. When exogenous randomness dominates the effects of individual actions, these signals can mistake bad luck for poor decisions, while later policy updates can erase useful lessons from rare but consequential events. We propose PAIN-PPO, a two-channel framework built on Proximal Policy Optimization (PPO). The Advantage channel learns from current rollouts, while the Pain channel retains only corrections verified through counterfactual replay, without modifying rewards or advantage estimates. For a candidate failure, we intervene on the executed action and replay the episode in closed loop under the same recorded conditions. A correction enters memory only if the alternative action improves the outcome. Its influence grows when the same corrective direction recurs across distinct realizations. Each stored lesson defines a local, revisable, one-sided retention constraint whose gradient is combined with the PPO gradient only when needed to resist forgetting. We evaluate PAIN-PPO in both controlled simulations and real-world financial markets. In simulation, PAIN-PPO distinguishes actionable policy errors from adverse outcomes driven by exogenous randomness, and its gains largely disappear when counterfactual verification is removed, while selective admission further filters corrections that do not recur consistently. On held-out financial market data, PAIN-PPO demonstrates promising lower-tail risk performance under the prescribed mean-cost budget. Together, these results show that counterfactually verified memory can improve tail-sensitive policy learning by retaining rare but actionable corrections without conflating unfavorable outcomes with poor decisions.",
-      "tags": [
-        "stat.ML",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Bad outcomes need not mean bad actions: Counterfactually verified pain memory for policy optimization",
-      "url": "https://arxiv.org/abs/2612.32292v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "9cf0266260872c22b6267bde",
-      "context_id": "b685b1f093a4c526bbeaf00a",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::FORWARD",
-      "direction_title": "Formal proof / SAT / verification / counterexample [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "verification"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 1.5,
-      "source": "zenodo",
-      "source_context_sha256": "bd7aef42bc4be7be443d82249f9705fc953203627a1fe371e908b47fae75cd3e",
-      "source_published": "2026-12-22",
-      "source_updated": "",
-      "summary": "For the finite--cofinite ortholattice FC(V) of an ordered-field space we compare classical Hilbert, orthomodular-space and abstract σ-complete targets. In the abstract case over a countable ordered field with stable 1, a line-nonzero orthogonal representation forces one real field embedding positive on the stable squared norms and the squared norms of any one fixed finite-dimensional subspace. With only finitely many exceptional directions this gives an equivalence between abstract embeddability and one globally positive real specialization. The Sixth Addendum's V_D consequently has no such embedding, without a doubling hypothesis. A related obstruction applies to actual squared norms anywhere in V plus stable-mean remainders: a countable witness span can be relocated away from a stable bank while retaining a prescribed finite part. We also retain the narrower geometric criteria, the direct original multi-mark obstruction, and a countable example with a complete nonclassical target but no real or complex Hilbert target. The arbitrary same-representation doubling problem and abstract positivity without the stated finite control remain open. Verification scope: see the manuscript for the stated separately checked Lean declarations and the results not covered by formal verification.",
-      "tags": [
-        "orthomodular lattices",
-        "orthomodular embeddability",
-        "Hilbert lattices"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "FC(V) embeddability and real specializations",
-      "url": "https://zenodo.org/records/25534594"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "9b53361e4d6de8c1d36b110a",
-      "context_id": "a8303ed9af8200e2dccde36c",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::FORWARD",
-      "direction_title": "Formal proof / SAT / verification / counterexample [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "verification"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 1.5,
-      "source": "arxiv",
-      "source_context_sha256": "1dac0546eb0cfdb50a840d084733c8902a9c6a22dfdb9308de0bffc552acba43",
-      "source_published": "2026-12-21T12:50:48Z",
-      "source_updated": "2026-12-21T12:50:48Z",
-      "summary": "Advanced persistent threats (APTs) pose increasing risks to information infrastructure. APT investigation systems typically follow an attack-detection-to-reconstruction pipeline. However, most of them remain sensitive to detection errors, struggle to connect temporally scattered evidence, and offer limited control over investigation under unknown attack boundaries. In this context, we present CA3, a framework for progressive APT investigation. A Collector constructs complexity-controlled provenance graphs (PGs), and a Detector supplies provisional anomaly labels and contextual evidence. CA3 organizes topology-derived communities into a forensic memory graph, preserving witnessed cross-window relations and references to archived traces. Through delayed labeling and hierarchical reasoning, a Lead agent refines the global attack backbone while an Assistant performs bounded local verification. An evidence-gated Controller validates proposed updates and governs backward expansion and stopping, reusing investigation state as earlier windows are activated. Evaluation on four DARPA E3 and E5 datasets demonstrates the benefits of investigation-time label refinement. CA3 achieves the highest node- and edge-level Jaccard scores compared to baselines and, in a conditional scope-control evaluation initialized from fixed campaign-associated seeds, accurate-stop rates of 70\\%--87\\% under blind historical access. The overhead analysis on E3-CADETS further shows that incremental FMG updates reduce cumulative processing and investigation time by 57.8\\% compared with rebuilding the FMG at each checkpoint. These results support CA3 as a promising framework for progressive APT investigation.",
-      "tags": [
-        "cs.CR"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "CA3: Progressive APT Investigation Using a Forensic Memory Graph",
-      "url": "https://arxiv.org/abs/2612.34696v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "44b201c378e77c59f350c5ac",
-      "context_id": "34fe616e1698c41868daac00",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "counterexample",
-        "failure",
-        "verification"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.375,
-      "source": "arxiv",
-      "source_context_sha256": "5905ca7cec9dfee07a30a7a4c6fed0115d54a0cbf7778ac1d495cb76c5e9440d",
-      "source_published": "2026-12-21T03:16:27Z",
-      "source_updated": "2026-12-21T03:16:27Z",
-      "summary": "Agentic harnesses can be modeled as interacting extended state machines that assemble context, maintain persistent memory, and coordinate tools and concurrent tasks. Coupled through events and shared state, these components determine what a model observes and which actions take effect. Checking their correctness contracts requires reasoning about subtle edge cases that can elude unit tests. We present KiroLean, a workflow in which coding agents construct executable Lean models, attempt proofs, and connect model results to implementations through differential testing and counterexample replay. Applied to open-source KiroCrew, the workflow exposes correctness failures in context management, concurrent execution, and tool-use enforcement. Proofs establish scoped guarantees for ownership, tool permissions, persistence, and cancellation, while counterexamples flag potential implementation bugs. The analysis resulted in merged harness fixes, demonstrating a practical path from formal Lean contracts to harness repair in production. Our work suggests that model proofs and reproduced counterexamples can provide checkable evidence about harness properties and guide verification-driven harness improvement.",
-      "tags": [
-        "cs.AI",
-        "cs.SE"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses",
-      "url": "https://arxiv.org/abs/2612.33911v1"
-    },
     {
       "base_direction_id": "formal_proof_verification",
       "candidate_id": "b1411292765bf33dcaf30bc2",
@@ -607,149 +142,6 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "ca549ae525b840ed83f7b7fa",
-      "context_id": "7949fa37dc00dd67f7a8e982",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure",
-        "verification"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.7917,
-      "source": "arxiv",
-      "source_context_sha256": "f5ef859481564c53297dc6f0fee64826cc515125ee73d164d90d2bbbf589a3c3",
-      "source_published": "2026-12-19T15:32:36Z",
-      "source_updated": "2026-12-19T15:32:36Z",
-      "summary": "Bad outcomes do not always mean bad actions. Policy-gradient methods update policies using advantage estimates and TD errors, while failure-memory approaches often retain experiences based on observed failures or their severity. When exogenous randomness dominates the effects of individual actions, these signals can mistake bad luck for poor decisions, while later policy updates can erase useful lessons from rare but consequential events. We propose PAIN-PPO, a two-channel framework built on Proximal Policy Optimization (PPO). The Advantage channel learns from current rollouts, while the Pain channel retains only corrections verified through counterfactual replay, without modifying rewards or advantage estimates. For a candidate failure, we intervene on the executed action and replay the episode in closed loop under the same recorded conditions. A correction enters memory only if the alternative action improves the outcome. Its influence grows when the same corrective direction recurs across distinct realizations. Each stored lesson defines a local, revisable, one-sided retention constraint whose gradient is combined with the PPO gradient only when needed to resist forgetting. We evaluate PAIN-PPO in both controlled simulations and real-world financial markets. In simulation, PAIN-PPO distinguishes actionable policy errors from adverse outcomes driven by exogenous randomness, and its gains largely disappear when counterfactual verification is removed, while selective admission further filters corrections that do not recur consistently. On held-out financial market data, PAIN-PPO demonstrates promising lower-tail risk performance under the prescribed mean-cost budget. Together, these results show that counterfactually verified memory can improve tail-sensitive policy learning by retaining rare but actionable corrections without conflating unfavorable outcomes with poor decisions.",
-      "tags": [
-        "stat.ML",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Bad outcomes need not mean bad actions: Counterfactually verified pain memory for policy optimization",
-      "url": "https://arxiv.org/abs/2612.32292v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "f1719d6b55396839046e28d4",
-      "context_id": "4f21e22d3945091f083c8e31",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure",
-        "failure mode"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.7917,
-      "source": "arxiv",
-      "source_context_sha256": "f257ee15f253adbe1433cc3b750bf7737c146fd5ed5ce3f9492758f371065fac",
-      "source_published": "2026-12-19T01:57:36Z",
-      "source_updated": "2026-12-19T01:57:36Z",
-      "summary": "Large language model (LLM) agents can now write GPU kernels that beat vendor libraries on isolated benchmarks, but a kernel that is faster in its harness is not necessarily faster inside a serving engine. While building this system, we saw kernels that were 1.10 times faster in the harness cut end-to-end throughput by 55%, because one instruction form made the driver reserve 3 GiB of memory that would otherwise have held the KV cache. We present Assay, a system that raises the offline generation throughput of a model served by vLLM on one GPU and is designed to run unsupervised for weeks. Assay follows one rule: agents propose, code disposes. LLM agents choose what to try and produce candidates, kernels through an agentic evolutionary search and engine changes through a sandboxed optimizer agent, while deterministic code makes every measurement and every acceptance decision. Assay translates an end-to-end target into a time-weighted kernel speedup objective and validates candidates in a cheapest-first pipeline whose gates each answer an observed failure mode, from lost compiler fusion and hidden memory reservations to numerical drift and speedups produced by the candidate's own code. A sequential paired A/B test with a bar of 0.25% accepts small gains, and a crash-safe, quota-aware loop ranks work by expected gain per hour. Users can change the objectives and state new requirements while the loop runs, and roll back any accepted item. In a campaign that is still running, on Qwen3.5-4B served by vLLM on one RTX 5090, throughput reached 16,366 tokens/s, 1.92 times the original configuration, with text loss up by 0.002 nats per token and MMLU and GSM8K accuracy within 0.25 points of the original. Most of the gain came from two changes the user entered through the same gates; in its first 7.9 hours, the loop itself added a confirmed 13.3%.",
-      "tags": [
-        "cs.AI",
-        "cs.AR"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput",
-      "url": "https://arxiv.org/abs/2612.31832v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "e5d8c4b305486d361c767e4d",
-      "context_id": "3f86f0c3011d7aae4a5a6669",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure",
-        "limitation"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.7083,
-      "source": "arxiv",
-      "source_context_sha256": "9dd1f91101d1010be0bbb0bb3da2600a3ac75758bba28c20ceded74a1e4b4ac2",
-      "source_published": "2026-12-21T04:33:39Z",
-      "source_updated": "2026-12-21T04:33:39Z",
-      "summary": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversible software environments, embodied harnesses mediate interaction with the physical world under continuous dynamics, partial observability, embodiment heterogeneity, and irreversible risks. Yet the runtime mechanisms that support embodied agents remain fragmented across robotic pipelines and implementation appendices, without a unified architectural perspective. This work establishes the embodied agent harness as a first-class architectural research object and develops a closed-loop analytical framework linking deliberative reasoning with low-level control. Building on this framework, we decompose the design space around three fundamental gaps: the grounding, continuity, and experience gaps. We examine how harnesses bind model intent to action--perception contracts across sim--real backends, sustain stateful multi-timescale execution with failure recovery, and turn episodic memory into runtime adaptation and continual data flywheels. We further synthesize multidimensional evaluation metrics and examine existing benchmark coverage, identifying persistent limitations in disentangling model and harness contributions to closed-loop performance. Even as foundation models advance, moving generalist robots from resettable laboratory trials to dependable long-term deployment remains a system-level challenge that depends on model--harness co-evolution with verifiable safety and evidence-grounded adaptation.",
-      "tags": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
-      "url": "https://arxiv.org/abs/2612.33998v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "980bcf516b1e74ccaff0fad8",
-      "context_id": "fcd6afbaa3c66aec5c819b03",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure",
-        "rup"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.4167,
-      "source": "arxiv",
-      "source_context_sha256": "6b3fe97e0290a62e5449d70b3a2840e17b5e2c088ce0d641d1a5d9cdb734861c",
-      "source_published": "2026-12-21T17:21:02Z",
-      "source_updated": "2026-12-21T17:21:02Z",
-      "summary": "Interactive video world models generate long 3D scenes chunk by chunk from camera or keyboard inputs. However, when the camera turns away and returns, frozen models often forget the scene or snap abruptly between incompatible views. Frame-level diagnosis traces this failure to two coupled causes. Across 5B-14B models, symmetric return turns overshoot by 1.39x to 4.9x, while stale recent keys and high-frequency temporal phase decay crowd out older frames inside attention. Existing pose-indexed memory systems assume accurate camera execution, so forcing recall over camera drift leaks weight into self-attention and triggers single-frame pop-ins at causal-VAE chunk boundaries. We present LoopSync, a training-free, zero-extra-model method that calibrates return motion online from clean VAE latents, rotates high-frequency temporal phase, transfers stale weight without disturbing self-attention, blends newly uncovered edges, and executes via 3-block FlashAttention (Turbo-LSE, saving 9.42 GiB VRAM at 14B). On our primary testbeds, LoopSync raises 5B LOCI WBench-Long revisit success from 49.4% to 58.5% with zero pair-pass losses (47/50 wins on MIND-50). On 14B WorldKV (n=12), it cuts closure drift 5.4x while improving chunk-entry smoothness below unmodified inference (10/12 passing strict continuity checks). Cross-model migrations to Matrix-Game, Orbia, and SANA-WM confirm this two-loop boundary (open-loop injection hurts drifted 5B Matrix-Game-3.0) and isolate mid-return stalls, unmasked seam jumps, and 3D-parallax hard-cuts under active repair.",
-      "tags": [
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "LoopSync: Kinematics-Aligned Retrieval and Zero-Leakage KV Attention for Persistent Video World Models",
-      "url": "https://arxiv.org/abs/2612.35269v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
       "candidate_id": "a8107d98afece6fe6cdc5cf7",
       "context_id": "8740b021029dd26cb6271997",
       "delivery_preview_only": true,
@@ -854,8 +246,8 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "430e4b9d3cf4c2f3752f04c9",
-      "context_id": "fe5b6aefec7a7817608e8299",
+      "candidate_id": "0067c5d74585658bee696ca2",
+      "context_id": "f7cc047b1c8bd8e063f3b89f",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
@@ -875,16 +267,257 @@
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 4.2917,
       "source": "arxiv",
-      "source_context_sha256": "ae6c63c9a8d2929673c71c199a5831ade5d2e3c3db37ceece20d2a4a9d2b7395",
-      "source_published": "2026-12-21T03:33:22Z",
-      "source_updated": "2026-12-21T03:33:22Z",
-      "summary": "Large language models (LLMs) hold promise for making legal consultation more accessible. In realistic legal consultation, however, user queries are often initially underspecified and incomplete, so legal experts must ask clarification questions over multiple turns to elicit missing legal facts. Since different answers can lead to substantially different legal reasoning and advice, existing benchmarks, which typically evaluate a single fixed scenario per case and report average-case metrics, obscure failures on consequential factual branches. Meanwhile, cloud-based LLMs achieve strong performance but incur high costs and privacy risks, whereas smaller local models are more affordable yet typically lack sufficient legal-reasoning capabilities. To address these gaps, we introduce LawBranch, a branch-aware Chinese civil-law benchmark comprising 1,500 human-verified cases and 5,399 factual branches. Further analysis reveals that both clarification and advice quality degrade consistently in multi-turn dialogue, while worst-branch reliability is at least 40% lower than the corresponding average-branch metric. We therefore propose Clarification-First Edge-Cloud Collaboration (CFCol), where a cloud agent handles clarification planning and legal advice generation, while an on-device agent and a memory manager are responsible for de-identification and dialogue coordination. Across diverse cloud and edge LLM instantiations, CFCol improves both clarification and advice performance, reduces cloud cost by at least 25%, and offers privacy advantages over cloud-only deployment.",
+      "source_context_sha256": "a9150fa0da718541d75c10dabd969429a77e4b770877e5e58763364644d2cffc",
+      "source_published": "2026-12-21T18:41:35Z",
+      "source_updated": "2026-12-21T18:41:35Z",
+      "summary": "Planning with a learned world model has become a common way for robots to act: the planner imagines the outcomes of many candidate plans and executes the one with the best imagined score, called the leader. However, imagination is imperfect, and near contact a small imagination error can make the leader fail when executed. A slower but more accurate checker, such as a simulator, a digital twin or a larger world model, can expose such failures, yet its cost allows only a few checks per decision. The planner must therefore decide which candidates to check before knowing which of them can improve on the leader. Existing allocation rules check the candidates that the world model ranks highest, re-imagine them, or rerank them using the world model's own outputs. All of these share the world model's error, and a check can change the decision only where the checked candidate errs differently from the leader. To address this gap, we introduce YODO (You Only Dream Once), a training-free check-allocation algorithm that imagines every candidate once, checks the leader, and gives the remaining checks to candidates from other sources, such as scripts, policies or other planners, whose proposals are produced without the world model's ranking. When these sources compete for checks, YODO orders them by how weakly their errors correlate with the leader's on a few development episodes. Even a script that holds the arm still, which never succeeds on its own, becomes useful: at the steps where holding still beats the leader, the planner executes it instead. Across ten settings and five world models, YODO outperforms random checking, published check-allocation rules and a learned reranker at equal checks, raising average success by 22.7 points over planning without checks. On recorded real-world navigation, its routes also stay closer to the driven routes than those of the official planner.",
       "tags": [
         "cs.AI"
       ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "LawBranch: Branch-Aware Evaluation of Multi-Turn Legal Consultation",
-      "url": "https://arxiv.org/abs/2612.33931v1"
+      "title": "You Only Dream Once: Checking Where Imagination Errors Differ in World-Model Planning",
+      "url": "https://arxiv.org/abs/2612.35444v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "e854c312a480fec5f8216dc6",
+      "context_id": "d83d72abb5fc168fb762d13d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2917,
+      "source": "zenodo",
+      "source_context_sha256": "0eac4c0a500b393022136139b24e5584dcb8c62b63be4d8bbb462413717f8f41",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "We construct a lattice term on six variables with 80 literal occurrences for which the final node of Sun's Hilbert-lattice Gram test starts in a rational space of dimension 21 but has an initial positive semidefinite support of dimension nine with no rational basis. All proper nodes retain rational coordinates. The construction encodes the 25-event product of two pentagon exclusivity graphs as an actual term, using five disjoint clique contexts. Symmetrization forces an irrational entry in the normalized Gram matrix, and a rational certificate for the four-context prefix locates the failure at the first support computation of the final node. Reproducibility: the companion code checks the literal encoding, tensor Gram, Fourier bounds, and rational proper-prefix matrix by exact symbolic arithmetic. The full proof is not formally verified.",
+      "tags": [
+        "Hilbert lattices",
+        "orthomodular lattices",
+        "positive semidefinite support",
+        "orthogonality graphs",
+        "contextuality",
+        "rationality"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "An Irrational Positive Semidefinite Support in the Hilbert-Lattice Term Test",
+      "url": "https://zenodo.org/records/25534225"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "429ec928e6f0868e8c246e9d",
+      "context_id": "951c254039f6a2352d4b10ac",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2917,
+      "source": "zenodo",
+      "source_context_sha256": "b5ab1ecb012776ad0527586977ecfa9070939d7ea58981e4d59c7f40bf694f9b",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "One row for each of 2,833 U.S. hospitals with Medicare's Excess Readmission Ratio from the Hospital Readmissions Reduction Program (HRRP), fiscal year 2026. The ratios cover discharges from 1 July 2021 to 30 June 2024 and are shown as CMS published them. Each row has the CMS facility ID, name, city, state, ZIP code, hospital type, ownership, CMS overall star rating, the readmission ratio overall and for six conditions (heart attack, heart failure, pneumonia, COPD, bypass surgery, hip or knee replacement), and three figures for the hospital's county (median household income, percent uninsured, percent rural). A ratio of 1.00 means readmissions are as expected for hospitals treating similar patients. Below 1.00 is fewer readmissions; above 1.00 is more. The overall ratio is the simple average of the conditions a hospital reports. The column overall_band is \"Better than expected\" below 0.97, \"Worse than expected\" above 1.03, and \"About average\" in between. Limits: the overall ratio averages different sets of conditions for different hospitals, so compare hospitals on a single condition where possible. County figures are a rough guide to where a hospital's patients live. Nursing designations and model scores are not included. This is general information, not medical advice. Sources: CMS Hospital Readmissions Reduction Program and CMS Hospital General Information (CMS Provider Data Catalog); County Health Rankings 2025. The methods note and data dictionary are in the attached PDF. The table is the data behind SafeStay Hospital Check, a free public website: http://rajatgoel.me/readmission-risk-site/",
+      "tags": [
+        "hospital readmissions",
+        "Medicare",
+        "hospital quality",
+        "Hospital Readmissions Reduction Program"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "SafeStay hospital table: 30-day readmission ratios for 2,833 U.S. hospitals (CMS HRRP fiscal year 2026)",
+      "url": "https://zenodo.org/records/25546614"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "fd66a534c6ef8d7d0612ac51",
+      "context_id": "825fade4820caeca8e76dd72",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2917,
+      "source": "zenodo",
+      "source_context_sha256": "3072a4beb6d77205fb89391f05f317b203112e75b369d2726dbbf109e778866b",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "Turán asked whether a single strip |Im z| ≤ c contains a zero of every polynomial 1 + 2z + aH n (z) + bH m (z), where H j is the jth Hermite polynomial (normalized so that H 1 (z) = 2z), 2 ≤ n &lt; m, and a, b are arbitrary complex numbers. The question appeared in Hayman's 1967 collection of research problems. For trinomials (b = 0), Makai and Turán proved that such a strip exists, and Schmeisser found its least half-width, 0.52891952…, in 1971. For the full family we prove that such a strip exists and find its least half-width, 0.903669747226… = (√3/2) cosh(log(1 + √2)/3). Only two of these polynomials have no zero in the open strip of this half-width: a cubic with a triple zero, and the cubic obtained by conjugating its coefficients a and b. For every pair (n, m) other than (2, 3), each such polynomial has a zero in the open strip |Im z| &lt; 9/10. A compactness argument, without computation, shows that some disk |z| &lt; R, and so a strip, contains a zero of every such polynomial; this alone answers Turán's question, but it gives no value of R. The proof of the exact constant combines analytic bounds with exact arithmetic certificates for finitely many cases; the analytic bounds are proved in the paper, and the certificates and the programs that check them are given in a supplement. Lean 4 source: https://github.com/david44hello/paper_turan-1967-hermite-strip/tree/v5.41/lean (checked with lake comparator using nanoda 0.4.32; Palomar entry PALOMAR-2026-11-28-000091 v1 at https://palomar-registry.org/entry?id=PALOMAR-2026-11-28-000091&amp;version=1 registers 3 selected statements, for Theorem 1, on tag https://github.com/david44hello/paper_turan-1967-hermite-strip/tree/v5.41/lean ). 322 of 342 checked statements are proved unconditionally (including the two extremal cubics, the failure of every smaller half-width, Proposition 3, and single proof steps stated from facts that are proved in the same Lean files), and 20 (including the closed strip and the list of extremal polynomials in Theorem 1, Proposition 2, and Lemmas 8 and 10) are proved from computer certificates (four for Theorem 1 and Proposition 2, the trinomial one for Lemmas 8 and 10), stated for every point of the boxes (circle certificates: as linear inequalities without a solution, transfer certificates: as a consequence of the checked inequalities) that the programs in the supplement check in exact arithmetic, and passed as theorem inputs (not formalized in Lean, and not custom Lean axioms). This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
+      "tags": [
+        "zeros of polynomials",
+        "Hermite polynomials",
+        "Hermite expansions",
+        "Turán's problem",
+        "computer-assisted proof"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Turán's Hermite strip problem (1967) is resolved: the sharp half-width is 0.90366…",
+      "url": "https://zenodo.org/records/25534038"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "8315a6c7081caf997716d3e0",
+      "context_id": "08496c8a80d919c517b2e448",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2917,
+      "source": "zenodo",
+      "source_context_sha256": "a85adde66a7a85e0dd9ef73c6390e59be894ece3178341881a571c6ffa4cf8ff",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "This package reproduces the computed results of N. Hendijani and R. Gholami, \"Interior Terminals in A-&Phi; Formulations: Failure Mechanisms, Current Feeds and EMF Voltages,\" IEEE Journal on Multiscale and Multiphysics Computational Techniques (revised manuscript JMMCT-2026-10-0137). It contains the A-&Phi; finite-element solver as Windows executables, the input file of every run, the meshes the results were computed on, and the reference log of each run, in 25 case folders. Each folder has a run.bat that runs its rows; cases\\compare.bat prints the results beside the reference. The FastHenry2 inputs and outputs of the decoupling-capacitor comparison are included. The source code is not included. Requirements: Windows 10 or 11, 64-bit. Memory and run time for each case are in README.txt and README.pdf. Terms of use are in LICENSE.txt: the executables may be run free of charge for non-commercial research, teaching and peer review; the case files are licensed under CC BY 4.0; the third-party components (MUMPS, METIS, GKlib, Intel libraries) keep their own licences, in licenses\\.",
+      "tags": [
+        "interior terminal",
+        "A-Φ formulation",
+        "finite element method",
+        "eddy currents",
+        "lumped port",
+        "reproducibility",
+        "EMF voltage",
+        "partial inductance"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Reproduction package for \"Interior Terminals in A-Φ Formulations: Failure Mechanisms, Current Feeds and EMF Voltages\"",
+      "url": "https://zenodo.org/records/25540436"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "2e2f95c7208f7510d6001e8e",
+      "context_id": "05a0c643408866eca28962db",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2917,
+      "source": "zenodo",
+      "source_context_sha256": "031e5db241fe1f8b8af07a872d3736ebf1ac6ed649dc2e7b648ad22243cbcfb2",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "AI systems change through self-improvement, updates or new tasks; each version must be checked first. The number of labels this takes does not follow the number of versions; it follows how much they do that no earlier version did. We prove how many labels are enough so that, with probability 1 &minus; &delta; over the whole run, no version that fails at rate r or more is released, and that, when every output is rare, no rule can do with fewer, up to about ln(1/&delta;) per version. When a prompt from a fixed mix and a yes-or-no decision decide failure, 60 labels on average cover any number of rerunnable versions at r = 10% and &delta; = 5%. Versions that sometimes fail cost more. Once all failures together can reach r, labels must grow with the number of versions if the system sees them, but only with its logarithm if it learns only of releases. Some failures never show in an audit: those that appear only outside tests, and those that every checker misses. If these stay below r, a stricter audit is safe, and we give its price; once they can reach r and no output has positive probability, no number of labels is enough.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "How Many Labels to Check Each New Version of an AI? Novelty, Not the Number of Versions",
+      "url": "https://zenodo.org/records/25531941"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "7c05d00a7a9501c7f57b3104",
+      "context_id": "f22bbcc67bc5081837722fad",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "calibration",
+        "control",
+        "verification"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 15.9583,
+      "source": "zenodo",
+      "source_context_sha256": "d2626b3d598456cc5420bdd75e9e36c25dbde9258ee21106bcbfd48c0d68d89d",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "Scientists increasingly pair large language models with interpreters, numerical solvers, statistical and learned forecasters, neural operators, world models, and robotic controllers to answer quantitative questions. These hybrid systems can fail at three distinct points: when a linguistic request is specified as a formal task, when an engine executes the computation, and when the output is verified before it becomes a scientific result. This record is the open companion resource of the review Reliable Quantitative Reasoning with Large Language Models and Scientific Machine Learning by Mohammadreza Narimani and Parastoo Farajpoor (University of California, Davis). It provides the verified evidence base, data, code, and framework resources behind the review so that others can reuse, extend, and audit them. Contents Bibliography (256 works) in BibTeX, CSL-JSON, and CSV, organized into a literature map of thirteen themes: physics-informed learning and neural operators (34); time-series forecasting and foundation models (32); mathematical and numerical reasoning (28); tool use, code execution, and scientific agents (25); world models, robotics, and embodied control (24); evaluation design and benchmarking (21); model scale, adaptation, and alignment (17); reviews, surveys, and terminology (16); search, self-verification, and test-time reasoning (16); retrieval, long context, and multimodal evidence (16); predictive uncertainty and calibration (13); scientific discovery and autonomous laboratories (11); and Earth system and geospatial foundation models (3). Evidence workbook and CSV tables : claim-level evidence for every work (review topic, pages or sections, extracted passage, interpretation, limitations) and a structured extraction (objective, methodology, architecture, training data, findings, numerical results, strengths, limitations, relevance). Publication-version audit : 31 original publications, 123 preprints replaced by confirmed published editions, and 102 retained preprints, with arXiv, Crossref, and Google Scholar verification records. Verification framework : a typed task-record JSON Schema (draft 2020-12) that links the original request, executable specification, engine, independent acceptance checks, matched baselines, and a release, revise, or abstain decision; a Python validator; worked examples for forecasting, PDE simulation, and interpreter-based arithmetic; and a reporting checklist. Google Trends data (retrieved December 2, 2026): 36 raw exports (31 weekly timelines, 1 regional comparison, and 4 related-query tables) for worldwide and United States Web Search, November 2022 to December 2026, with SHA-256 manifests, anchor diagnostics, and processed tables. Censored values (&lt;1) are preserved. OpenAlex data (retrieved December 2, 2026): annual counts of title-and-abstract phrase matches, 2019 to 2026, and discovery queries, each with a request record of filters, parameters, and timestamps. Figures 1 to 8 in high resolution and Python code that regenerates the three data figures. Reproducibility The analysis scripts regenerate every processed Google Trends table byte-for-byte from the raw exports, and the plotting script regenerates Figures 1 to 3 from the archived tables. Requirements are listed in requirements.txt (Python 3.10 or later). Files Reliable-Quantitative-Reasoning-LLM-SciML-v1.0.1.zip : complete repository snapshot (version 1.0.1). Evidence_Workbook.xlsx : the evidence base as a single Excel workbook. references.bib : the 256-work bibliography for direct import. Licensing Data, documentation, and figures: CC BY 4.0. Code: MIT License. Google Trends values are provided by Google LLC; OpenAlex data are released under CC0. No full texts of cited works are redistributed. Contact: Mohammadreza Narimani, mnarimani@ucdavis.edu",
+      "tags": [
+        "large language models",
+        "scientific machine learning",
+        "quantitative reasoning",
+        "AI for science",
+        "model verification",
+        "uncertainty quantification",
+        "foundation models",
+        "neural operators",
+        "physics-informed neural networks",
+        "time-series forecasting",
+        "world models",
+        "scientific agents",
+        "literature review",
+        "bibliometrics",
+        "Google Trends",
+        "OpenAlex",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Reliable Quantitative Reasoning with Large Language Models and Scientific Machine Learning: Literature Map, Evidence Workbook, Verification Framework, and Bibliometric Data",
+      "url": "https://zenodo.org/records/25546391"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -932,6 +565,42 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "FaceValue: degradation battery, analysis code and derived measurements for a video engagement pipeline audit",
       "url": "https://zenodo.org/records/25518774"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "649a7bf1cfc57fadcf7efb43",
+      "context_id": "6f42cd16d7fa8525e530b19d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0,
+      "source": "zenodo",
+      "source_context_sha256": "6d7dd456aea6494d26e7b38a8442138b88df2ef6dc495a7804e511b05877c1a1",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "Data, annotations, models and code for the paper \"A Lightweight and Scalable Approach for Multi-Attribute Human Image Classification\". The record contains three de-duplicated single-attribute image collections (hairstyle: curly, straight, wavy, 1,170 images; facial expression: neutral, smile, 5,550 images; clothing style: casual, formal, 2,789 images) built from public Kaggle collections, Pexels, the FANE dataset, and photographs contributed by consenting volunteers, after removing near-duplicates (dHash, Hamming distance &le; 10 bits). It also provides the exact stratified test set and 5 cross-validation folds (seed 42); a jointly annotated test set of 418 clothing photographs labelled for hairstyle and facial expression by two independent annotators (Cohen's &kappa; = 0.76 and 0.77), with head pose, occlusion and perceived gender, age group and skin tone (Monk scale) tags for all test images; per-image test predictions of six lightweight backbones (MobileNetV2, EfficientNet-B0, MobileNetV3-Large, GhostNet, ShuffleNetV2, MobileViT-XS), a multi-task baseline and cross-source models; per-fold metrics; the MobileNetV2 and multi-task fold models; and the training, analysis and annotation code. See README.md for the structure of every file. Perceived demographic tags are annotator impressions provided only for aggregate fairness analysis. The data must not be used to identify people. Version 2 adds manual person, face and hair boxes for the joint test set, a training-label agreement study, identity-disjoint splits, face crops for the expression model, a resolution-matched control experiment, new predictions, results and models, phone and desktop benchmark logs, and the corresponding code. The original image archives and models_mobilenetv2.zip are unchanged from version 1. Version 3 removes 107 formal clothing images (69 from other stock-photo websites, 38 from the DeepFashion dataset) that may not be redistributed. They are listed by file name in annotations_splits_and_lists.zip. All other files are unchanged from version 2. Please use this version.",
+      "tags": [
+        "human attribute classification; hairstyle recognition; facial expression recognition; clothing style"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Hairstyle, Facial Expression and Clothing Dataset for Multi-Attribute Human Image Classification (de-duplicated images, joint annotations, predictions and models)",
+      "url": "https://zenodo.org/records/25530743"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -1038,6 +707,67 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "Artificial Intelligence 2026: State of the Art, Trends, and Strategic Perspectives",
       "url": "https://zenodo.org/records/25527479"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "d3c580134d4329f88b7808ee",
+      "context_id": "db60ce9b69aa4d806fd5f15e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "sat"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.7917,
+      "source": "zenodo",
+      "source_context_sha256": "df9cad7d64d7227cab207439ac7555dc4fa98004e8c4654a22d1604c7b3f2803",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "On October 30, 2025, an Airbus A320 operating JetBlue Flight 1230 experienced an uncommanded downward movement of its nose during a flight to New Jersey. On November 28, the European Union Aviation Safety Agency and the United States Federal Aviation Administration issued emergency directives concerning a particular version of the computer responsible for controlling the aircraft's elevators and ailerons. The American directive covered a family of aircraft comprising 2,007 registered in the United States. Approximately 550 possessed the affected computer in a configuration that might require corrective action. The approved remedy involved replacing software standard L104 with the earlier L103+. The A320's accumulated operating history remained a substantial body of evidence concerning its safety. Part of that history had been earned under a different configuration from the one requiring immediate attention. The Currency of Evidence: Artificial Intelligence and the Lifespan of a Test Result examines the conditions under which a previously established result retains sufficient authority to inform a present decision. Its governing proposition is that the useful life of evidence depends upon the continuing presence of the conditions necessary to support the inference drawn from it. A result obtained decades earlier may remain applicable where those conditions have endured. A result obtained yesterday may have lost its practical authority following a single alteration to the system, its surroundings, the population it encounters or the information available to those responsible for evaluating it. The historical accuracy of a finding and its continuing relevance are separate achievements. The paper examines four circumstances under which the relationship between a test result and its present application can change. The first concerns an alteration to the object originally examined. The second concerns an alteration to an adjoining system upon which its performance depends. The third concerns a change in the characteristics of the material the system is expected to recognize. The fourth concerns the continued circulation of an estimate after subsequent evidence has overtaken it. Artificial intelligence makes each circumstance particularly consequential because the systems being evaluated, the arrangements supporting their operation and the conditions under which their results are applied can change considerably within the ordinary interval between evaluations. The aviation directives illustrate the importance of establishing which configuration earned an accumulated record of performance. Aircraft belonging to the same family, carrying the same commercial designation and operating on comparable routes required different treatment according to the computer installed and the configuration in which it operated. Aircraft requiring corrective action could undertake a limited number of flights without passengers to reach an appropriate maintenance facility. Others could continue carrying passengers. The distinction depended upon the identification of particular components within a product whose familiar name had remained unchanged. Airbus identified the computer as a possible contributing factor in the October incident. The emergency directives addressed the associated risk without establishing a final determination of the incident's cause. The case supplies a corresponding question for artificial intelligence systems distributed under continuing product names. An evaluation may establish the performance of an identifiable model operating with particular instructions, supporting software and access to external resources. Subsequent modifications may improve its general capabilities while altering the particular behavior upon which an earlier assessment depended. The accumulated reputation of a product can consequently extend across versions whose relevant characteristics differ. Establishing that the current arrangement deserves the benefi",
+      "tags": [
+        "Artificial Intelligence",
+        "Evidence Currency",
+        "Temporal Validity",
+        "Evidence-Based Decision Making",
+        "AI Evaluation",
+        "Model Validation",
+        "Performance Monitoring",
+        "Benchmark Obsolescence",
+        "Benchmark Saturation",
+        "Distribution Shift",
+        "Data Drift",
+        "Model Drift",
+        "Software Updates",
+        "Version Control",
+        "Post-Deployment Monitoring",
+        "Continuous Evaluation",
+        "Clinical AI",
+        "Deepfake Detection",
+        "Synthetic Media",
+        "Cybersecurity",
+        "AI Capability Evaluation",
+        "Epistemic Responsibility",
+        "Institutional Accountability",
+        "AI Governance",
+        "Matrix of Relations",
+        "On Human Modeling"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "The Currency of Evidence: Artificial Intelligence and the Lifespan of a Test Result",
+      "url": "https://zenodo.org/records/25546606"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -1156,188 +886,6 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "Analysis code for: Drug-target effects on the female reproductive axis are largely orthogonal to adult disease effects",
       "url": "https://zenodo.org/records/25517962"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "bb1f8878112d6186260b4db9",
-      "context_id": "f13305a80bdf5adcf9d978ac",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.7083,
-      "source": "arxiv",
-      "source_context_sha256": "a6e54db2fad31035d5554fa5c8e63377d793127c3b83681f36ccb8f66c71ed96",
-      "source_published": "2026-12-21T16:57:39Z",
-      "source_updated": "2026-12-21T16:57:39Z",
-      "summary": "Optimizing long-term user engagement poses a fundamental credit assignment problem in generative recommendation. Generative recommenders make decisions one token at a time, yet the effects of these decisions unfold over an entire session. Assigning the same credit to every token can therefore reinforce poor decisions on a successful page and penalize useful decisions on a page that performs poorly overall. To this end, we propose Session-to-Token Policy Optimization (S2T-PO), a post-training framework that connects session-level feedback to individual token decisions. Specifically, S2T-PO traces how each token in an item's semantic identifier (SID) contributes to the estimated long-term value of a page. This pathwise credit assignment allows the model to reinforce useful decisions even on less preferred pages while preserving the overall advantage of each page. Compared with the strongest baseline in each setting, S2T-PO improves Total Reward by 2.38%-3.94% on three KuaiSim benchmarks and Exit Page by 1.69%-3.46% on two Agent4Rec benchmarks. In a seven-day A/B test at Kuaishou, Advertiser Value rose by 2.56% for ads in mini-games and 9.36% for ads in the novel reader. Since September 2026, S2T-PO has been fully deployed across multiple advertising scenarios at Kuaishou, serving over 300 million ad retrieval requests per day on advertising inventory with daily ad spend exceeding RMB 10 million.",
-      "tags": [
-        "cs.IR"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "From Sessions to Tokens: Pathwise Credit Assignment for Long-Term User Engagement in Generative Recommendation",
-      "url": "https://arxiv.org/abs/2612.35210v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "4dda817996f69dc2a49d86ed",
-      "context_id": "c7d26030bfc03cfd02e1f43c",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.7083,
-      "source": "arxiv",
-      "source_context_sha256": "560b7a471d096ac0979add6a5989423a7818fbad875684e96b6e9b8d25f4826b",
-      "source_published": "2026-12-21T17:24:31Z",
-      "source_updated": "2026-12-21T17:24:31Z",
-      "summary": "Isotropic circular polarization of the gravitational-wave background offers a clean and valuable probe of fundamental physics imprinted by parity violation in the early Universe, as astrophysical populations produce no net Stokes $V$ on average. We consider networks of terrestrial cold-atom interferometers, spanning operating, planned, and proposed facilities, to identify the detector geometries and network configurations sensitive to isotropic Stokes $V$. We compute the sensitivity of terrestrial detector pairs to the isotropic intensity (Stokes $I$) and circular polarization (Stokes $V$) of the background, comparing configurations drawn from AION-100, MAGIS-100, AICE, AION-km, MAGIS-km, ZAIGA, and ELGAR. The Stokes $V$ overlap is proportional to the scalar triple product $(\\hat{u}_a\\times\\hat{u}_b)\\cdotΔ\\hat{\\mathbf{x}}$. Vertical-vertical pairs are blind to isotropic $V$ because their radial baselines and separation vector lie in a common plane. A suitably oriented baseline with a horizontal component breaks this coplanarity and gives the pair the handedness needed to probe isotropic $V$. We account for atom shot noise and seismic gravity-gradient noise (GGN) from Rayleigh waves in our sensitivity forecasts. For the nominal 100 m-scale configurations, AICE-ZAIGA gives the best shot-noise sensitivities to both intensity ($h^2Ω_I\\simeq6\\times10^{-9}$) and circular polarization ($h^2|Ω_V|\\simeq4\\times10^{-7}$). It is the only 100 m-scale pair whose polarization sensitivity falls below the one-e-fold BBN benchmark for a fully chiral background with $ΔN_{\\rm eff}=0.1$. At km scales, AION-km-MAGIS-km reaches the lowest intensity threshold, $h^2Ω_I\\simeq1.6\\times10^{-11}$. ZAIGA paired with either MAGIS-km or AION-km gives the best polarization sensitivity, $h^2|Ω_V|\\simeq7\\times10^{-9}$, nearly two orders of magnitude below the same benchmark.",
-      "tags": [
-        "gr-qc",
-        "astro-ph.CO",
-        "astro-ph.IM",
-        "hep-ph",
-        "physics.atom-ph"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Atom Interferometry: Gravitational-Wave Background and Cosmological Chirality",
-      "url": "https://arxiv.org/abs/2612.35281v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "564a8ce757ca26d9c75bbd01",
-      "context_id": "62eda681dd82cb540a95322c",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.7083,
-      "source": "arxiv",
-      "source_context_sha256": "561a2257a6cfd7045e60b958297d2c24e9d609e4489f6020050bd7083e3c4a6c",
-      "source_published": "2026-12-21T04:38:38Z",
-      "source_updated": "2026-12-21T04:38:38Z",
-      "summary": "Graph-based retrieval-augmented generation (GraphRAG) has advanced multi-hop retrieval by exploiting structured knowledge to discover interconnected evidence. Hypergraph-based RAG further extends this paradigm by modeling higher-order semantic dependencies beyond pairwise graphs. However, existing hypergraph-based RAG methods primarily treat hypergraphs as static structural carriers rather than learnable retrieval spaces, making it difficult to distinguish which entities and hyperedges should participate in retrieval and how they should propagate information. Consequently, irrelevant information is propagated together with useful evidence, resulting in accumulated retrieval noise and weakened multi-hop evidence discovery. To address these challenges, we propose HyperGNN-RAG, a HyperGNN-based retrieval-augmented generation framework that learns hypergraph retrieval via multi-perspective higher-order message passing. HyperGNN-RAG jointly models entities and documents within a unified hypergraph space and employs a HyperGNN as the core retriever. By integrating query semantics, entity semantics, hyperedge semantics, and hypergraph topology into a learnable message passing process, it automatically identifies informative entities and hyperedges while learning higher-order propagation, thereby improving the separability between relevant evidence and retrieval noise. Extensive experiments on multiple multi-hop question answering benchmarks demonstrate that HyperGNN-RAG consistently outperforms state-of-the-art baselines in both retrieval and question answering.",
-      "tags": [
-        "cs.IR",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "HyperGNN-RAG: Learning Hypergraph Retrieval via Higher-Order Message Passing",
-      "url": "https://arxiv.org/abs/2612.34002v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "e5d8c4b305486d361c767e4d",
-      "context_id": "eccf8ff76bc1eb14a6002db4",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "control"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.6667,
-      "source": "arxiv",
-      "source_context_sha256": "541c2100e9e7f7f7712aec06ff6c581fd4a73aa1a2784b75ad526d7a3eccb2d0",
-      "source_published": "2026-12-21T04:33:39Z",
-      "source_updated": "2026-12-21T04:33:39Z",
-      "summary": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversible software environments, embodied harnesses mediate interaction with the physical world under continuous dynamics, partial observability, embodiment heterogeneity, and irreversible risks. Yet the runtime mechanisms that support embodied agents remain fragmented across robotic pipelines and implementation appendices, without a unified architectural perspective. This work establishes the embodied agent harness as a first-class architectural research object and develops a closed-loop analytical framework linking deliberative reasoning with low-level control. Building on this framework, we decompose the design space around three fundamental gaps: the grounding, continuity, and experience gaps. We examine how harnesses bind model intent to action--perception contracts across sim--real backends, sustain stateful multi-timescale execution with failure recovery, and turn episodic memory into runtime adaptation and continual data flywheels. We further synthesize multidimensional evaluation metrics and examine existing benchmark coverage, identifying persistent limitations in disentangling model and harness contributions to closed-loop performance. Even as foundation models advance, moving generalist robots from resettable laboratory trials to dependable long-term deployment remains a system-level challenge that depends on model--harness co-evolution with verifiable safety and evidence-grounded adaptation.",
-      "tags": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
-      "url": "https://arxiv.org/abs/2612.33998v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "70c537d711e0923077edf58e",
-      "context_id": "8877d58d42fb97dc8975e590",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "control"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.6667,
-      "source": "arxiv",
-      "source_context_sha256": "bcf01b0e883f08aaacd2cb48c5565fe7529d06da4b15c16bb577d89e44303d2d",
-      "source_published": "2026-12-21T17:42:47Z",
-      "source_updated": "2026-12-21T17:42:47Z",
-      "summary": "Understanding whether large language models (LLMs) reuse circuit components/mechanisms across tasks is a central question in mechanistic interpretability. However, circuit overlap does not always predict the ability for one task to perform another, known as cross-task faithfulness (CTF), and comparisons across disparate tasks obscure whether this discrepancy reflects differences between task families, between tasks within a family, or variants of the same task. We introduce a novel penguin tracking benchmark spanning two task families, four tasks, and 144 minimum-difference variants to study circuit reuse under controlled task variation. We extend overlap metrics to include importance-weighted and unweighted intersection-over-union (IoU), recall, and Graph Edit Distance (GED). Directed and weighted metrics correlate more with CTF when comparing task variants, while IoU and GED are indistinguishable. Localized comparisons reveal components responsible for cross-task performance that whole-circuit overlap and CTF hide. Task-level differences, such as output format and entity tracking direction, alter early and late-layer overlap, with cross-circuit stitching identifying which layer-specific components causally impact cross-task performance. Together, these findings highlight the value of controlled task variation and localized, importance-aware circuit comparisons for understanding cross-task mechanism reuse.",
-      "tags": [
-        "cs.CL",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task",
-      "url": "https://arxiv.org/abs/2612.35319v1"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -1480,79 +1028,6 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "cb08285c6e50dc6684c9802d",
-      "context_id": "0db25dd4449b51fcca7db963",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "control"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.625,
-      "source": "arxiv",
-      "source_context_sha256": "335b14acc83861587092d0a2bf3c5bbc67fcf27be7c9e1ba2b8e500f5e3c0955",
-      "source_published": "2026-12-21T13:47:39Z",
-      "source_updated": "2026-12-21T13:47:39Z",
-      "summary": "Operators of agentic retrieval-augmented generation (RAG) tutors need to set an average serving-cost target per query, yet reinforcement-learning controllers for agentic RAG take no such target. We introduce ORACLE (Offline RL for Agentic RAG with Cost-aware Lyapunov control in Education), which updates a Lagrangian cost weight from overrun across queries at deployment through a Lyapunov queue. Trained offline with implicit Q-learning on a classroom tutor's logs from roughly 1,500 undergraduates, one checkpoint per seed keeps the five-seed mean held-out cost below five budgets from 500 to 1,300 units. Without the update, a matched weight-conditioned policy with a multiplier calibrated on training queries overruns 600 and 700 by 9% on a later-term, student-disjoint split, and a safety margin chosen on one shift overruns another, while the update holds both budgets. Tighter budgets are overrun where the logs rarely answer early; adding early answers lowers the lowest cost from 398 to 314 units. At 700 ORACLE needs 40% less measured serving time than the strongest cost-blind baseline, with audited completeness 1.3 points lower and 6.7 lower at 450. At 600 and 700 the GPT-4o judge used as its reward scores it 0.18 above a per-budget cost-tuned Search-R1 at lower cost.",
-      "tags": [
-        "cs.AI",
-        "cs.CL",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education",
-      "url": "https://arxiv.org/abs/2612.34804v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "44b201c378e77c59f350c5ac",
-      "context_id": "5bb40edc623a6dbfc5ee1041",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "counterexample",
-        "verification"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.0833,
-      "source": "arxiv",
-      "source_context_sha256": "18a382625c03691a580c8de427708e2631501161b8e6a94cdc5daa46f54a9375",
-      "source_published": "2026-12-21T03:16:27Z",
-      "source_updated": "2026-12-21T03:16:27Z",
-      "summary": "Agentic harnesses can be modeled as interacting extended state machines that assemble context, maintain persistent memory, and coordinate tools and concurrent tasks. Coupled through events and shared state, these components determine what a model observes and which actions take effect. Checking their correctness contracts requires reasoning about subtle edge cases that can elude unit tests. We present KiroLean, a workflow in which coding agents construct executable Lean models, attempt proofs, and connect model results to implementations through differential testing and counterexample replay. Applied to open-source KiroCrew, the workflow exposes correctness failures in context management, concurrent execution, and tool-use enforcement. Proofs establish scoped guarantees for ownership, tool permissions, persistence, and cancellation, while counterexamples flag potential implementation bugs. The analysis resulted in merged harness fixes, demonstrating a practical path from formal Lean contracts to harness repair in production. Our work suggests that model proofs and reproduced counterexamples can provide checkable evidence about harness properties and guide verification-driven harness improvement.",
-      "tags": [
-        "cs.AI",
-        "cs.SE"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses",
-      "url": "https://arxiv.org/abs/2612.33911v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
       "candidate_id": "62e73bcf8daeae00a961fa0c",
       "context_id": "bf0a6d67274713b78600e4ea",
       "delivery_preview_only": true,
@@ -1633,42 +1108,6 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "ca549ae525b840ed83f7b7fa",
-      "context_id": "973eb23ee12aff2cce66032d",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "control",
-        "verification"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.7917,
-      "source": "arxiv",
-      "source_context_sha256": "d4bd1652f7ea6228f2a24e366ae1ac229487a063fceed102adbd7edc13aa2ffe",
-      "source_published": "2026-12-19T15:32:36Z",
-      "source_updated": "2026-12-19T15:32:36Z",
-      "summary": "Bad outcomes do not always mean bad actions. Policy-gradient methods update policies using advantage estimates and TD errors, while failure-memory approaches often retain experiences based on observed failures or their severity. When exogenous randomness dominates the effects of individual actions, these signals can mistake bad luck for poor decisions, while later policy updates can erase useful lessons from rare but consequential events. We propose PAIN-PPO, a two-channel framework built on Proximal Policy Optimization (PPO). The Advantage channel learns from current rollouts, while the Pain channel retains only corrections verified through counterfactual replay, without modifying rewards or advantage estimates. For a candidate failure, we intervene on the executed action and replay the episode in closed loop under the same recorded conditions. A correction enters memory only if the alternative action improves the outcome. Its influence grows when the same corrective direction recurs across distinct realizations. Each stored lesson defines a local, revisable, one-sided retention constraint whose gradient is combined with the PPO gradient only when needed to resist forgetting. We evaluate PAIN-PPO in both controlled simulations and real-world financial markets. In simulation, PAIN-PPO distinguishes actionable policy errors from adverse outcomes driven by exogenous randomness, and its gains largely disappear when counterfactual verification is removed, while selective admission further filters corrections that do not recur consistently. On held-out financial market data, PAIN-PPO demonstrates promising lower-tail risk performance under the prescribed mean-cost budget. Together, these results show that counterfactually verified memory can improve tail-sensitive policy learning by retaining rare but actionable corrections without conflating unfavorable outcomes with poor decisions.",
-      "tags": [
-        "stat.ML",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Bad outcomes need not mean bad actions: Counterfactually verified pain memory for policy optimization",
-      "url": "https://arxiv.org/abs/2612.32292v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
       "candidate_id": "9cf0266260872c22b6267bde",
       "context_id": "7e59866fab46e988e5008dc0",
       "delivery_preview_only": true,
@@ -1706,41 +1145,6 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "7f9e7d0e76078bb7dcbf91c9",
-      "context_id": "036b1ea6bb094275ea1fb32a",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "ablation",
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.7083,
-      "source": "arxiv",
-      "source_context_sha256": "be07906c668bc3d930aee98f79c4bd3acd76158eff8a58ba11316946c1bc87fd",
-      "source_published": "2026-12-19T11:36:52Z",
-      "source_updated": "2026-12-19T11:36:52Z",
-      "summary": "Self-improving agents usually rely on validation scores to decide which changes to keep. The same agent, however, can score very differently across repeated runs. In three runs of one ReAct agent on the same 100 questions, accuracy spans 7.7 percentage points, which makes it difficult to tell real improvements from favorable random variation. We study how this uncertainty affects learning from experience in multimodal agents. We decompose learning from experience into execution, attribution, summarization, and selection, and examine how each stage contributes to improvement. Based on this framework, we introduce evidence-gated memory (EGM), a simple method that uses labelled execution traces to diagnose failures and evaluates targeted changes repeatedly before adding them to the agent. Across two multimodal tool-use benchmarks and two backbone models, EGM improves test accuracy by 4.8 to 10.0 percentage points over the initial ReAct agent and by 5.7 to 9.4 points over ADAS-MM, a score-driven meta agent search. All 12 EGM searches improve on ReAct, compared with 4 of 12 for ADAS-MM. Ablations with DeepSeek show that failure diagnosis and repeated evaluation contribute more to these gains than the organization of the search history. Evaluating each change only once increases validation accuracy but reduces test accuracy by up to 4.2 points. These results show that the evidence behind a proposed improvement matters, and they raise the further question of how individual lessons shape an agent's decisions and its later performance.",
-      "tags": [
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents",
-      "url": "https://arxiv.org/abs/2612.32088v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
       "candidate_id": "e273ebb849893144fbab456a",
       "context_id": "5fbc03eac87ba7b067b2d287",
       "delivery_preview_only": true,
@@ -1774,6 +1178,665 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory",
       "url": "https://arxiv.org/abs/2612.34037v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "2f165f6c5e3fa846960de15b",
+      "context_id": "498562bb8dba5d2f8ac7040b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.625,
+      "source": "arxiv",
+      "source_context_sha256": "7e72953246615c446771c0e0fec94db5570047835b2b0e2e4715b99d9b918601",
+      "source_published": "2026-12-21T18:59:27Z",
+      "source_updated": "2026-12-21T18:59:27Z",
+      "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show that gains from additional loops diminish rapidly, whereas decoding latency grows roughly linearly with loop depth. For looping to scale efficiently, each additional loop should reliably improve accuracy without incurring excessive latency. To address these challenges, we introduce OmegaLoop, a unified recipe for training looped LLMs. OmegaLoop is built on the insight that intermediate states across loops can not only lay the foundation for progressively accurate predictions, but also be reused to accelerate decoding. To support incremental refinement across loops while keeping cross-loop transitions lightweight for decoding acceleration, we propose Cross-Loop Residual (CLR) updates, which extend standard pre-norm residuals across loops via an identity residual stream. We complement CLR with a Stochastic Loop Training strategy that distributes supervision across all loop depths within each batch, encouraging monotonic accuracy gains as depth increases. Together, these techniques enable an Aggressive Speculative Decoding (ASD) scheme in which shallow loops serve as early verifiers to guide subsequent drafting. To further reduce decoding latency, we introduce Shift-Residual Parallel (SRP) decoding, which extends CLR with the token-shifting mechanism of the Parallel Loop Transformer. SRP preserves parallel efficiency while matching the prediction quality of sequential looping. We validate OmegaLoop on a mixture-of-experts (MoE) model with 4.8B total and 0.46B active parameters pretrained on 100B tokens, and justify our design choices through extensive ablation studies.",
+      "tags": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+      "url": "https://arxiv.org/abs/2612.35519v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "a61378eb009164a5bbf93404",
+      "context_id": "d027a5010ff540e4bc0e4ffe",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication",
+        "sat"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.5833,
+      "source": "zenodo",
+      "source_context_sha256": "d7644f3e49b3388a533c6e1821ced1bb0cfacd08e0a0912bd1cdd3529e11c039",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "How much information does an auditor need to certify an allocation advantage when suppliers participate selectively? These materials compare awards per eligible position with awards per active position. They accompany &ldquo;The complexity of certifying allocation advantages under selective participation&rdquo; by Antonio Clim. The software reconstructs 720 synthetic supplier registers across 18 design strata. It enumerates feasible allocations, measures when an advantage can disappear or reverse and prices the disclosures needed to certify both comparisons. The experiments compare joint purchasing with sequential decisions under a first-stage spending limit. They also test public participation totals and calendar constructions. All registers are synthetic. The archive preserves adverse cases, unresolved time limits and historical timing observations. Finite tests complement the mathematical arguments.",
+      "tags": [
+        "graph orientations",
+        "computational complexity",
+        "partial identification",
+        "information acquisition",
+        "robust optimisation",
+        "allocation audits"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "The complexity of certifying allocation advantages under selective participation – Replication materials",
+      "url": "https://zenodo.org/records/25523400"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "07cd2c11f1b7eef9c1ba68fb",
+      "context_id": "17972411a5945b65f2d4947c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "sat"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.5,
+      "source": "arxiv",
+      "source_context_sha256": "238f3a575f8f57790527fd4450bcdd4f7ad8fa408dd3d2c1b48c3c6d451cb720",
+      "source_published": "2026-12-21T15:12:39Z",
+      "source_updated": "2026-12-21T15:12:39Z",
+      "summary": "The same conversational memory, unchanged, wins on one benchmark and loses on another. With a 2,000-token memory, plain vector search with dates is 11.1 points ahead of ICE, a memory we built, on LongMemEval, and ICE is 17.4 points ahead on six people's real chat histories; counting only the evidence each memory puts in the prompt, with no answering model and no judge, the sign flips the same way. We ask what makes a memory system win, its architecture or the benchmark, by taking one memory apart and one test apart: ICE has a switch for every part, and LSREP replays a conversation through a memory and asks each question again as the history grows, against keys that change when a fact does. Across 19 histories, three public benchmarks, five memories and two answering-and-judging set-ups, in a pre-registered study with every revision dated, we find that (i) the sign is set mostly by whose words a question asks about: on the user's words ICE and vector search cannot be told apart, on the assistant's ICE leads by 18.5 accuracy points, because a search over single messages finds the short question and not the long reply, and tests differ widely in how often they ask about replies; (ii) who wins depends on the test, and the order of other memories moves too; (iii) on long real chats at a 2,000-token budget one part carries ICE's lead, a reranker, and nothing ICE adds beyond two searches and a reranker was shown to change accuracy; and (iv) a wrong answer has three causes, not found, not kept, or misread, which one score adds up. We release the harness, the synthetic suite and the means to rebuild the six public histories.",
+      "tags": [
+        "cs.AI",
+        "cs.CL",
+        "cs.IR"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Rashomon Recall: What Makes a Memory System Win, Architecture or Benchmark?",
+      "url": "https://arxiv.org/abs/2612.34986v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "d9e4905342b0f9c8f6d87ad9",
+      "context_id": "05fd4e7b4f57bc349a9f0fe3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "sat"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.5,
+      "source": "arxiv",
+      "source_context_sha256": "36d59e12cbe655dc1037af8e196ce838c04c4d2877c502eed6a2a1b1f017bda2",
+      "source_published": "2026-12-21T09:56:54Z",
+      "source_updated": "2026-12-21T09:56:54Z",
+      "summary": "Memory-based search agents compress interaction histories into compact memories, limiting context growth during multi-turn search. However, useful evidence can be omitted or distorted during memory updates, so successful retrieval alone does not ensure that later turns can use it. Outcome-level supervision does not explicitly distinguish the contributions of individual search-memory conversations to the retained state. To address this gap, we introduce Messi, a reinforcement learning framework that couples retained-state reward design with conversation-level credit assignment. Specifically, Messi defines a memory-state reward based on changes in answerability across consecutive memories, using gold-answer likelihood under a frozen reader to evaluate what remains useful after compression rather than what is merely retrieved. For credit assignment, Messi incorporates the resulting feedback into the search and memory conversations, encouraging the reasoning, querying, and memory-writing actions to jointly produce more useful retained states. The framework preserves outcome-level supervision, requires only final-answer annotations, and introduces no additional inference-time scoring module. On seven question-answering benchmarks, Messi achieves 45.41% and 48.89% average exact match with Qwen2.5-3B and Qwen2.5-7B, respectively. The rate of positive-gain memory updates rises by 10.9% relative to MemSearcher.Our code is available at https://github.com/yfsong00/MemCredit",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment",
+      "url": "https://arxiv.org/abs/2612.34425v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "b775a420dd3923498344dfb6",
+      "context_id": "f004331052fc5e27619ac766",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "zenodo",
+      "source_context_sha256": "f5eb4c0ad89a5ebfa27a70bd3c8c4ea10f4c5413b37f3ed4767bf14bdfbc39f9",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "This dataset is the part of the study \"Evaluating the Added Predictive Value of News Signals for Humanitarian Assistance Reach in Ukraine\". The principal window consists of months of September 2024 through August 2026. News monthly indicators come from a corpus of 35,919 English-language articles from Ukrainska Pravda. Humanitarian assistance reach statistics can be found in OCHA&rsquo;s response monitoring reports. This dataset consists of 24 oblasts and one city of Ukraine. There are regional news indicators, cumulative values of reach, monthly changes of reach, reach per month, as well as indicators of reach for Health, WASH, and Shelter/NFI. Historical data necessary to compute the history of predictor variables at earlier dates are provided. The corresponding Python scripts allow replication of forecasting experiments on the provided regional dataset. The experiments include evaluation of one- and three-month forecasts under certain different assumptions concerning delays in reporting. Other contents of this material set consist of overall annotation, inter-annotator agreement computation, classification performance metrics, and further sensitivity analyses. News articles themselves as well as annotation forms are not provided. Forecast comparisons that used ACLED data are not a part of provided archive of materials. Geographical mapping included using a dictionary of place names built for this purpose based on ACLED events locations. The documentation contains instructions for reproduction of our results, variable definitions, necessary software, as well as reference results. All information about data sources and license information can be found in LICENSE.md and NOTICE.md files.",
+      "tags": [
+        "Open Source Intelligence (OSINT)",
+        "Humanitarian Assistance",
+        "Humanitarian Forecasting",
+        "Natural Language Processing",
+        "News Analysis",
+        "Time Series Forecasting",
+        "Ukraine War"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Regional News Indicators and Humanitarian Assistance Reach in Ukraine (2024–2026): Dataset and Replication Code",
+      "url": "https://zenodo.org/records/25544182"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "b98ab75ecd69e44dc9ace440",
+      "context_id": "e0169669873d3fabf64bfc54",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "zenodo",
+      "source_context_sha256": "bdec83ae4b032d2cc2006dc74c0750259585a94b95992afdf987e12ffe07b4c0",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "This package contains the labelled dataset, format taxonomy, prompts, trained models, analysis code, and supplementary material for the study of specification formats (RQ1) and specification quality (RQ2). For requirement completion (RQ3) it contains the method only, as code and prompts, without data or results. The README maps each section of the paper to its code, data, and results. Running reproduce.sh rebuilds the RQ1 and RQ2 result files from the data without a GPU.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Replication Package: Specifications for AI Coding Agents: Formats, Quality, and Requirement Completion",
+      "url": "https://zenodo.org/records/25546322"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "73bc7bd8e4c4dccab2167df0",
+      "context_id": "c31e2ea54147029035a33d5c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "zenodo",
+      "source_context_sha256": "3c10288b33f09625affc03fc322709d9e87a2adfa94dc23ef36fce56a07a99cb",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "This is the replication package for the paper \"Tested, but Driven by Specs? Exploring Tests in Spec-Driven Development Pull Requests\". It contains the code and data of every analysis in the paper, which covers 4,288 merged pull requests from 459 repositories that use Spec Kit or OpenSpec. README.md describes the contents, the requirements, and how to run each stage. The results can be recomputed from the bundled data without network access. The code is released under the MIT License (LICENSE). The data and figures are released under CC BY 4.0 (LICENSE-DATA, which also lists the third-party sources).",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Replication Package: Tested, but Driven by Specs? Exploring Tests in Spec-Driven Development Pull Requests",
+      "url": "https://zenodo.org/records/25544343"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "8ae034dc4a14b42b1646df91",
+      "context_id": "aa4b856689646d6e5c8cbc3a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "zenodo",
+      "source_context_sha256": "f329f1116746c804f8be56cbe8bc29b5c6ccda4dd7c88f62eb57a15214436298",
+      "source_published": "2026-12-21",
+      "source_updated": "",
+      "summary": "This record contains the replication data and code for the paper \"Do AI Skills Pay Off? Evidence From Employer Demand in Latvia\" by Alise Kuzmina, Kristaps Plāte and Zane Vārpiņa. The data are online job advertisements posted in Latvia between June 2025 and March 2026 on five job portals (NVA, CV.lv, CV Market, SS.com and LinkedIn). They were collected and provided by ERDA Group and are shared with its agreement. Each advertisement has been classified by ESCO occupation, seniority and role type using an LLM-assisted, human-audited pipeline, and matched to the employer's NACE industry section and public or private sector. Employers are identified by a numeric ID. Files: data_clean.csv : the dataset of 54,859 job advertisements (21 variables), including the advertisement text and extracted skills, posted salaries, occupation, seniority, role type, sector, industry, location and publication date. After the cleaning steps in code.R, the analysis sample contains 39,822 advertisements. codebook.docx : a description of every variable in data_clean.csv and of the columns in the two Excel files. code.R : an R script that cleans the data and reproduces the tables, figures and regressions in the paper. scaterplot.xlsx : job ad and employment shares by NACE section, compared with official statistics from the Central Statistical Bureau of Latvia (sectoral validation check, Figure 1). scaterplot_1_digit.xlsx : job ad and employment shares by 1-digit ESCO occupation group (occupational validation check, Figure 2). README.md : an overview of the files and instructions for reproducing the results. The data and code are released under the CC BY 4.0 licence.",
+      "tags": [
+        "AI skills",
+        "wage premium",
+        "job advertisements",
+        "vacancy data",
+        "ESCO",
+        "Latvia",
+        "labour economics"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Replication data and code for: Do AI Skills Pay Off? Evidence From Employer Demand in Latvia",
+      "url": "https://zenodo.org/records/25506682"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "0e74e01a0086d0ec41c36726",
+      "context_id": "09125cfff8add6da12085ec1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "zenodo",
+      "source_context_sha256": "533e06fb9aa97f88fca77e7cfc3d19a5e5fa199fdb51e46fbd3a279d6b887fad",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "Code, network inputs and run-level simulation results for a comparison of universal and targeted research data sharing subsidies on synthetic and empirical co-authorship networks. Includes the original and reconstructed OpenAlex Genetics and Epidemiology networks, retrieval scripts, the C1–C4 analyses of community allocation, subsidy visibility, curation costs and author limits, and scripts and inputs for tables, figures and additional analyses of saved runs. Table 14 compares minimum expenditure for 50% sharing at an imitation probability of 0.75 with subsidies included or excluded from imitation (22,140 new and 7,740 reused runs). The four SNAP networks are not included. The README gives download URLs, file sizes and SHA-256 checksums. Code is licensed under MIT and author-created data and documentation under CC BY 4.0. Third-party data retain their own terms. The simulated choices and expenditures are not observations of individual researchers.",
+      "tags": [
+        "research data sharing",
+        "open science policy",
+        "research funding",
+        "co-authorship networks",
+        "agent-based modelling",
+        "evolutionary game theory"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Whom to pay for open data? Targeted versus universal incentives for research data sharing on co-authorship networks — Replication archive",
+      "url": "https://zenodo.org/records/25530446"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "0b6bd4ef09c5e2c81e75f6ca",
+      "context_id": "ff4e62d456356c749ad92120",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "arxiv",
+      "source_context_sha256": "7b7298543180eab3df082d3325cfd8d44f04cfccdb9dd1ff8758bfc8eaf3249d",
+      "source_published": "2026-12-21T18:17:15Z",
+      "source_updated": "2026-12-21T18:17:15Z",
+      "summary": "Germanium-tin (GeSn) alloys have emerged as a compelling group IV material system for Si-compatible optoelectronic applications, owing to their tunable direct band gap and compatibility with existing complementary metal-oxide-semiconductor (CMOS) platforms. However, standard ground-state density functional theory (DFT) methods fail to correctly describe the electronic structure, necessitating the use of more computationally demanding approaches. Moreover, a rigorous determination of the electronic structure requires that the underlying atomic structures be accurately resolved at the outset, since errors in geometry and atomic configuration propagate directly into band structure predictions. In this work, we present a systematic first-principles investigation of the structural and electronic properties of GeSn alloys across the full composition range. The cluster expansion methodology was employed to generate approximately 200 symmetry-distinct GeSn structures from which 17 ground-state configurations were identified. Their electronic structures were computed using many-body perturbation theory, GW method, with careful benchmarking of pseudopotentials against the experimental band structures and lattice constants of elemental Ge and Sn. The optimized computational scheme correctly reproduces the indirect-to-direct band gap transition at low Sn concentrations and provides quantitative band gap values spanning the full composition range. Notably, our calculations offer a structural rationalization of the recently reported finite band gap observed in GeSn alloys at an elevated Sn fraction of 33%, attributing this behavior to the relative distribution of Ge and Sn atoms within the alloy. Our results provide atomistically resolved insight into the electronic structure of GeSn alloys and contribute towards closing the discrepancy between theoretical and experimental results.",
+      "tags": [
+        "cond-mat.mtrl-sci",
+        "physics.comp-ph"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Atomistic Origins of Band-Gap Evolution in GeSn Alloys from Many-Body Calculations",
+      "url": "https://arxiv.org/abs/2612.35400v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "f5c1405e37fc0b169b317e40",
+      "context_id": "ef966676b16bcba1dcc9cf5c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "zenodo",
+      "source_context_sha256": "42b769a95abec7495acde2913de52178fbe571a5d74fa3ed3702a660a9433567",
+      "source_published": "2007-01-01",
+      "source_updated": "",
+      "summary": "The argument is intentionally specific to Chile and computer science, because generic prescriptions risk hiding the mechanisms that matter most in practice in Chile in relation to adaptive recommendation systems in emerging economies. Data interpretation proceeded through source checking, categorization, comparison, and validation, with explicit attention to gaps, inconsistencies, and alternative explanations for adaptive recommendation systems in emerging economies in Chile. Capacity constraints remain important, but the study shows that they interact with incentives, professional routines, and stakeholder expectations rather than operating in isolation in Chile when adaptive recommendation systems in emerging economies is considered. The study treats adaptive recommendation systems in emerging economies as a technically substantive and organizationally embedded problem, avoiding the assumption that formal rules alone determine outcomes. The analysis finds that outcomes for adaptive recommendation systems in emerging economies in Chile are uneven rather than uniform, with performance shaped by coordination quality, technical capacity, and the reliability of information systems. The evidence base combines administrative records spanning 1996-2001 with around 24 observations, allowing the analysis to connect documented patterns with interpretive judgement in Chile when adaptive recommendation systems in emerging economies is considered. The results also indicate that small operational adjustments can matter substantially when they target clearly identified bottlenecks and when responsibilities are unambiguous in Chile in relation to adaptive recommendation systems in emerging economies. For practitioners and decision-makers in Chile, the analysis identifies actionable priorities: clarify accountability, strengthen evidence routines, and sequence interventions so learning remains possible as far as adaptive recommendation systems in emerging economies in Chile is concerned. The central objective is to explain how adaptive recommendation systems in emerging economies is shaped by local institutions, resource conditions, and practical implementation choices in Chile. The research design uses prototype implementation and benchmarking, chosen because it permits a structured reading of evidence under the conditions that characterize Chile where adaptive recommendation systems in emerging economies is concerned in Chile. Overall, the study provides a large, context-sensitive account of adaptive recommendation systems in emerging economies that can inform future research, policy refinement, and professional practice in comparable settings. By comparing observed patterns with documented expectations, the study identifies where progress is plausible in the short term and where deeper structural change would be required where adaptive recommendation systems in emerging economies is concerned in Chile. Where information is incomplete, the paper relies on transparent assumptions and bounded claims, distinguishing what the evidence supports from what remains plausible but untested in the Chile experience of adaptive recommendation systems in emerging economies. The paper also highlights the importance of monitoring not only final outcomes but the intermediate processes that determine whether reforms are credible and sustainable (Novikova and Mensah 1966) as far as adaptive recommendation systems in emerging economies in Chile is concerned. The findings contribute to postdoctoral scholarship by linking detailed country-specific evidence to a broader argument about implementation, institutional fit, and applied research value in Chile when adaptive recommendation systems in emerging economies is considered.",
+      "tags": [
+        "adaptive recommendation systems in emerging economies",
+        "Chile",
+        "computer science",
+        "applied analysis"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Rethinking adaptive recommendation systems in emerging economies in Chile",
+      "url": "https://zenodo.org/records/25531843"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "d875909c88d99b679abc6b0a",
+      "context_id": "de36370a7ee8d04fe0745126",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "zenodo",
+      "source_context_sha256": "00caefa3267729a172a887d9b9b4bb51a51b528f487a819191096557a91ef3f7",
+      "source_published": "2026-12-20",
+      "source_updated": "",
+      "summary": "This record is part of UAS4PRECISECAD, a benchmark dataset for UAS-based cadastral mapping acquired over a 7.2 ha residential area in Iași, Romania. The documentation, ground truth, GCP/ChP coordinates, image coordinate files and processing information are openly available in the landing record: 10.5281/zenodo.15263931. Content: original images, with the file names assigned by the camera (DJI_&lt;number&gt;.JPG), acquired with a DJI Phantom 4 Pro v2 (20 MP) equipped with the TeoKIT L1/L2 PPK module, in separate nadir and oblique flights with 80% front and 70% side overlap. These images were used for the indirect georeferencing scenarios; the corresponding image coordinates of the GCPs/ChPs are provided in Teodrone_indirect_georeferencing.zip in the landing record. The same images, renamed after PPK processing of the camera projection centres, are available in record 10.5281/zenodo.15268766. Files (RAR/ZIP archives, which can be extracted with free tools such as 7-Zip): - Teodrone 60m DG nadir.rar &ndash; 60 m nadir &ndash; 11.10.2022 &ndash; 606 images (DJI_0033&ndash;DJI_0638) - Teodrone 60m DG oblique.zip &ndash; 60 m oblique &ndash; 11.10.2022 &ndash; 591 images (DJI_0001&ndash;DJI_0591) - Teodrone 100 m nadir DG.rar &ndash; 100 m nadir &ndash; 29.04.2023 &ndash; 283 images - Teodrone 100 m oblique DG.rar &ndash; 100 m oblique &ndash; 29.04.2023 &ndash; 286 images Note on file names: at 60 m, the nadir and oblique images have overlapping names. To process them as a single block, the nadir images must be renamed by adding 560 to their number (e.g., DJI_0033.JPG &rarr; DJI_0593.JPG), as described in the README of the landing record. Access conditions: the images depict private residential properties at centimetre resolution. For privacy and data-protection reasons (EU GDPR), the files are available for academic and research purposes only, upon request and acceptance of the data use agreement available in the landing record. Please state your name, institution and intended use in the request. Citation: if you use these images, please cite the associated article and the dataset landing record: Oniga, V.-E., Macovei, M. (2026). UAS4PRECISECAD &ndash; Ground truth, supporting data and documentation (Version 1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.15263931. The reference of the article will be added after publication.",
+      "tags": [
+        "UAS",
+        "UAV photogrammetry",
+        "cadastral mapping",
+        "oblique imagery",
+        "PPK",
+        "benchmark dataset"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "UAS4PRECISECAD – Teodrone UAS images, original file names",
+      "url": "https://zenodo.org/records/14956489"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "e64dd0cb9c7417adcb4c5905",
+      "context_id": "c3d0d80a9d864df737d70b82",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "arxiv",
+      "source_context_sha256": "e45132121782a514c7c4f410c935f0a01bbc96050c341420a76cd308813466ea",
+      "source_published": "2026-12-21T17:56:03Z",
+      "source_updated": "2026-12-21T17:56:03Z",
+      "summary": "Advances in foundation models show that embodied agents can move beyond tabletop manipulation to reason and act as a scene-level intelligence. Realizing this potential requires infrastructure that supports large-scale interaction with diverse environments and consistent evaluation across them. We present MoMaInf, a platform for building and running standardized simulation sandboxes for embodied agents. MoMaInf generates interactive scenes, transfers demonstrated skills across layouts, and automatically builds benchmarks from the interactions each scene supports. To increase throughput, sandboxes run independent physics simulations in parallel while sharing rendering resources. Shared specifications define what agents can observe, how they can act, and which physical events mark progress and success. We use these same events to annotate demonstrations, assign rewards, and evaluate policies. Two nested feedback loops connect policy learning with environment design. The inner loop supports agent-level self- improvement by alternating between autonomous interaction and reinforcement learning updates under fixed task definitions. For system-level self-improvement, we propose an outer loop that holds the policy fixed and uses a shared rubric to identify capability gaps during rollouts on different tasks and scenes. The system would generate scenes and tasks that target these gaps, then refine the agent and the system in the next round. With these effort, we building MoaMaInf aims to find possible route for embodied self-evolution and recursive self-improvement.",
+      "tags": [
+        "cs.RO"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Project MoMaInf: Towards Scaling and Standardizing Sandbox Infrastructure for Embodied Agents",
+      "url": "https://arxiv.org/abs/2612.35350v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "60dcd2e10ae0c26718460679",
+      "context_id": "bf085b465a47c640bf9a0c3a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "arxiv",
+      "source_context_sha256": "08fc2d6bb485ba0e3d0ac1c8ea5f30896e8a9ab4c70fb491a171ff487777745d",
+      "source_published": "2026-12-21T18:30:35Z",
+      "source_updated": "2026-12-21T18:30:35Z",
+      "summary": "Up to now, formulating an LLM scheduling algorithm that approaches the mean end-to-end request latency of the optimal scheduler has remained an open problem. Currently, the strongest-known performance guarantees are achieved by clairvoyant schedulers, which are schedulers that know the output lengths of requests ahead of time. However, even the Smallest Volume First (SVF) scheduling algorithm, a state-of-the-art clairvoyant scheduler, only guarantees that its latency is no more than approximately $3\\times$ that of the optimal scheduler -- a relatively loose bound. In this paper, we investigate two fundamental open problems in LLM scheduling theory: 1) Does there exist any non-clairvoyant scheduler that approaches the optimal latency scheduler's performance? 2) How does one construct a scheduler that approaches the performance of the optimal latency scheduler? We prove that the answer to the first question, as it turns out, is \"no\". Subsequently, we introduce a clairvoyant polynomial-time scheduler called Time-Asymmetry, the very first LLM scheduling algorithm to provably approach the optimal latency scheduler's performance on nontrivial request workloads. Indeed, given that solving for the exact optimal scheduler is known to be strongly NP-hard, polynomial-time asymptotically optimal schedulers like Time-Asymmetry may be the best schedulers one can theoretically hope for. Finally, through simulations, we empirically demonstrate that Time-Asymmetry outperforms contemporary LLM scheduling algorithms that have some of the strongest proven latency guarantees at the time this paper was written. Moreover, the contemporary scheduling algorithms we benchmarked against were themselves clairvoyant, giving Time-Asymmetry no unique informational advantage.",
+      "tags": [
+        "cs.LG",
+        "cs.AI",
+        "cs.DS",
+        "math.OC"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Optimal LLM Scheduling: What Is Impossible vs. What Is Achievable",
+      "url": "https://arxiv.org/abs/2612.35423v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "b2a3c56accda665668b6a56b",
+      "context_id": "b0964f638c42cbe1d58a0917",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "zenodo",
+      "source_context_sha256": "1c0deee6120b974317d17cb5c44e304790003cb40166eb79eb4ebb3cacf70d31",
+      "source_published": "2026-12-20",
+      "source_updated": "",
+      "summary": "This record is part of UAS4PRECISECAD, a benchmark dataset for UAS-based cadastral mapping acquired over a 7.2 ha residential area in Iași, Romania. The documentation, ground truth, GCP/ChP coordinates, camera position files and processing information are openly available in the landing record: 10.5281/zenodo.15263931. Content: images acquired on 24.04.2023 with the SHARE UAV PSDK 102S Pro v2 five-camera system (1 nadir + 4 oblique cameras, 24.3 MP each) mounted on a DJI Matrice 300 RTK, at a flight height of 60 m (GSD 0.7 cm), with strips oriented south-west to north-east, 80% front and 70% side overlap and RTK positioning of the camera projection centres. File: flight SW-NE 60 m.rar &ndash; 3950 images (790 exposures &times; 5 cameras). The RAR archive can be extracted with free tools such as 7-Zip. Image names have the form 2&lt;camera&gt;&lt;number&gt;.JPG, where &lt;camera&gt; is down (nadir), front, back, left or right (oblique); the five images of one exposure share the same number (e.g., 2down00001.JPG). The same names are used in the camera position and image coordinate files provided in SHARE_RTK.zip in the landing record. Coordinate reference system of the camera position files (landing record): Stereo 70 (EPSG:3844) for planimetry, Black Sea 1975 normal heights. Access conditions: the images depict private residential properties at centimetre resolution. For privacy and data-protection reasons (EU GDPR), the files are available for academic and research purposes only, upon request and acceptance of the data use agreement available in the landing record. Please state your name, institution and intended use in the request. Citation: if you use these images, please cite the associated article and the dataset landing record: Oniga, V.-E., Macovei, M. (2026). UAS4PRECISECAD &ndash; Ground truth, supporting data and documentation (Version 1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.15263931. The reference of the article will be added after publication.",
+      "tags": [
+        "UAS",
+        "UAV photogrammetry",
+        "cadastral mapping",
+        "oblique imagery",
+        "RTK",
+        "multi-camera system",
+        "benchmark dataset"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "UAS4PRECISECAD – SHARE UAV images, 60 m, SW–NE flight",
+      "url": "https://zenodo.org/records/14953771"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "e055ea5cab7cd0d07a671fc7",
+      "context_id": "a44f6410045af80aea2f78ee",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "arxiv",
+      "source_context_sha256": "1e1a35202ebb567e5e7d5a6ed416c597232500c5a7416430c8e0c50a6fca7116",
+      "source_published": "2026-12-21T13:34:25Z",
+      "source_updated": "2026-12-21T13:34:25Z",
+      "summary": "End-to-end driving models rely heavily on large datasets but make limited use of their own planning experience. Can they continue to improve without collecting new driving data? AutoRSI is a framework for recursive selfimprovement in end-to-end autonomous driving. Its Future Motion Encoder (FME) maps current observations to a representation of future motion, enabling the planner to retrieve past driving experiences relevant to the current scene. Simulation-verified trajectories from these experiences guide the search for new plans, while a Recursive Score Corrector (RSC) learns to reduce bias in candidate scores. In each round, the updated planner revisits the same training scenes and adds better trajectories to memory. Its selection errors guide the training of the next corrector. Experiments on the NAVSIM benchmark show that after four recursive updates, all three planners achieve a mean PDMS above 96 on NAVTEST, with the highest mean 96.3 PDMS and 92.4 EPDMS.",
+      "tags": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "AutoRSI: Recursive Self-Improvement for End-to-End Autonomous Driving",
+      "url": "https://arxiv.org/abs/2612.34776v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "f1c74bf9a35c0956bee32897",
+      "context_id": "99f13a55278a8e004491c6ef",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "arxiv",
+      "source_context_sha256": "03216e449c501335ecfc4f5935ae4575430cb990ee1a5853e8864eaaac7ed544",
+      "source_published": "2026-12-21T11:11:12Z",
+      "source_updated": "2026-12-21T11:11:12Z",
+      "summary": "Can the same family of models learn new words from five examples each, decode movement from neural spikes and recognize actions from event cameras? We test ClockRace on three NeuroBench tasks and two event-camera benchmarks. The models learn which earlier events matter and how far back to look. We train a separate model for each task. On NeuroBench keyword learning, a frozen network adds 100 spoken keywords from ten previously unseen languages with five examples per word. Its session-average accuracy over three seeds is 94.18%, compared with 89.27% for the strongest published result (M5) as of 30 November 2026. On NeuroBench primate reaching, three models trained within each session decode fingertip velocity every 4 ms. Their six-session test R^2 is 0.7139, compared with 0.698 for the strongest causal, validation-selected result (bigRSNN) as of 30 November 2026. On NeuroBench Mackey-Glass forecasting, our ensemble has a mean error (sMAPE) of 11.59 over 30 windows. A Gaussian kernel model reported on 15 December 2026 has lower error in every window, averaging 2.93. On THU-EACT-50-CHL, the model classifies clips of 50 actions by four unseen people with 76.53% accuracy, compared with 73.85% for the strongest published result trained on the same data (CGSSN) as of 30 November 2026. On DVS128 Gesture the same construction, trained separately, achieves 96.64%, behind 13 published results from 96.87% to 99.92%. We report memory use, operation counts and earlier use of the test sets.",
+      "tags": [
+        "cs.LG",
+        "cs.CV",
+        "cs.NE"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "ClockRace on NeuroBench and Event Cameras: Race Levels with Learned Lag Clocks",
+      "url": "https://arxiv.org/abs/2612.34537v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "6efbcbf603a5f8c4671ce4b2",
+      "context_id": "818668d8aae5907c80703f1e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "arxiv",
+      "source_context_sha256": "ead546f99ff136350e57dda84e7efd12004ddf44cec361f4eb4686789fe7f121",
+      "source_published": "2026-12-21T16:58:19Z",
+      "source_updated": "2026-12-21T16:58:19Z",
+      "summary": "We present UniRL, a unified programming model and distributed runtime for reinforcement learning across single-stage and composed multimodal generative workflows. UniRL organizes trajectories into stage layers that record decoded outputs, conditioning inputs, rewards, and modality-specific replay states, while tracking parent--child lineage across stages for reward propagation and group-relative credit assignment; explicit stage contracts decouple model adapters from RL algorithms and training stacks for reuse across compatible architectures. Evaluating UniRL across language reasoning, image generation and editing, audio--video diffusion, and composed autoregressive-to-diffusion pipelines demonstrates three unified capabilities. First, under shared execution roles and stage contracts, UniRL improves autoregressive math reasoning via divergence-regularized RL, raises held-out text-to-image preference and compositional alignment, and reuses a single FlowGRPO stack across high-resolution image and joint audio--video models. Second, in composed prompt-rewrite-to-image RL behind a frozen rewriter, lineage-based root and rewrite credit groupings both substantially improve original-prompt preference over the base model and reproduce the group advantages of an explicit ID join without manual table joins. Finally, in distributed execution, reference transport eliminates coordinator payload serialization and colocated memory duplication with millisecond-scale overhead, while microbatched scoring accelerates image-editing rollouts with remote vision--language judges. On native colocated diffusion benchmarks, UniRL further achieves $1.71\\times$ the throughput of VeRL-Omni.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "UniRL: A Unified Framework for Generative Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.35213v1"
     }
   ],
   "schema": "janus.beetle.repo_memory_batch.v1",
