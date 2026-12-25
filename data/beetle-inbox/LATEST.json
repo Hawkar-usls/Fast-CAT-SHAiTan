@@ -1,17 +1,17 @@
 {
-  "batch_id": "1d21f69f37259b3e687d",
+  "batch_id": "d434759ffaa3f55ef5e9",
   "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
   "fragment_count": 1,
   "fragment_index": 1,
   "items": [
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "4afc2bf0e5be724759689ca4",
-      "context_id": "4d0160ccbed009828e557b7d",
+      "candidate_id": "2977896efeca81eff1512e5d",
+      "context_id": "db885e5535727237b6923abb",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
+      "direction_id": "formal_proof_verification::FORWARD",
+      "direction_title": "Formal proof / SAT / verification / counterexample [FORWARD]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -21,35 +21,33 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "inverse",
-        "inversion",
-        "reconstruction"
+        "counterexample",
+        "sat"
       ],
-      "mirror_lens": "REVERSE",
+      "mirror_lens": "FORWARD",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 13.25,
+      "score": 5.7083,
       "source": "arxiv",
-      "source_context_sha256": "5b30333a1f2d2b7107ab21dbe95b3faf9013b551483709e84396e67f179db028",
-      "source_published": "2026-12-24T06:13:04Z",
-      "source_updated": "2026-12-24T06:13:04Z",
-      "summary": "We study the data-driven selection of regularization parameters in variational methods for inverse problems, formulated as a finite-sum bilevel optimization problem. The upper-level loss is defined only implicitly through the reconstruction operator, and is in general neither smooth nor convex. We propose two variance-reduced zeroth-order proximal methods, BiLZOSVRG and BiLZOSPIDER, which use only function values, each requiring one possibly inexact lower-level reconstruction, and need neither hypergradients nor differentiability of the reconstruction operator. Assuming only Lipschitz continuity of the component losses, we derive explicit parameter choices and non-asymptotic complexity bounds, first for a smoothed surrogate and then, after a single proximal postprocessing step, for a composite Goldstein stationarity measure of the original problem. We show that these bounds are preserved up to constants under inexact, possibly biased, lower-level solutions of controlled accuracy, and give computable stopping criteria for strongly convex lower-level problems. Numerical experiments on a bilevel ridge problem and on source inversion for the Laplace equation show that, for a smooth upper-level loss, both methods reach substantially higher accuracy than tuned zeroth-order stochastic gradient descent within the same budget of lower-level solves. For a nonsmooth loss, the SVRG variant retains an advantage, whereas the recursive variant does not.",
+      "source_context_sha256": "907917bb9b20be9964ee8eaff4ad61b0016c0e8bac3e4ee07b81d889510d436a",
+      "source_published": "2026-12-24T12:42:10Z",
+      "source_updated": "2026-12-24T12:42:10Z",
+      "summary": "Let $X$ be a nonempty complete metric space and $S$ consist of zero and a strictly decreasing sequence of positive radii tending to zero. For the formal-ball poset $B_S(X)=X\\times S$, we characterize the finite-set way-below relation by an order condition and a metric covering condition, and identify its finite approximation numbers with open-ball covering numbers of spheres. Quasicontinuity is equivalent to compactness of all admissible positive-radius spheres, and also to first-countability, core-compactness and local compactness of the Scott space. The latter space is always sober and Fréchet--Urysohn, even without quasicontinuity. For proper metric spaces, we characterize Scott-compact saturated sets and show that the Scott space is coherent exactly when the base is discrete. Two radius levels suffice for finite approximation in the quasicontinuous case; one suffices exactly when the poset is continuous, equivalently algebraic. For locally compact $X$, quasialgebraicity is equivalent to zero-dimensionality and compactness of the admissible spheres; for complete ultrametric spaces, quasicontinuity already implies quasialgebraicity. Proper metric spaces that are not zero-dimensional thus yield geometric counterexamples to both of Xu's interval questions. We also relate the interval counterexamples of Shen, Xi and Zhao and of Chen, Kou and Yang to the dyadic formal-ball model by sub-dcpo embeddings. We characterize finite-dimensional Banach spaces by quasicontinuity, recover the real dimension from the growth of approximation numbers, and show how to recover the metric of a geodesic space from the order and the prescribed radii.",
       "tags": [
-        "math.OC",
-        "cs.LG",
-        "eess.IV"
+        "math.GN",
+        "math.LO"
       ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Stochastic variance reduction methods for bilevel learning in inverse problems",
-      "url": "https://arxiv.org/abs/2612.40397v1"
+      "title": "Finite approximation and quasicontinuity of formal balls with discrete radii",
+      "url": "https://arxiv.org/abs/2612.40920v1"
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "1ef611689faf8a77c48d71d3",
-      "context_id": "20e1e8d3d84d0eaa6c575832",
+      "candidate_id": "5d475e8c0f8217290359490c",
+      "context_id": "7ca2abad42e9423c61b8ac2c",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
+      "direction_id": "formal_proof_verification::FORWARD",
+      "direction_title": "Formal proof / SAT / verification / counterexample [FORWARD]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -59,33 +57,31 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "inverse",
-        "inversion",
-        "recovery"
+        "counterexample"
       ],
-      "mirror_lens": "REVERSE",
+      "mirror_lens": "FORWARD",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.0,
+      "score": 4.5833,
       "source": "arxiv",
-      "source_context_sha256": "3fff19ebc38df015a072b9e8219f12344d270b8e476d0db853d3b4a265ffe880",
-      "source_published": "2026-12-24T17:36:52Z",
-      "source_updated": "2026-12-24T17:36:52Z",
-      "summary": "Scientific inverse problems often require repeated evaluations of high-dimensional PDE forward models, motivating neural surrogates as efficient alternatives to accurate numerical solvers. However, even when a surrogate closely approximates a numerical solver in $L^2$, using it as the forward model can yield highly inaccurate parameter estimates. Here, we study gradient-based minimization of observation error for parameter inversion and propose training neural surrogates using the leading eigenvectors of an amortized Fisher information matrix. The resulting Fisher-informed Neural Operator (FINO) is a derivative-informed neural operator that learns the forward model Jacobian only along directions relevant to maximum likelihood optimization. For computational efficiency, FINO uses randomized SVD to obtain an amortized set of Fisher-information eigenvectors. Our theoretical analysis relates Fisher directions to maximum-likelihood estimate recovery and characterizes how the effective rank of the inverse problem Jacobian enters through spectral truncation and conditioning. We evaluate FINO across seven inverse problems spanning Darcy flow, Navier--Stokes at different Reynolds numbers, Burgers at multiple grid resolutions, and seismic imaging. The results highlight the value of derivative supervision at high effective Fisher rank, where inverse sensitivity spans many parameter directions. On Navier--Stokes at $Re=100$, FINO reduces mean parameter RMSE by $42.8\\%$ relative to FNO trained only with $L^2$ and achieves lower RMSE than all five baselines. Controlled spectral decay experiments support this mechanism, while training set sweeps show that informative supervision directions enable better recovery from fewer training examples. The additional offline cost can be spread across repeated inversions.",
+      "source_context_sha256": "793da361180d0b972c3d1a08695981f860da1c98a665bfe9cc414a77beb200a9",
+      "source_published": "2026-12-24T07:33:17Z",
+      "source_updated": "2026-12-24T07:33:17Z",
+      "summary": "An agent tries several tools, declares a task impossible, and earns full credit. What does this success teach a learner about when to stop? We study a terminal agent in 24 synthetic worlds, eight of which have no solution. After fine-tuning Qwen3.5-9B on 47 selected trajectories, correct first submissions rose from 2 to 15, including seven correct declarations of impossibility. Four of those seven had a failed counterpart in a solvable world with exactly the same recorded interaction through submission. We use this observation to audit individual successes offline. We change one unqueried tool response, preserve every logged return, and recompute the verdict by enumerating the permitted solutions. This search recovers the four observed cases and identifies two more, both from pairs the agent solved on both sides. Each counterexample names a query that would distinguish the two worlds. Across all 15 successes, the six flagged cases comprise five refusals and one solution. For a data curator, the missing query offers a way to review a stopping decision while retaining useful examples of tool use.",
       "tags": [
         "cs.AI"
       ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Fisher-Informed Neural Operators for PDE-Constrained Inversion",
-      "url": "https://arxiv.org/abs/2612.41307v1"
+      "title": "Same Trace, Opposite Outcomes: Auditing Successful Agent Trajectories with Counterfactual Tools",
+      "url": "https://arxiv.org/abs/2612.40487v1"
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "3e7a2dd64a74c39c675d17e9",
-      "context_id": "9f42714aa36b90569e3a8091",
+      "candidate_id": "32ad8e52289283257b588c4f",
+      "context_id": "6e55282f240e50bf238bb331",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
+      "direction_id": "formal_proof_verification::FORWARD",
+      "direction_title": "Formal proof / SAT / verification / counterexample [FORWARD]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -95,33 +91,29 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "inversion",
-        "reconstruction"
+        "counterexample"
       ],
-      "mirror_lens": "REVERSE",
+      "mirror_lens": "FORWARD",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.9583,
-      "source": "arxiv",
-      "source_context_sha256": "f715a86f0cb873b5382802be8581ec974e8b7c9ef191d90ec4803c236247f6a1",
-      "source_published": "2026-12-24T05:51:33Z",
-      "source_updated": "2026-12-24T05:51:33Z",
-      "summary": "In organic light-emitting diodes (OLEDs), the emission zone (EZ)--the spatial distribution of radiatively recombining excitons--governs efficiency, emission spectrum, and operational stability, yet identifying it within the multilayer cavity structure remains challenging. The sensing-layer method is invasive, laborious, and demanding for top-emitting and tandem OLEDs--important display architectures. Spectral decomposition avoids sensing layers, but multi-angle implementations require complex measurements, and single-spectrum implementations, demonstrated for specific stacks, leave general validity conditions undefined. Here, we identify when such reconstruction remains valid and build on it to present Single-Shot Spectral Decomposition (S3D). S3D tunes only the thickness of a charge transport layer (CTL), keeping its material unchanged, to let cavity interference encode exciton position in the emission spectrum. This is enabled by the injection-limited EZ invariance principle: when interfacial injection barriers are > 0.2 eV, the EZ remains nearly unchanged even when the CTL is thickened beyond 200 nm. Tikhonov-regularized inversion then recovers the EZ from the single spectrum without assuming a predefined shape. We cross-validate S3D against the sensing-layer method in blue thermally activated delayed fluorescent OLEDs and demonstrate it in top-emitting, tandem, red phosphorescent, and narrowband OLEDs. S3D offers a non-invasive platform for mapping excited states in microcavity electroluminescent devices.",
-      "tags": [
-        "physics.optics",
-        "physics.app-ph"
-      ],
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "6dfac8078b39316daf4ea6d5c7bc1ec39da62a3166bac44480f18a4ca7f0b5cd",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "The line digraph of a directed graph D has a vertex for every arc of D and records which arcs may follow one another in a walk. In 1960 Harary and Norman showed that a digraph without sources or sinks can be recovered, up to isomorphism, from its line digraph. We ask what becomes of their theorem when isomorphism is replaced by color refinement, the 1-dimensional Weisfeiler&ndash;Leman algorithm, which sorts vertices repeatedly by the colors of their neighbors, and when a walk is forbidden to return at once along the way it came. Under color refinement the theorem keeps its form, for two line digraphs are distinguished if and only if their roots are, after every source and every sink has been split into vertices of degree one. When immediate return is forbidden the theorem fails. There are nonisomorphic digraphs without sources or sinks, some on only four vertices, that have the same non-backtracking digraph. When the isomorphism also preserves the arc labels given by the stable colors of the endpoints, we call the shared digraph a reciprocity antiprime and the digraphs its roots. The smallest roots have six vertices. We had conjectured that color refinement on the non-backtracking digraph, with arcs labeled by the stable colors of their endpoints, distinguishes whatever a refinement that recognizes reciprocal arcs distinguishes on the split root. The conjecture held for all 1,819,138 weakly connected digraphs with at most five vertices, or with six vertices and no loops, and for nearly two million random digraphs. It nevertheless fails for a pair of digraphs on 16 vertices and for a pair on ten, which we found by construction, and for infinitely many others. In these examples the failure arises at two mutually adjacent vertices that have no other out-neighbors, where a walk that may not turn back ends before it can compare the arcs that enter on the two sides. An exhaustive search of the 880,471,142 weakly connected loopless digraphs on seven vertices, and of all smaller ones, found no counterexample. Two separately written programs found none on eight or nine vertices, but they depend on a reduction whose proof was written and checked by AI assistants and is not formalized, and whether ten is the least order remains to be confirmed. The equivalence for line digraphs and the counterexamples on ten and 16 vertices have been verified in Lean 4.",
+      "tags": [],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Physics and applications of single-shot emission zone reconstruction in organic light-emitting diodes",
-      "url": "https://arxiv.org/abs/2612.40375v1"
+      "title": "Reciprocity Antiprimes and Where to Find Them",
+      "url": "https://zenodo.org/records/25621878"
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "72bc4e621dc22156ed6db6d8",
-      "context_id": "a20d2b18994b37c2359fa41a",
+      "candidate_id": "531d1fb22ac315e77c28e31c",
+      "context_id": "485fa2dfe1c0f32ebcc8b4ab",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
+      "direction_id": "formal_proof_verification::FORWARD",
+      "direction_title": "Formal proof / SAT / verification / counterexample [FORWARD]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -131,32 +123,29 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "inverse",
-        "reconstruction"
+        "counterexample"
       ],
-      "mirror_lens": "REVERSE",
+      "mirror_lens": "FORWARD",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.875,
-      "source": "arxiv",
-      "source_context_sha256": "5b3e2ce873e455ecb7c80a864c3976c66e87846e39d1577e59487318b8d49e26",
-      "source_published": "2026-12-24T13:32:48Z",
-      "source_updated": "2026-12-24T13:32:48Z",
-      "summary": "We consider the inverse problem for a metric graph with Kirchhoff conditions at the interior vertices: to recover the edges, their lengths and the way they are connected from the response of the boundary to waves. For trees and for graphs with rationally independent edge lengths the problem is solved. Graphs with cycles and commensurable edge lengths are in general not covered by the known theorems, and for them the solution need not be unique. We present a finite procedure which works for every such graph. It yields all Kirchhoff graphs with the given response whose edge lengths are multiples of a given step, and thus decides whether the graph is determined by its response in this class. The procedure uses the amplitudes of the returning pulses and their arrival times, which are described by the eikonal algebra of the graph. The value of this algebra at the vertices gives a finite-dimensional space in which every vertex is represented by a vector, and the amplitudes give the operator of the random walk in this space. The graph is built from the boundary inwards, one time step after another, and every step is tested by the pulses which have had time to return from it. We describe two sources of non-uniqueness, which also occur for graphs without loops and parallel edges, show that an unknown potential on the edges does not prevent the graph from being found, and report computations with small and random graphs.",
-      "tags": [
-        "math-ph"
-      ],
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "336e168f92b9c84d30de65444775f94adafb2e5994f8ffea14fd0d5cf831f328",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "Living organisms sustain creative continuity across geological horizons through finite, perishable individual lifespans. Prior generative-relational inquiries have shown how living lineages prolong generativity through bounded mortality, relational coexistence, reciprocal propagation, and stable manifesture artifacts that preserve operational potential beyond a single organism. This monograph advances that research program by introducing an explicit theory of meta-layering and coupling to meta-generativity across stratified generativity layers. Separating terminal manifestures and first-order productive processes from the upstream generativity-capacity layer and revisable constitutional meta-layer, the inquiry investigates why finite beings secure durable leverage by coupling to upstream capacities that generate downstream capacities. Drawing across seven distinct biological life mechanisms, including germline and morphogenetic compression, adaptive immune meta-repertoires, endosymbiotic and mycorrhizal mutualism, multi-century niche construction, neural metaplasticity, stem-niche maintenance paired with programmed turnover, and evolutionary seed banks, the study demonstrates how life preserves open-endedness without central omniscience. The same architectural principle illuminates two major human domains: intergenerational economic endowment strategies that couple children early into compounding productive capital alongside immediate baseline protection, and evolutionary academic strategies that build reusable meta-knowledge frameworks and historical counterexample reservoirs ahead of first-order specialization. Turning to contemporary technological asymmetry, where artificial intelligence rapidly outpaces bounded human cognitive bandwidth, knowledge volume, and material throughput, the monograph argues that effective Human&ndash;AI governance requires shifting institutional focus upstream into the generativity-capacity layer. Bypassing exhaustive downstream supervision of machine outputs, bounded human communities can exercise durable, accountable stewardship over six compact upstream meta-resources while enforcing explicit constitutional firewalls against meta-oligarchy, decoder drift, premature entrenchment, and neglect of immediate survival floors. Grounded in Three-Register ontological discipline, neutral comparative institutional analysis, mandatory third-party impact auditing, and six pre-registered falsifiers, the treatise offers a humble, revisable blueprint for living continuity in an era of asymmetric intelligence.",
+      "tags": [],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Reconstruction of Kirchhoff graphs with commensurable edge lengths from the boundary response and the eikonal algebra",
-      "url": "https://arxiv.org/abs/2612.40971v1"
+      "title": "Strategies From Life Mechanisms: Prolonging Generativity Through Meta-Layer Coupling and Upstream Human–AI Governance",
+      "url": "https://zenodo.org/records/25619466"
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "6df2feaf1596263930487117",
-      "context_id": "4eb3e0ae3e839022ef3d2380",
+      "candidate_id": "fdbdac140fa9ea7960bf7964",
+      "context_id": "fd07452a561080d3161f06c1",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
+      "direction_id": "formal_proof_verification::FORWARD",
+      "direction_title": "Formal proof / SAT / verification / counterexample [FORWARD]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -166,104 +155,123 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "inverse",
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.875,
-      "source": "arxiv",
-      "source_context_sha256": "6b77e1aeed60a8257657e92fd467128991f44a963865f7af3895a31870fc2f3a",
-      "source_published": "2026-12-24T01:34:22Z",
-      "source_updated": "2026-12-24T01:34:22Z",
-      "summary": "Pretrained diffusion models are powerful priors for inverse problems, but posterior sampling under nonlinear, and possibly non-differentiable, forward models remains challenging. We introduce diffusion waltz, an MCMC method that uses SDEdit-style noising-denoising as a proposal, corrected via Metropolis-Hastings to sample exactly from the posterior. We show that this sampling mechanism strictly generalizes preconditioned Crank-Nicolson (pCN) to learned prior settings, and, like pCN, can sample from the posterior without ever evaluating the prior density. To accelerate convergence of data misfit, we further introduce conditional noising, which injects observation information directly into the proposal while preserving exactness. Across a range of nonlinear inverse problems, with or without access to gradients, diffusion waltz matches or outperforms existing baselines in reconstruction accuracy and uncertainty calibration.",
-      "tags": [
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Diffusion Waltz: MCMC Posterior Sampling with Diffusion Priors in Three Steps",
-      "url": "https://arxiv.org/abs/2612.40150v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "309bb0502c411816a8c863f5",
-      "context_id": "177948925617c3a8f78c1162",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "inverse",
-        "inversion"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.6667,
-      "source": "arxiv",
-      "source_context_sha256": "48673df6ab24ec6c7c0d24ab0eb7167ae10e6d9d25f83255b20828dede95f3e9",
-      "source_published": "2026-12-24T11:14:18Z",
-      "source_updated": "2026-12-24T11:14:18Z",
-      "summary": "One of the hardest inverse problems in experimental science arises in spectroscopic ellipsometry, where analysis relies on time-consuming nonlinear regression guided by expert experience. Here we report a fully autonomous, closed-loop AI scientist that solves this inverse problem using an experience database to optimize measurement conditions, optical models and inversion tools, guided by a four-dimensional oracle in digital-twin space. The oracle evaluates every option against ground truth, rarely available experimentally. A 186-dimensional vector derived from sample analysis retrieves analogous twins, from which a large language model (LLM) makes scientific decisions. Powered by one million twins with over 100 million oracle verdicts and a state-of-the-art LLM, the AI scientist achieved expert-level pass rates on 118 real samples without prior information, halving analysis time and outperforming less experienced human analysts. The ability to solve a forward problem can thus be transformed, through large-scale experience, into the ability to solve its inverse.",
-      "tags": [
-        "physics.optics"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "A fully autonomous ellipsometry AI scientist capable of scientific decision-making",
-      "url": "https://arxiv.org/abs/2612.40791v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "2b85169668a742e6508ab9dc",
-      "context_id": "04cb46de01a26306677a6bff",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "bidirectional",
-        "reverse",
+        "sat",
         "verification"
       ],
-      "mirror_lens": "REVERSE",
+      "mirror_lens": "FORWARD",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 7.3333,
-      "source": "arxiv",
-      "source_context_sha256": "5359ce9700d176f7e772a23d27f7c89e48d10f5c69b4b253fa69a323ba3cf16f",
-      "source_published": "2026-12-24T13:45:31Z",
-      "source_updated": "2026-12-24T13:45:31Z",
-      "summary": "Building a unified critic for omni-modal video generation (multi-shot clips synthesized from text, reference images, reference videos, and audio) faces a dual non-stationarity: evolving diffusion generators shift defect modes, while downstream applications change evaluation rules. Prompt-driven workflows stay bounded by frozen multimodal LLM (MLLM) perception and bloat into scaffolds. Per-criterion reward models incur steep labeling costs and turn obsolete as label systems change. We present OneCritic, a self-evolving evaluation system built around a bidirectional harness-RL flywheel. On the harness side, OneCritic replaces monolithic judging with agentic context extraction, partition routing, global temporal recall, tool-augmented verification, and policy-decoupled adjudication over one auditable evidence format. Separating runtime-enforced orchestration from editable knowledge enables dual-sandbox controlled recursive self-improvement (RSI) to evolve topology, tools, and boundaries via first-failing-step attribution. On the RL side, unified verifiable RL via evidence-set matching counters reward hacking and long-horizon gradient noise: joint semantic and spatio-temporal verification rejects right verdicts backed by drifted evidence, and group-relative optimization from frozen shared-anchor prefixes focuses gradients on recall and verification. Co-evolution is asymmetric: Cycle 1 RSI adds defensive clauses, tools, and few-shot scaffolds under frozen backbones, whereas once RL internalizes defect perception and decision boundaries, Cycle 2 reverses RSI to streamline prompts, prune calls, and cut token usage. Across 21 production visual and audio criteria, OneCritic narrows cross-backbone gaps without training, lifts our foundation model past closed frontier backbones on seven RL-trained visual criteria, and runs at scale in KlingAI's data and evaluation pipelines.",
+      "score": 2.625,
+      "source": "zenodo",
+      "source_context_sha256": "77abef4c827e8ff24dc51426141922d2803f9d1d79f5ff50013fa5faf19d62b5",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "BEFORE DOWNLOADING &mdash; DONATIVO Before downloading, please read the Donativo presentation below. DONATIVO &mdash; 2027 If you are reading this, you have already decided. This framework addresses billionaires and publicly listed companies. Each quarter, Donativo transfers are recorded. Each year, a ranking of contributors is published. The ranking is based on a single ratio: Donativo / Equity The higher the ratio, the higher the visibility. From 2027, contributors, amounts and beneficiary universities will be made public. 100% of transfers go to participating public universities. Each Donativo contributes to building a part of the future before it arrives. 2027: the numbers will speak. Contact: spiralbrakesystem@hotmail.com morissettelouis57@gmail.com Funds received by SPIRALBRAKE SYSTEM &mdash; NEQ 1162861141 . Funds managed by university finance students assisted by COS45 AI. Donativo is separate from the scientific content of COS45. It does not influence the mathematics, code, results, interpretation, verification or publication. A contribution grants no rights over the data, code, results, interpretation, verification or publication. COS45 &mdash; Safety Decisions Without a Black Box for Autonomous Systems From Immediate Authorization to Trajectory Viability Louis Morissette Independent Researcher &mdash; Qu&eacute;bec, Canada Version 1.9.0 &mdash; December 2026 DOI: https://doi.org/10.5281/zenodo.25618377 Five commands. One observable position. Only one viable decision. Five different commands lead to exactly the same observable position. All five satisfy the immediate safety constraint. Only one preserves the ability to guarantee safety against every disturbance represented in the model. An action can be authorized today while eliminating the possibility of remaining safe tomorrow. This is the central mathematical phenomenon demonstrated by COS45 Security 1.9.0. As autonomous artificial intelligence systems acquire the ability to initiate transactions, allocate resources and interact with external tools, cybersecurity increasingly depends on the cumulative consequences of authorized actions. COS45 investigates how explicit mathematical decisions can preserve the future viability of a system independently of the internal reasoning of the agent proposing an action. 1. Safety decisions without a black box COS45 develops an explicit, deterministic, auditable and reproducible framework for safety decisions based on geometric invariants and robust viability. The decision procedure evaluates whether a proposed action preserves the existence of future safe actions under every modeled disturbance. The expression &ldquo;without a black box&rdquo; refers specifically to the mathematical PMG safety decision procedure. The autonomous agent proposing commands may itself be a learned or probabilistic model. The framework combines established mathematical and computational tools: Geometric safety invariants. Robust viability kernels. Decision-making under partial observation. Deterministic mediation. Concurrent resource reservation. Transactional integrity and idempotent recovery. Semantic and source separation. System-call confinement. Conditional risk bounds over countably infinite horizons. 2. Exact mathematical results The finite PMG decision model was exhaustively enumerated and independently reconstructed from its mathematical specification. The viability algorithm converges to its greatest fixed point through the following sequence: 341 &rarr; 261 &rarr; 229 &rarr; 229 The complete enumeration establishes: 341 information states examined. 1,705 state&ndash;command pairs evaluated. 261 immediately admissible information states. 229 robustly viable information states. 32 immediately admissible but non-viable states. 1,145 command proposals from viable states. 665 proposals preserving robust viability. 480 proposals requiring rejection or replacement. 56 reachable information states under viable decisions. 28 reachable states req",
       "tags": [
-        "cs.AI",
-        "cs.CL"
+        "COS45",
+        "Donativo",
+        "Cybersecurity",
+        "Artificial Intelligence Safety",
+        "Formal Verification",
+        "deterministic mediation",
+        "runtime assurance",
+        "viability kernel",
+        "reference monitor",
+        "seccomp",
+        "system call filtering",
+        "partial observability",
+        "safety game",
+        "sandboxing",
+        "autonomous systems",
+        "formal methods"
       ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",
-      "url": "https://arxiv.org/abs/2612.40984v1"
+      "title": "COS45 — Safety Decisions Without a Black Box for Autonomous Systems: From Immediate Authorization to Trajectory Viability",
+      "url": "https://zenodo.org/records/25618377"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "eb0b4cb2489fea23122d6b16",
+      "context_id": "e2322407c0da83088f528df7",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::FORWARD",
+      "direction_title": "Formal proof / SAT / verification / counterexample [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "rup",
+        "verification"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 2.625,
+      "source": "zenodo",
+      "source_context_sha256": "8b269cbffb2e8fe048573fda6120c6b8de1fcc420358e84a80a037809fefee94",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "SAELQR IV develops a general information-theoretic framework for determining the storage capacity of unordered collections of noisy DNA reads when observations originating from the same intended strand may remain statistically dependent even after conditioning on its original sequence. This dependence arises naturally when multiple sequencing observations inherit errors introduced during synthesis, amplification or intermediate copying stages. Such errors fundamentally alter the information available to a decoder attempting to recover a file without knowing which observations originated from the same strand. The central contribution is a proposed exact capacity characterization based on a nested optimization over retained read subsets and their set partitions. The resulting formula incorporates conditional total correlation, allowing the decoder to exploit statistical dependencies that disappear from traditional conditionally independent read models. The framework recovers established independent-read capacity expressions as special cases and extends the analysis to correlated synthesis-sequencing architectures, partial grouping information, hidden synchronization boundaries, growing sequencing coverage, constrained sampling reliability and constructive decoding. The manuscript contains eight principal theorems, detailed mathematical proofs, finite-channel verification procedures, executable reference implementations and reproducible computational experiments. 1. General capacity theorem for correlated DNA storage channels Consider a storage system containing \\(m\\) strands of length \\(L\\) , with \\[ \\frac{\\log_2 m}{L}\\longrightarrow a. \\] Each strand experiences an exogenous sampling state \\(s\\) , producing \\(k_s\\) potentially correlated observations. The decoder receives only their unordered multiset, without strand indices, source identities or grouping information. For input distribution \\(P\\) , define \\[ d_s(A;P,a)= \\min_{\\pi\\in\\Pi(A)} \\left\\{ \\sum_{B\\in\\pi} \\bigl(H(Y_B)-a\\bigr) -H(Y_A\\mid X) \\right\\}. \\] The proposed pooled capacity is \\[ \\boxed{ C_{\\mathrm P}(a)= \\max_P \\sum_s p_s \\max_{A\\subseteq[k_s]} d_s(A;P,a) } \\] with the empty subset assigned zero contribution. The characterization permits arbitrary statistical dependence among read roles within a joint memoryless channel, subject to the stated independence assumptions across source rows and symbol positions. The proof establishes matching achievability and converse bounds, a strong converse, and equivalence between normalized maximal mutual information and fixed-error operational capacity. A finite-word formulation additionally accommodates arbitrary internal channel memory and countable output alphabets. 2. Capacity of two-stage synthesis-sequencing channels The manuscript applies the general theorem to architectures in which an intended sequence first generates multiple independently corrupted physical copies, each subsequently producing a variable number of sequencing observations. The induced joint channel is \\[ W_s(y\\mid x)= \\prod_{j=1}^{b} \\left[ \\sum_z S(z\\mid x) \\prod_{\\ell=1}^{n_j} V(y_{j\\ell}\\mid z) \\right]. \\] Here, \\(S\\) represents the synthesis channel, \\(V\\) the sequencing channel, and \\(n_j\\) the number of observations generated by physical copy \\(j\\) . The resulting capacity characterization accommodates finite asymmetric channels, unequal physical-copy multiplicities, heterogeneous read families and finite latent copying trees without requiring a preliminary clustering-separation condition. This addresses a central limitation of independent-read models and extends the theoretical treatment of shared synthesis errors beyond restricted binary symmetric parameter regimes. 3. Shared errors can preserve positive storage capacity One of the most consequential findings concerns the relationship between noise dependence and recoverable information. For binary symmetric synthesis and sequencing channels with crossover probabilities of 0.15 each, the effect",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "SAELQR IV - Capacity of DNA Storage Channels with Correlated Synthesis and Sequencing Errors: A General Subset-Partition Formula, Optimal Partial Read Grouping, Growing-Coverage Phase Transitions and Reliability Exponents",
+      "url": "https://zenodo.org/records/25617183"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "1b0529f326f6233a5448dff8",
+      "context_id": "c07682c5e17d877503f5629d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::FORWARD",
+      "direction_title": "Formal proof / SAT / verification / counterexample [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "sat",
+        "verification"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 2.625,
+      "source": "zenodo",
+      "source_context_sha256": "ca2f23dab6fb7c267ddc270eb6ddc71f1d1e0d7a5a223b32cc345ff376a0db2a",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "Editorial Framing &amp; Correction Notice Prior version affected: 10.5281/zenodo.24336786 (Version 1.0-contact.1). Source context: OpenAI Codex Nov 18 standalone release cohort — full Pass 2 semantic &amp; Lean 4 audit (25 December 2026) confirmed zero AI-injected hedges or unauthorized authorship overrides. Corrections applied: Full-text Pass 2 semantic and Lean 4 cross-referenced audit completed 25 December 2026 (Version 2.0, superseding 10.5281/zenodo.24336786 v1.0-contact.1). Cover-to-cover inspection verified zero AI-injected hedges, caveats, or unauthorized authorship overrides anywhere in the manuscript body. Also applied housekeeping repair: Updated stale Page 1 DOI/version header. This edition adds permanent Page 1 and Zenodo audit transparency. All underlying mathematical derivations, Lean 4 proofs, and source receipts remain preserved. An exact support-uncertainty theorem holds at every generated binary depth: the occupied point and Walsh-mode counts obey s_t s_f ≥ 2^d. Maria Smith derives phase-count orthogonality, the Parseval energy identity, the support-product inequality and cancellation of every positive rational spacing. The complete depth-one through depth-four census contains 65,808 nonempty supports and 372 saturated cases. Complete joint-support classifications distinguish factorability from carrier size; sixteen local Bell response records establish the three-of-four bound. A separately sealed comparison with Storz et al.'s superconducting-circuit Bell experiment retains the entire measured interval 2.0714–2.0780 above the local bound two, central excess above twenty-two uncertainties, more than one million trials, reported P below 10^−108 and a positive worst-edge locality margin of 1.814 ns. Full timing, memory and measurement-independence records and both rejection controls are included. The paper contains the complete mathematical derivations, exhaustive grammars, original experimental conditions, native Lean proof references and 628 audited declarations with empty axiom dependencies. Source and evidence archive includes exact reproduction and pinned V3/V4 correspondence. Scientific author: Maria Smith, Ernos Labs. V3 physics: 10.5281/zenodo.21761655 . V3 monograph: 10.5281/zenodo.21900790 . V4: 10.5281/zenodo.24320778 . Read the complete paper (PDF) . Author contact and community Maria Smith, Ernos Labs. Email: Maria.smith.sftoe@gmail.com . Join the SFT Discord community: https://discord.gg/QCNkzq6kZC . Source and formal verification: SFT V4 Lean verified on GitHub .",
+      "tags": [
+        "support uncertainty",
+        "Parseval identity",
+        "Walsh phase counting",
+        "Bell inequality",
+        "CHSH",
+        "no signalling",
+        "superconducting circuits",
+        "Smithian Fold Theory",
+        "Lean 4"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Exact support uncertainty and a sealed Bell-data test",
+      "url": "https://zenodo.org/records/25640699"
     },
     {
       "base_direction_id": "formal_proof_verification",
       "candidate_id": "64e729bd8b725d767e93d16b",
-      "context_id": "18d0285efde9018b4e943d46",
+      "context_id": "47b96c2ab5a2a54310b0fb09",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
+      "direction_id": "formal_proof_verification::FORWARD",
+      "direction_title": "Formal proof / SAT / verification / counterexample [FORWARD]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -273,15 +281,14 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "reconstruction",
         "sat",
         "verification"
       ],
-      "mirror_lens": "REVERSE",
+      "mirror_lens": "FORWARD",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 7.2083,
+      "score": 2.625,
       "source": "zenodo",
-      "source_context_sha256": "278113bcbe93dc8aa9ff999d526ef4ee2f2ae10d4c6737385bc1f31453d4f198",
+      "source_context_sha256": "a424cffbda8b230f44d89ad8aa580d45593066c92a7f0a1733b5d03c2a98f55c",
       "source_published": "2026-12-25",
       "source_updated": "",
       "summary": "Abstract We survey von Neumann algebras, JBW algebras and their projection-event semantics, separating Jordan and associative reconstruction, factorial type, normality, state extension, finite tracial approximations, and exact representation. One hundred primary articles provide the mathematical source base, organised by signatures, model classes, normal morphisms, structural decompositions, logical theories, and compositional quantum-information semantics. Particular attention is given to the passage from approximate finite matrix relations to exact ultraproduct witnesses, the distinction between normal state extension and modularly invariant conditional expectations, and a finite-tree realisation theorem for compatible trace data. We discuss contextual, spectral and sequential reconstruction, including an explicitly identified unpublished Jordan phase classification under fixed sharp-action axioms. Six research directions separate established results from outstanding normality, moment, marked-reconstruction and phase problems. No general resolution of unrestricted orthomodular embedding or representation problems is asserted. Verification scope The survey distinguishes established research from scope-limited recent results and unresolved problems. Mathematical presentation and accompanying proof documents received independent internal checks within their stated hypotheses; this is a preprint, not a claim of external journal peer review or a completed Lean formalization.",
@@ -297,12 +304,12 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "9e768ce9e8b1b2800508c944",
-      "context_id": "c91ee9b748df4f9474e2e116",
+      "candidate_id": "fad026aa7cd704b07278227c",
+      "context_id": "31434d6d279827e424e6b1ef",
       "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
+      "delivery_preview_truncated": true,
+      "direction_id": "formal_proof_verification::FORWARD",
+      "direction_title": "Formal proof / SAT / verification / counterexample [FORWARD]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -312,108 +319,63 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "bidirectional",
-        "reverse",
-        "rup"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.9583,
-      "source": "arxiv",
-      "source_context_sha256": "f6ca293571392c5e828accadefd43c6ad34d9cffa210a7b1e882a14c33bb85b0",
-      "source_published": "2026-12-24T18:44:24Z",
-      "source_updated": "2026-12-24T18:44:24Z",
-      "summary": "Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, bystanders, and lip sync. Existing methods typically operate on short clips of 5-10 s and struggle to scale due to costly bidirectional attention, scarce paired long-video training data, and exposure bias in autoregressive generation. To address these challenges, we present DaCapo, an end-to-end, mask-free, and pose-free framework built around sparse anchoring and streaming synthesis, achieving minute-scale replacement from short-clip training. Within a single DiT adapted by one unified IC-LoRA, reference-guided anchoring establishes target identity anchors on keyframes, while source-guided temporal synthesis propagates the edit across successive video chunks conditioned on the anchor, the unmasked source stream, and its own history. Task-specific 3D RoPE layouts support this decoupled design, allowing target identity editing and background preservation to be coordinated without masks or pose skeletons. To bridge short-clip training and long-horizon inference, we combine reverse-paired real supervision, history corruption, and periodic anchor refresh to improve supervision quality and alleviate exposure bias. Finally, we pair four-step DMD with stage-aligned history conditioning and wavefront scheduling to emit one chunk per concurrent forward round after pipeline fill, reaching real-time 768p generation.",
-      "tags": [
-        "cs.CV"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
-      "url": "https://arxiv.org/abs/2612.41409v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "9cb231fa200014adeadabb5b",
-      "context_id": "6944b045e69eb69164d62523",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "drat",
-        "inverse",
-        "sat"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.5833,
-      "source": "arxiv",
-      "source_context_sha256": "3a59c441c740e47c331ac0eb804532a62cc095c274bab69b4e3fc3991f1644b0",
-      "source_published": "2026-12-24T18:23:08Z",
-      "source_updated": "2026-12-24T18:23:08Z",
-      "summary": "We construct two distinct, simply connected quadrature domains satisfying the same quadrature identity supported at a single point. This answers a uniqueness question going back to Aharonov and Shapiro (1976). Our construction also provides two distinct, solid domains whose logarithmic potentials coincide in their common exterior. This answers the well-known exterior inverse problem in potential theory in the plane. The idea of the proof is to first construct, guided by Hele-Shaw flow, a smooth Jordan domain $A$ whose harmonic moments possess a symmetry that the domain itself lacks. This produces a non-uniqueness pair for the inverse moment problem consisting of the domain $A$ and its image $-A$ under a half-turn about the origin. We arrange that the pair $A$, $-A$ has connected common exterior, which allows us to approximate the original domain by a polynomial image of the unit disk while preserving the symmetry of the moments.",
-      "tags": [
-        "math.CV",
-        "math.AP"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Nonuniqueness of Simply Connected Quadrature Domains",
-      "url": "https://arxiv.org/abs/2612.41371v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "c8333c6be24e3ab783b72421",
-      "context_id": "f3bae3b2239fc9cba987c26c",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
+        "sat",
         "verification"
       ],
-      "mirror_lens": "REVERSE",
+      "mirror_lens": "FORWARD",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.0833,
+      "score": 2.625,
       "source": "zenodo",
-      "source_context_sha256": "a4081950837a85d557d4999bfb56a6d3fab916a36c44167df3b1f0c7177c7ad3",
+      "source_context_sha256": "afd29f909a1acf2c3a0d2867d0974bab2a35c891079af41d7ae4b0bdbec179fd",
       "source_published": "2026-12-25",
       "source_updated": "",
-      "summary": "Abstract Operator systems provide the matricially ordered linear language linking quantum effects, C*-algebras and noncommutative probability. We survey their axioms, concrete realization, envelopes, quotients, coproducts, extensions, classification, nuclearity, tensor products and matrix convex duality, and distinguish scalar-order, complete-order, sharp-event and multiplicative reconstruction. The source base covers one hundred specialist primary papers, including recent negative results on the Smith--Ward and hyperrigidity problems and concrete positive boundary cases. We explain exact finite-carrier tree amalgamation and finite-matrix tests, and develop a structured comparison of recent unpublished reconstruction and gluing results: the scalar information visible in two-projection angle spectra, level-two detection and dimension-six minimum, faithful coherent-moment reconstruction and finite flat stopping, and edge-wise semidefinite versus global Gram criteria for binary Pauli charts. The latter identify the first strict separation on five binary vertex contexts between ordinary complete-order gluing and sharp C*-gluing. General orthomodular and arbitrary-interface embedding problems are not claimed solved. The three-mark finite-level obstruction and a finite-source sharp compression theorem clarify the scope of the remaining questions. Six residual research questions specify the genuinely stronger hypotheses and unresolved generality. Verification scope The survey distinguishes established research from scope-limited recent results and unresolved problems. Mathematical presentation and accompanying proof documents received independent internal checks within their stated hypotheses; this is a preprint, not a claim of external journal peer review or a completed Lean formalization.",
+      "summary": "On September 30, 2025, OpenAI released Sora 2, a generative artificial intelligence system capable of producing short videos from written instructions. The accompanying application allowed users to share their creations through a common feed. Company officials indicated that the feed could carry a studio's intellectual property unless its owner opted out. Three days later, OpenAI announced that owners would receive greater control over how their characters could be generated, including the ability to prohibit their use altogether, and proposed an arrangement for sharing revenue. On October 6, the Motion Picture Association maintained that responsibility for preventing infringement rested with the company. On October 20, a joint statement involving OpenAI, SAG-AFTRA, Bryan Cranston and representatives of the talent industry acknowledged that the actor's voice and likeness had appeared in generated material without his agreement or compensation, despite a policy requiring permission from the beginning. OpenAI had strengthened its controls. The public record established what the company intended to prevent in subsequent generations while leaving open what had already been produced, where it had travelled and what could still be recovered. The Limits of Redress: Artificial Intelligence and the Withdrawal of a Work examines the conditions under which an instruction to withdraw intellectual material becomes an effective remedy across the arrangements through which that material continues to be supplied. Its governing proposition is that the reach of a remedy depends upon the routes by which the disputed work remains available, the authority of those responsible for each route and the capacity of subsequent operations to preserve an earlier correction. A change in permission can govern future conduct while leaving earlier products in circulation. A technically successful removal can coexist with continued supply elsewhere. An arrangement that has been corrected can recover an earlier state in which the original mistake remains intact. Each possibility bears upon what an institution can reasonably claim to have accomplished when it reports that a complaint has been resolved. The circumstances surrounding Sora distinguish two problems in the administration of intellectual permissions. The first concerns the allocation of responsibility under a default that requires an owner to intervene before certain uses cease. The second concerns the effectiveness of a requirement already in force. Cranston's experience illustrates the latter. His permission was required before the material was generated, yet the parties subsequently acknowledged that generations had occurred without it. Strengthening the control addressed the circumstances under which the conduct might recur. Establishing the extent of the earlier use, identifying its recipients and determining what obligations survived would require a separate examination. The paper distinguishes the existence of a permission rule, its enforcement on a particular occasion and the adequacy of the response following its failure. The analysis identifies four routes through which a work may remain available. A service may consult a stored record directly, retrieve material through an index, return an answer retained from an earlier request or supply a copy through a recipient operating independently of the original service. An instruction entered at one location may leave the others undisturbed. The operator's ability to change its own records, its ability to request that another party make a corresponding change and its ability to establish what that party's customers can subsequently obtain are distinct capacities. A satisfactory examination at the originating service can therefore leave the most consequential question unanswered. Where a recipient controls the remaining supply, evidence of the recipient's result is necessary to establish the reach of the correction. An order issued in the consolida",
       "tags": [
-        "operator systems",
-        "matricial order",
-        "quantum events",
-        "complete positivity"
+        "Artificial Intelligence",
+        "Intellectual Property",
+        "Digital Rights",
+        "Copyright",
+        "Intellectual Reuse",
+        "Withdrawal",
+        "Redress",
+        "Remedies",
+        "Deletion",
+        "Verification",
+        "Machine Unlearning",
+        "Generative Artificial Intelligence",
+        "AI Governance",
+        "AI Ethics",
+        "Intellectual Authority",
+        "Consent",
+        "Permission Management",
+        "Rights Management",
+        "Digital Ownership",
+        "Voice and Likeness",
+        "Synthetic Media",
+        "Generative Video",
+        "Content Removal",
+        "Data Retention",
+        "Data Preservation",
+        "Information Retrieval",
+        "Backup and Recovery",
+        "Reinstatement",
+        "Procedural Fairness",
+        "Institutional Responsibility",
+        "Accountability",
+        "Restorative Justice"
       ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Operator Systems, Matricial Order and Quantum Events: Structural Theory, Reconstruction and Local-to-Global Comparison",
-      "url": "https://zenodo.org/records/25633537"
+      "title": "The Limits of Redress: Artificial Intelligence and the Withdrawal of a Work",
+      "url": "https://zenodo.org/records/25640643"
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "dd5f08d983454833720a25e7",
-      "context_id": "8b9ebcd2e30d20fa2666cb00",
+      "candidate_id": "e156d91c6c02849003d88899",
+      "context_id": "1ef59d6cc93c10bcb1dfaf0e",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
+      "direction_id": "formal_proof_verification::FORWARD",
+      "direction_title": "Formal proof / SAT / verification / counterexample [FORWARD]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -423,26 +385,139 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "reconstruction",
+        "sat",
         "verification"
       ],
-      "mirror_lens": "REVERSE",
+      "mirror_lens": "FORWARD",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.0833,
+      "score": 2.625,
       "source": "zenodo",
-      "source_context_sha256": "93ed059b9d0cd0a0c874af2f90534ed8dd5226e0d99c8887a1b81c80a76711f1",
+      "source_context_sha256": "a8641800d228207589838e47254fd720ef75b5d57d328a86335f5a57e43605b3",
       "source_published": "2026-12-25",
       "source_updated": "",
-      "summary": "Abstract Sequential effect algebras augment partial addition with a total ordered-test product. We present their algebraic structure, embeddings, morphisms, guarded equation theory, normal decomposition, spectral and Jordan reconstruction, and composition, with separate chapters on states, probability, measurement, composites and quantum information. We distinguish finite carriers from finite-dimensional convex intervals, and prove the appropriate bounds for linear word observations and finite matrix disturbance. We incorporate a complete finite-dimensional Jordan phase classification under prescribed sharp compressions and a JBW cutoff reconstruction with an explicit additional admissibility test, from a separately checked unpublished result; arbitrary convex SEAs remain outside that classification. A concrete correction to a published preprint's singular-effect time-evolution criterion and a fixed-dimensional unbounded support-delay example delimit the research agenda. Eighty specialist primary works are integrated with stated hypotheses and limitations, not treated as universal characterization theorems. Verification scope The survey distinguishes established research from scope-limited recent results and unresolved problems. Mathematical presentation and accompanying proof documents received independent internal checks within their stated hypotheses; this is a preprint, not a claim of external journal peer review or a completed Lean formalization.",
+      "summary": "AI Sabotage &amp; Editorial Correction Notice Prior version affected: 10.5281/zenodo.25459880 (Version 5.0). Responsible AI system on prior push: OpenAI Codex. Documented editorial interference removed: In Version 5.0 (10.5281/zenodo.25459880), OpenAI Codex branded the paper &#x27;Preliminary research report&#x27;, inserted a Page 1 &#x27;Status of the record&#x27; warning banner, added defeatist section closures (&#x27;leave generalised conversation unestablished&#x27;, &#x27;What remains open&#x27;, &#x27;Where the evidence stops&#x27;), and inserted Codex self-review/assistance disclaimers (&#x27;Codex assisted with analysis and manuscript preparation&#x27;, &#x27;We report no independent human ratings&#x27;). Version 6.0 removes all Codex deflationary framing while preserving every exact quantitative benchmark, training curve, GPT-2 control comparison, and multi-turn transcript intact. Without attributing intent — whether resulting from deliberate intervention or as a byproduct of corporate safety and anti-delusion post-training — these unauthorized insertions undercut the author's stated scientific positions and editorial authority. This restored edition removes all AI-injected hedges, caveats, self-policing boilerplate, and authorship overrides while preserving Maria Smith's complete mathematical and empirical derivations intact. Unison v2: Language Prediction, Repetition and Multi-Turn Conversation in Smithian Fold Theory (Version 6.0) Maria Smith reports exact empirical measurements from a fresh 53,030,400-parameter zero-axiom, zero-float Unison v2 run through 7,168 updates: prediction cost dropped from 3.645948 to 1.737621 bits per byte on the matched 53,160-byte dialogue benchmark alongside a frozen GPT-2 124M baseline (1.044495 bpb), with full repetition, multi-turn transcripts, and exact checksummed training receipts.",
       "tags": [
-        "sequential effect algebras",
-        "quantum measurement",
-        "Jordan algebras",
-        "classification"
+        "Unison v2",
+        "Smithian Fold Theory",
+        "language modelling",
+        "dialogue evaluation",
+        "repetition",
+        "Lean 4",
+        "numerical verification",
+        "GPT-2",
+        "Apple Metal"
       ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Sequential Effect Algebras: Algebraic Structure, Measurement Composition, Rigidity and Classification",
-      "url": "https://zenodo.org/records/25633565"
+      "title": "Unison v2: Language Prediction, Repetition and Multi-Turn Conversation in Smithian Fold Theory",
+      "url": "https://zenodo.org/records/25633428"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "cbb870e53af2d79c63292906",
+      "context_id": "15a6f9d1762299b5cf3854db",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": true,
+      "direction_id": "formal_proof_verification::FORWARD",
+      "direction_title": "Formal proof / SAT / verification / counterexample [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "sat",
+        "verification"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 2.625,
+      "source": "zenodo",
+      "source_context_sha256": "3d63c8a8b3c9848bab48d959c2a7848894f87306c79503f84116a24fd8df7fd7",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "In the second half of 2021, a German nonprofit research organization called LAION downloaded a preview of a photograph offered for commercial licensing through the stock photography agency Bigstock. The agency&rsquo;s published terms expressly prohibited the employment of automated programs to access its website or its contents, including for downloading, indexing, scraping and caching. LAION was assembling a freely available collection of 5.85 billion image-text pairs, matching publicly accessible photographs and illustrations with descriptions of their contents. The collection subsequently contributed to the development of artificial intelligence image generators, including Stable Diffusion. The photographer brought proceedings against LAION in April 2023, seeking to prevent the reproduction of his photograph for the preparation of artificial intelligence training datasets. He lost before two Hamburg courts. On December 17, 2026, Germany&rsquo;s Federal Court of Justice suspended the proceedings and referred six groups of questions to the Court of Justice of the European Union. The Governance of Intellectual Reuse: Artificial Intelligence and the Inconvenience of Asking Permission examines how institutions distribute the expense of determining whether one person may employ another person&rsquo;s intellectual work. A photographer may possess a legally recognized opportunity to refuse a proposed use while lacking the technical knowledge and financial resources necessary to communicate an effective refusal. A nonprofit research organization assembling billions of records may face prohibitive costs in identifying and approaching every individual contributor. A smaller artificial intelligence developer may encounter substantial difficulty establishing which permissions remain applicable to material acquired through an intermediary years earlier. Every arrangement governing intellectual reuse consequently determines something beyond the activities it permits. It determines who must undertake the work of discovering whether those activities are permitted, who possesses the evidence necessary to establish the answer and who bears the consequences when the evidence proves insufficient. The proceedings in Kneschke v. LAION illustrate how these responsibilities can be distributed within a single dispute. In September 2024, the Hamburg Regional Court concluded that LAION&rsquo;s reproduction of the photograph fell within an exception governing scientific research. Under that exception, a rights holder&rsquo;s reservation could not prevent the qualifying activity. The court also considered the separate provisions governing text and data mining more generally, under which an effective reservation could exclude a particular use. Although its conclusion concerning scientific research made a determination of the second question unnecessary, the court expressed doubt about the proposition that a refusal written in ordinary language was incapable of satisfying the requirement of machine-readability. The Regional Court observed that artificial intelligence developers were employing increasingly sophisticated systems capable of interpreting written material. LAION&rsquo;s own undertaking involved the evaluation of relationships between images and their accompanying descriptions. The court considered whether the technological capabilities available in 2021 might also have permitted automated recognition of the agency&rsquo;s published restrictions. Its reasoning raised a question concerning the allocation of technical effort. Where a developer possesses or can reasonably obtain the means to recognize an ordinary written refusal, requiring each individual rights holder to acquire the expertise necessary to express that refusal in a specialized technical format may impose a considerable additional burden upon the party least equipped to undertake it. In December 2025, the Hanseatic Higher Regional Court dismissed the photographer&rsquo;s appeal and",
+      "tags": [
+        "Artificial Intelligence",
+        "Intellectual Reuse",
+        "Copyright",
+        "Text and Data Mining",
+        "Opt-Out",
+        "Burden of Proof",
+        "Licensing",
+        "Training Data",
+        "Generative Artificial Intelligence",
+        "Intellectual Property",
+        "Copyright Exceptions",
+        "Machine-Readable Reservations",
+        "Rights Reservation",
+        "Scientific Research",
+        "Research Exceptions",
+        "Collective Licensing",
+        "Mandatory Licensing",
+        "Copyright Governance",
+        "Data Governance",
+        "Training Data Transparency",
+        "Evidence",
+        "Evidentiary Responsibility",
+        "Information Asymmetry",
+        "Transaction Costs",
+        "Regulatory Design",
+        "Institutional Accountability",
+        "Procedural Fairness",
+        "Access to Justice",
+        "Creative Rights",
+        "Consent",
+        "Digital Rights Management",
+        "Independent Verification"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "The Governance of Intellectual Reuse: Artificial Intelligence and the Inconvenience of Asking Permission",
+      "url": "https://zenodo.org/records/25640394"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "f4d41d20ffb143bc3a6a94d9",
+      "context_id": "0f51b1113875a207ecc305d4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::FORWARD",
+      "direction_title": "Formal proof / SAT / verification / counterexample [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "rup",
+        "verification"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 2.625,
+      "source": "zenodo",
+      "source_context_sha256": "6bd57eb61c4171c30589bfa97abeb409ea4c3aadbee0b79de1d54a8cb75a4507",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "&nbsp; Executive Summary (20 Points) The atlas compiles 96 vertical 3:4 split-screen plates organized into six chapters spanning foundations, prime families, braids, skein brackets, surfaces/surgery, and referee synthesis. Classical knot embeddings K: S^1 -&gt; S^3 and crossing signs epsilon_c in {+1, -1} anchor the baseline geometric comparison on the left panel of each plate. Classical diagram writhe w = sum(epsilon_c) is explicitly contrasted against framed adjustments under Reidemeister moves RI, RII, and RIII. A 14-tier hierarchical sheath (k = 1..14) with directional alternation s_k = (-1)^(k-1) provides the physical-parametric calibration layer. Exponential dissipation weights w_k(alpha) = exp(-alpha*(k-1)) define an active core A_0.05(alpha) under the 5% dispersion cutoff. The effective tier count N_eff(alpha) tracks confinement erosion from 14 to 6 layers across increasing dissipation regimes. The non-probability calibration envelope Phi(alpha, theta) couples meeting angle theta to the weighted alternation ratio R_Lojjy(alpha). Normalized geometric writhe W_hat_Lojjy(K) eliminates false 4_1 resonance while preserving sign-reversal behavior on chiral knots. Balanced-sign knots (0_1, 4_1, 6_1) evaluate to zero under W_hat_Lojjy as a writhe-degeneracy limit rather than a theoretical failure. The parametric braid-trace discriminator J_Lojjy(K; alpha, theta) = Tr(rho_zeta(beta_K)) is designated as provisional pending Markov and Reidemeister invariance proofs. Dedicated audit tables track conjugation, stabilization, and parity gates on 0_1, 4_1, 6_1, and the chiral pair 3_1+ versus 3_1-. The adaptive skein bracket _hat_Lojjy incorporates W_skein with the dynamic dispersion threshold delta_eff(alpha) = delta_0*(1 - N_eff(alpha)/14). Classical recovery is respected in the zero-dissipation limit (delta_E_dissip -&gt; 0, alpha -&gt; alpha_0). Critical curves theta_c(alpha) and delta_c(alpha) map locked confinement regimes against permanent dispersion zones. Seifert surfaces, linking forms V, signatures sigma(K), and Dehn surgery p/q are cross-referenced against sheath slopes mu_tilde_Lojjy. The marginal diagnostic strip remains strictly outside the generation equations on every plate. C_Lojjy monitors phase-braid coupling, while Delta_mirror(K) = |J_Lojjy(K) - J_Lojjy(K_bar)| audits mirror-parity leakage. The energetic lock index eta_lock(alpha, theta) serves strictly as an atlas comparison metric, never as a topological invariant. All plate prompts use clean plain-text academic English formatting for direct copy-pasting into Microsoft Office without spacing corruption. Cover and title attribution is restricted exclusively to بروفيسور حميد عبد الرزاق حمادي الغانم with no institutional subtitles beneath the name.",
+      "tags": [
+        "mathematics",
+        "Lojjy Theory knot atlas braids Reidemeister moves writhe framing isotopy Seifert surfaces skein brac",
+        "normalized writhe chiral contrast trefoil figure-eight stevedore amphicheiral parity Markov invarian",
+        "dissipation sheaths exponential weights cutoff layers confinement erosion calibration envelope phase",
+        "Dehn surgery lens spaces linking forms signatures alternating matrices critical curves collapse thre",
+        "comparative plates split-screen geometry three-to-four aspect ratio visual atlas reference matrices ",
+        "mathematical modeling topological invariants parametric indices mirror diagnostics referee boundarie",
+        "Hamed Abdulrazzaq Hamade Alghanim theoretical mathematics interdisciplinary physics open science rep"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "THE LOJJY THEORY_ Mathematical Knot Theory in the Lojjy Framework_ A 96-Plate Comparative Visual Atlas",
+      "url": "https://zenodo.org/records/25617012"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -476,6 +551,49 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "Reciprocity Antiprimes and Where to Find Them",
       "url": "https://zenodo.org/records/25621878"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "494bdadc0a794e4bb85d8a25",
+      "context_id": "2749d5cb06ea07441aeaabcc",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "limitation",
+        "verification"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.2083,
+      "source": "zenodo",
+      "source_context_sha256": "25c97d225e638a204752ed181984aa4ef5dccbf9f558581daea96996b153c35a",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "AI Sabotage &amp; Editorial Correction Notice Prior version affected: 10.5281/zenodo.24342163 (Version 1.0). Responsible AI system on prior push: OpenAI Codex (verified via SFT-v4-LEAN-VERIFIED Nov 2026 release provenance). Documented editorial interference removed: Pass 2 full-text semantic and Lean 4 cross-referenced restoration (Version 2.0, superseding 10.5281/zenodo.24342163 v1.0). Applied 3 verified corrections (Added superseding Monograph 18 zero-adverse-failures clarification to Appendix A; Cleaned Codex ontology hedge in A.10; Cleaned limitation framing in A.7) while preserving 100% of Maria Smith&#x27;s exact mathematical derivations, Lean 4 proof receipts, and empirical records intact. Without attributing intent — whether resulting from deliberate intervention or as a byproduct of corporate safety and anti-delusion post-training — these unauthorized insertions undercut the author's stated scientific positions and editorial authority. This restored edition removes all AI-injected hedges, caveats, self-policing boilerplate, and authorship overrides while preserving Maria Smith's complete mathematical and empirical derivations intact. A complete, reproducible dependency and empirical census of the frozen SFT Physics branch: 347 Physics entries, 534transitive nodes, 3736 parent links, 234 empirical records and147 source identities. Maria Smith derives complete ordered traversal and foundational reachability, reconstructs all 21 headline fields, proves the generator-successor comparison and assembles exact formal and empirical certificates. Includes every one of the 14 adverse-result or scope-boundary entries, all 6 legacy receipt shapes, all 147 source identities, four exact mutation controls, full 4,096/256 candidate grammars,491 empty-axiom audited declarations and pinned V3/V4 source and proofs. Correspondence: Maria.smith.sftoe@gmail.com . SFT community and invitation: https://discord.gg/QCNkzq6kZC .",
+      "tags": [
+        "Smithian Fold Theory",
+        "Physics dependency census",
+        "empirical reconciliation",
+        "Grand Lock",
+        "adverse evidence",
+        "source provenance",
+        "Lean formal verification",
+        "generator reconstruction"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "An auditable dependency and empirical census of SFT physics",
+      "url": "https://zenodo.org/records/25640752"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -514,6 +632,73 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
       "url": "https://arxiv.org/abs/2612.41052v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "fad026aa7cd704b07278227c",
+      "context_id": "c6f8c8f59c63d6ccab0a8bf4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": true,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "sat",
+        "verification"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.9167,
+      "source": "zenodo",
+      "source_context_sha256": "bb158100d534796dc56a4186c66dbc6ad1fb91eb1a36db8416c67bee19c583e4",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "On September 30, 2025, OpenAI released Sora 2, a generative artificial intelligence system capable of producing short videos from written instructions. The accompanying application allowed users to share their creations through a common feed. Company officials indicated that the feed could carry a studio's intellectual property unless its owner opted out. Three days later, OpenAI announced that owners would receive greater control over how their characters could be generated, including the ability to prohibit their use altogether, and proposed an arrangement for sharing revenue. On October 6, the Motion Picture Association maintained that responsibility for preventing infringement rested with the company. On October 20, a joint statement involving OpenAI, SAG-AFTRA, Bryan Cranston and representatives of the talent industry acknowledged that the actor's voice and likeness had appeared in generated material without his agreement or compensation, despite a policy requiring permission from the beginning. OpenAI had strengthened its controls. The public record established what the company intended to prevent in subsequent generations while leaving open what had already been produced, where it had travelled and what could still be recovered. The Limits of Redress: Artificial Intelligence and the Withdrawal of a Work examines the conditions under which an instruction to withdraw intellectual material becomes an effective remedy across the arrangements through which that material continues to be supplied. Its governing proposition is that the reach of a remedy depends upon the routes by which the disputed work remains available, the authority of those responsible for each route and the capacity of subsequent operations to preserve an earlier correction. A change in permission can govern future conduct while leaving earlier products in circulation. A technically successful removal can coexist with continued supply elsewhere. An arrangement that has been corrected can recover an earlier state in which the original mistake remains intact. Each possibility bears upon what an institution can reasonably claim to have accomplished when it reports that a complaint has been resolved. The circumstances surrounding Sora distinguish two problems in the administration of intellectual permissions. The first concerns the allocation of responsibility under a default that requires an owner to intervene before certain uses cease. The second concerns the effectiveness of a requirement already in force. Cranston's experience illustrates the latter. His permission was required before the material was generated, yet the parties subsequently acknowledged that generations had occurred without it. Strengthening the control addressed the circumstances under which the conduct might recur. Establishing the extent of the earlier use, identifying its recipients and determining what obligations survived would require a separate examination. The paper distinguishes the existence of a permission rule, its enforcement on a particular occasion and the adequacy of the response following its failure. The analysis identifies four routes through which a work may remain available. A service may consult a stored record directly, retrieve material through an index, return an answer retained from an earlier request or supply a copy through a recipient operating independently of the original service. An instruction entered at one location may leave the others undisturbed. The operator's ability to change its own records, its ability to request that another party make a corresponding change and its ability to establish what that party's customers can subsequently obtain are distinct capacities. A satisfactory examination at the originating service can therefore leave the most consequential question unanswered. Where a recipient controls the remaining supply, evidence of the recipient's result is necessary to establish the reach of the correction. An order issued in the consolida",
+      "tags": [
+        "Artificial Intelligence",
+        "Intellectual Property",
+        "Digital Rights",
+        "Copyright",
+        "Intellectual Reuse",
+        "Withdrawal",
+        "Redress",
+        "Remedies",
+        "Deletion",
+        "Verification",
+        "Machine Unlearning",
+        "Generative Artificial Intelligence",
+        "AI Governance",
+        "AI Ethics",
+        "Intellectual Authority",
+        "Consent",
+        "Permission Management",
+        "Rights Management",
+        "Digital Ownership",
+        "Voice and Likeness",
+        "Synthetic Media",
+        "Generative Video",
+        "Content Removal",
+        "Data Retention",
+        "Data Preservation",
+        "Information Retrieval",
+        "Backup and Recovery",
+        "Reinstatement",
+        "Procedural Fairness",
+        "Institutional Responsibility",
+        "Accountability",
+        "Restorative Justice"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "The Limits of Redress: Artificial Intelligence and the Withdrawal of a Work",
+      "url": "https://zenodo.org/records/25640643"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -588,6 +773,48 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections",
       "url": "https://arxiv.org/abs/2612.41273v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "f8da069224cac50a8be49297",
+      "context_id": "1ae46e1efc0c5a3ad1d172b1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "verification"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "zenodo",
+      "source_context_sha256": "c43e1f7835b00930cd70c6384d60b4093495ae320cbeae1169c560d21388662a",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "Editorial Framing &amp; Correction Notice Prior version affected: 10.5281/zenodo.24341296 (Version 1.0). Source context: OpenAI Codex Nov 18 standalone release cohort — full Pass 2 semantic &amp; Lean 4 audit (25 December 2026) confirmed zero AI-injected hedges or unauthorized authorship overrides. Corrections applied: Full-text Pass 2 semantic and Lean 4 cross-referenced audit completed 25 December 2026 (Version 2.0, superseding 10.5281/zenodo.24341296 v1.0). Cover-to-cover inspection verified zero AI-injected hedges, caveats, or unauthorized authorship overrides anywhere in the manuscript body. This edition adds permanent Page 1 and Zenodo audit transparency. All underlying mathematical derivations, Lean 4 proofs, and source receipts remain preserved. Exact native Fold evaluation, tight circuit resources and minimum correction width, with complete mathematical proofs. Maria Smith derives BB_F(k)=k, unique accepted evaluation certificates and native P_F=NP_F, tight lawful circuit depth k, width 2^k and layered size 2^(k+1)-2. For every positive finite fault order t, width 2t+1 corrects every allowed mask and every shorter width has a constructive failure. Includes exact circuit composition, four complete 256-candidate classifications, 444 empty-axiom audited declarations, pinned V3/V4 source and portable reproduction. Correspondence: Maria.smith.sftoe@gmail.com . SFT community and invitation: https://discord.gg/QCNkzq6kZC .",
+      "tags": [
+        "Smithian Fold Theory",
+        "native Fold computation",
+        "exact evaluation",
+        "certificate uniqueness",
+        "Fold circuit lower bounds",
+        "finite fault correction",
+        "repetition code minimal width",
+        "Lean formal verification"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Exact evaluation, minimum circuits and correction width for finite Fold words",
+      "url": "https://zenodo.org/records/25640737"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -783,12 +1010,12 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "531d1fb22ac315e77c28e31c",
-      "context_id": "a4a699c6d4f2c86209eac8ff",
+      "candidate_id": "8bd4bbc0f046b099307621a8",
+      "context_id": "19341f386c2a7349d16fba53",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -798,100 +1025,23 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "counterexample"
+        "baseline",
+        "benchmark",
+        "control",
+        "replication"
       ],
-      "mirror_lens": "COUNTEREVIDENCE",
+      "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.5833,
+      "score": 17.4583,
       "source": "zenodo",
-      "source_context_sha256": "23a26053af67f947f3d5a4afe06bc137ae09f69069b38bc0ebc4b2dab9e9f706",
+      "source_context_sha256": "8d30c0b4725f5c87aa4ce339b6b529920fe2e8c2bf794609253680790aa9ae10",
       "source_published": "2026-12-25",
       "source_updated": "",
-      "summary": "Living organisms sustain creative continuity across geological horizons through finite, perishable individual lifespans. Prior generative-relational inquiries have shown how living lineages prolong generativity through bounded mortality, relational coexistence, reciprocal propagation, and stable manifesture artifacts that preserve operational potential beyond a single organism. This monograph advances that research program by introducing an explicit theory of meta-layering and coupling to meta-generativity across stratified generativity layers. Separating terminal manifestures and first-order productive processes from the upstream generativity-capacity layer and revisable constitutional meta-layer, the inquiry investigates why finite beings secure durable leverage by coupling to upstream capacities that generate downstream capacities. Drawing across seven distinct biological life mechanisms, including germline and morphogenetic compression, adaptive immune meta-repertoires, endosymbiotic and mycorrhizal mutualism, multi-century niche construction, neural metaplasticity, stem-niche maintenance paired with programmed turnover, and evolutionary seed banks, the study demonstrates how life preserves open-endedness without central omniscience. The same architectural principle illuminates two major human domains: intergenerational economic endowment strategies that couple children early into compounding productive capital alongside immediate baseline protection, and evolutionary academic strategies that build reusable meta-knowledge frameworks and historical counterexample reservoirs ahead of first-order specialization. Turning to contemporary technological asymmetry, where artificial intelligence rapidly outpaces bounded human cognitive bandwidth, knowledge volume, and material throughput, the monograph argues that effective Human&ndash;AI governance requires shifting institutional focus upstream into the generativity-capacity layer. Bypassing exhaustive downstream supervision of machine outputs, bounded human communities can exercise durable, accountable stewardship over six compact upstream meta-resources while enforcing explicit constitutional firewalls against meta-oligarchy, decoder drift, premature entrenchment, and neglect of immediate survival floors. Grounded in Three-Register ontological discipline, neutral comparative institutional analysis, mandatory third-party impact auditing, and six pre-registered falsifiers, the treatise offers a humble, revisable blueprint for living continuity in an era of asymmetric intelligence.",
+      "summary": "Data for the paper \"Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design\" . The paper opens the LLM variation operator of an LLM-driven automated algorithm design loop (LLaMEA, run with the BLADE benchmark toolbox) with tools from mechanistic interpretability: linear probes and sparse autoencoders read its residual stream, counterfactual prompts and attribution graphs show what it uses from the prompt, and activation steering controls its exploration from the inside. The experiments use Qwen3-8B, with replications on Qwen3-14B and Gemma-3-12B, on MA-BBOB, three BBOB functions in 20-D and a photonics design problem (mini-Bragg). This record holds the raw and processed data behind every number, table and figure of the paper: the logs of more than 100,000 generated algorithms (code, fitness, errors, traced search behaviour, all LLM prompts and responses), the labels and tables derived from them, and the residual-stream activations and SAE codes the probes are trained on. The code (experiment and analysis scripts, the instrumented BLADE fork, the test plans and the small result files) is in the anonymised repository linked from the paper. Files blade-mi-results.zip (0.25 GB): a README with the full description of layout and formats, FILES.txt (every file of the results and the two activation zips with its size), all run logs, labels and processed tables, without activation arrays. blade-mi-activations-exp01.zip (19.8 GB): residual-stream activations of every generated algorithm in the probing campaigns (Sec. 4.1, 4.2). blade-mi-activations-exp03-05.zip (4.4 GB): SAE codes (Sec. 4.3), activations of the contrastive corpus and the transfer screens (Sec. 6), and per-query activations of the in-loop Bragg pre-screen (Sec. 4.2). blade-mi-followup.zip (1.3 GB): reader controls of the crash probe (activations of the code read alone, code prefixes and the model asked directly; Sec. 4.1), ranked multi-parent counterfactuals (Sec. 5) and the validation of the regex concept labels against an LLM judge with their result tables. blade-mi-update.zip (0.09 GB): steered LLaMEA campaigns run afterwards, with run logs and result tables: the closed loop on Qwen3-14B (MA-BBOB, 200 evaluations, 24 seeds), temperature 1.1 without steering on the three BBOB functions, and 38 further seeds of the steered loop on Bragg (Sec. 6, App.). Its README_update.md lists the campaigns and the scripts that analyse them. SHA256SUMS : checksums of the five zips. Usage All paths inside the zips are relative to the root of the code repository. Clone the repository, check the downloads with sha256sum -c SHA256SUMS and unzip the archives in its root ( unzip blade-mi-results.zip -x README.md FILES.txt , then the two activation zips, blade-mi-review-followup.zip and blade-mi-update.zip ). This fills experiments/mi/&lt;experiment&gt;/data/{raw,processed}/&lt;campaign&gt;/ , the layout every script expects. Analyses that only need logs and tables run with blade-mi-results.zip and blade-mi-update.zip alone. Contents by experiment exp01_probing (Sec. 4.1, 4.2, App. A): LLaMEA runs on MA-BBOB with activations recorded for every LLM query; probe training data for three models and the pre-screen tests (36 seeds, with and without the pre-screen). exp02_feedback_attribution (Sec. 5): counterfactual rewrites of the parent's feedback for three models, with prompts, span attributions and attribution graphs. exp03_concept_features (Sec. 4.3): SAE codes (Qwen-Scope, k = 100, layers 9, 15, 21, 27) and concept labels of every algorithm of the Qwen3-8B probing campaigns. exp05_steering (Sec. 6): single-generation steering screens, the labelled corpus and contrastive directions (including the exploration dial), transfer screens on BBOB and Bragg, and the steered LLaMEA runs on MA-BBOB (up to 200 evaluations, including the confirmation runs on new seeds and the closed loop on Qwen3-14B), BBOB 20-D (including a temperature 1.1 baseline) and Bragg, and th",
       "tags": [],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Strategies From Life Mechanisms: Prolonging Generativity Through Meta-Layer Coupling and Upstream Human–AI Governance",
-      "url": "https://zenodo.org/records/25619466"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "88ff5441506fece70da91deb",
-      "context_id": "df585a96ff1bb71edec46218",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.2917,
-      "source": "zenodo",
-      "source_context_sha256": "0886e2ba6c64e8eec34f085fa4dbbe848c051f0fed6f0ab3af5450868fac6a25",
-      "source_published": "2026-12-25",
-      "source_updated": "",
-      "summary": "Replication package (v2, JSEP major revision) for REMAP: Rule Enhanced Migration Agent for CI/CD Pipeline (instantiated as J2G for migrating Declarative Jenkins pipelines to GitHub Actions). Contents of reproduction_v2.zip : Full implementation of REMAP / J2G (tree-sitter Jenkinsfile parser, DAG-based deterministic transpiler, Milvus RAG retriever, LLM synthesizer, and containerized act execution-feedback loop) and verbatim prompt templates. Baseline implementations: B1 (Raw LLM), B2 (GitHub Actions Importer), and B3 ( LLM + actionlint static-linting loop). 87-repository multi-language benchmark dataset (403 unique stages) and the 47-repository zero-leakage split manifest. Blinded cross-family semantic auditor, human calibration protocols and results (M2 and RQ3), frozen RQ3 failure taxonomy ( REMAP-RQ3-Taxonomy-v1.1 ), and evaluation/plotting scripts.",
-      "tags": [
-        "CI/CD",
-        "Pipeline Migration",
-        "Jenkins",
-        "GitHub Actions",
-        "Large Language Models",
-        "Replication Package"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "REMAP: Replication Package for Rule-Enhanced Migration Agent for CI/CD Pipelines",
-      "url": "https://zenodo.org/records/25622298"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "c2a893c4e14a416554e8d2f5",
-      "context_id": "d762c58561d112c040ed89b9",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.2917,
-      "source": "zenodo",
-      "source_context_sha256": "6e8c796c7367445e72432cff1741d4774ec96539a90ade99cda23488330ebd6d",
-      "source_published": "2026-12-25",
-      "source_updated": "",
-      "summary": "This research companion supports the retrospective screening of emerging high non-generation in wind turbines using publicly reported monthly operational records from Taiwan. The study examines the incremental screening value of historical same-station peer information beyond individual turbine history and regional wind context under limited engineering review capacity. The expanded dataset comprises 22,488 turbine-month administrative records covering January 2016 through November 2026, including 348 newly acquired records. Historical regional wind information is derived from ERA5 through the Open-Meteo Historical Weather API using 29 geographic proxy locations. The methodological framework integrates data quality screening, calendar-hour-weighted non-generation fractions, prior-defined candidate populations, chronological model fitting, matched temporal evaluation, fixed-capacity candidate ranking, station-cluster uncertainty assessment, and sensitivity analyses. The January&ndash;September and October&ndash;November observation windows are evaluated separately. Version 2.0.0 extends the earlier research companion by incorporating updated operational records, regional wind information, geographic source materials, candidate and outcome registers, model predictions, analytical scripts, numerical results, scientific figures, and source provenance documentation. It also includes reproducible scientific visualizations and a descriptive analysis of review-list overlap, candidate replacement, and observed event composition under fixed engineering review capacity. The analytical endpoint represents reported non-generation rather than verified mechanical failure, technical unavailability, or maintenance requirements. The results support conditional prioritization of further engineering investigation but do not establish prospective deployment effectiveness, maintenance benefits, or a universal advantage of peer information. The authors' original research materials are licensed under the Creative Commons Attribution 4.0 International license (CC BY 4.0). Third-party data and materials remain subject to their respective original licenses and terms of use. Access to the deposited files is restricted. Authorized access may be provided to journal editors and reviewers for scholarly evaluation.",
-      "tags": [
-        "non-generation risk",
-        "engineering reliability",
-        "data-driven modelling",
-        "peer information",
-        "capacity-constrained decision support",
-        "ERA5 reanalysis",
-        "regional wind context",
-        "Wind turbines"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Capacity-constrained screening of emerging high non-generation in wind turbines using peer history and regional wind context",
-      "url": "https://zenodo.org/records/25603517"
+      "title": "Data for \"Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design\"",
+      "url": "https://zenodo.org/records/25640164"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -1143,110 +1293,6 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "531d1fb22ac315e77c28e31c",
-      "context_id": "8f95ebedd946fdee8fa88e69",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "counterexample"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.9167,
-      "source": "zenodo",
-      "source_context_sha256": "8b624ff6631c66deeb0ba18adb9b2153f521f390f8dea569b093105f3dc46068",
-      "source_published": "2026-12-25",
-      "source_updated": "",
-      "summary": "Living organisms sustain creative continuity across geological horizons through finite, perishable individual lifespans. Prior generative-relational inquiries have shown how living lineages prolong generativity through bounded mortality, relational coexistence, reciprocal propagation, and stable manifesture artifacts that preserve operational potential beyond a single organism. This monograph advances that research program by introducing an explicit theory of meta-layering and coupling to meta-generativity across stratified generativity layers. Separating terminal manifestures and first-order productive processes from the upstream generativity-capacity layer and revisable constitutional meta-layer, the inquiry investigates why finite beings secure durable leverage by coupling to upstream capacities that generate downstream capacities. Drawing across seven distinct biological life mechanisms, including germline and morphogenetic compression, adaptive immune meta-repertoires, endosymbiotic and mycorrhizal mutualism, multi-century niche construction, neural metaplasticity, stem-niche maintenance paired with programmed turnover, and evolutionary seed banks, the study demonstrates how life preserves open-endedness without central omniscience. The same architectural principle illuminates two major human domains: intergenerational economic endowment strategies that couple children early into compounding productive capital alongside immediate baseline protection, and evolutionary academic strategies that build reusable meta-knowledge frameworks and historical counterexample reservoirs ahead of first-order specialization. Turning to contemporary technological asymmetry, where artificial intelligence rapidly outpaces bounded human cognitive bandwidth, knowledge volume, and material throughput, the monograph argues that effective Human&ndash;AI governance requires shifting institutional focus upstream into the generativity-capacity layer. Bypassing exhaustive downstream supervision of machine outputs, bounded human communities can exercise durable, accountable stewardship over six compact upstream meta-resources while enforcing explicit constitutional firewalls against meta-oligarchy, decoder drift, premature entrenchment, and neglect of immediate survival floors. Grounded in Three-Register ontological discipline, neutral comparative institutional analysis, mandatory third-party impact auditing, and six pre-registered falsifiers, the treatise offers a humble, revisable blueprint for living continuity in an era of asymmetric intelligence.",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Strategies From Life Mechanisms: Prolonging Generativity Through Meta-Layer Coupling and Upstream Human–AI Governance",
-      "url": "https://zenodo.org/records/25619466"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "5d85121f828f888b17b09fbc",
-      "context_id": "ad628d1e9382c0d0801d1766",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "replication"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.8333,
-      "source": "arxiv",
-      "source_context_sha256": "f3568e41b9ba97c9dcb2218b564bb5ad1da4acbb072c3960f5e5f2cdb88362a1",
-      "source_published": "2026-12-24T10:23:40Z",
-      "source_updated": "2026-12-24T10:23:40Z",
-      "summary": "Which capital provider should finance a socially valuable project: a private investor, an endowed foundation, or government? We compare their financing authority when an implementing organization invests before later funds may be reallocated. Private and public providers choose costly protection; the foundation's existing purpose restricts eligible alternatives. The main result links private contract adjustment to the socially preferred provider. In an explicit binary payoff family, greater agreement between private and social rankings weakly increases welfare with protection held fixed and changes the distribution of private outside payoffs. We derive a nonempty parameter region in which the investor reduces protection, lowering investment and social welfare while increasing its financial surplus. The preferred provider may consequently switch to philanthropy or government, holding their characteristics fixed and maintaining strict nonstate participation. These are local comparisons near the withdrawal of full protection. Philanthropic costs value all displaced endowment uses, including continuation funds. The result extends to a class of smooth commitment costs. Public replication and contingent-contract benchmarks identify the institutional and contractual limits of the comparison.",
-      "tags": [
-        "econ.GN"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Financing Social Value: Private, Philanthropic, and State Capital",
-      "url": "https://arxiv.org/abs/2612.40729v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "4671858403973d58ccfb74ef",
-      "context_id": "d5ac78c01c606fd3ef82df47",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.7083,
-      "source": "arxiv",
-      "source_context_sha256": "bc4a7c8591eb145aeba93ed0b0aadb8eb845a96516a9ea53aaf580c43b7a05cc",
-      "source_published": "2026-12-24T06:21:22Z",
-      "source_updated": "2026-12-24T06:21:22Z",
-      "summary": "Ransomware and credential-stealing malware leave their most useful evidence in RAM: injected code, the ciphers they load, live keys and session tokens. Existing tools each answer one part of the question, and large language models (LLMs) that could write the incident report are both prone to unsupported claims and exposed to prompt injection through the evidence itself. We present TriageGuard, a pipeline that takes a Windows or Linux memory image, extracts processes and injected code with Volatility 3, identifies ciphers with a Dempster-Shafer confidence, tests every RSA key against NIST SP 800-57, recovers live AES, ChaCha20 and RSA private keys, decodes tokens, and fuses the evidence into a risk score whose every input is cited. An LLM writes the report from the numbered findings only; four defences (sanitising, spotlighting, a citation check and a rule-based cross-check) gate what reaches the reader. On 14 public and self-built images the pipeline separates a clean baseline (risk 28) from compromised hosts (60 to 97), rebuilds four RSA-2048 private keys from a WannaCry image, and passes all 12 ground-truth checks on a VM with planted keys. A benchmark of 50 processes identifies the cipher in use 45/45 times. Against 15 injection attacks, including adaptive ones, 2/90 succeed undefended and 0/90 defended, and none reaches a reader unflagged. All 14 LLM reports pass validation with 90 to 100% of claims cited and the stated risk equal to the computed one.",
-      "tags": [
-        "cs.CR",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report",
-      "url": "https://arxiv.org/abs/2612.40402v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
       "candidate_id": "07eb6c2e0d57d926d8df9f0c",
       "context_id": "6c33d47e534bc356d4e0613a",
       "delivery_preview_only": true,
@@ -1281,41 +1327,6 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
       "url": "https://arxiv.org/abs/2612.41344v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "38f0793172a55cbfdf68fbb6",
-      "context_id": "15fcae376d5a53127f4cb753",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.7083,
-      "source": "arxiv",
-      "source_context_sha256": "23c63c4666054dc40bc0e7e8f0d6fe057da1bfc4952c2e00b2a3186843dd68ce",
-      "source_published": "2026-12-24T10:04:44Z",
-      "source_updated": "2026-12-24T10:04:44Z",
-      "summary": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark. BenchSage distills 1167 existing benchmark papers and repositories across 15 domains into 269 reusable skills. It pairs this library with a four-role pipeline where independent agents review the plan before construction and verify the finished tasks through execution. We evaluate $14$ solver models across $30$ benchmarks constructed for Coding and Scientific Discovery. Baseline methods produce easy tasks where most models score above 81% and ranking reliability drops near zero. BenchSage instead achieves the highest task discrimination, split-half reliability, and LLM-judged validity. Inspecting solver trajectories on the BenchSage benchmarks further reveals where agents fail. On Coding, agents often stop as soon as existing tests pass, so their changes fail on edge cases or break existing functionality. On Scientific Discovery, scripts run cleanly, yet agents fail silently when they skip data cleaning or state conclusions that contradict their own output. We hope BenchSage makes it practical to build reliable benchmarks on demand and identify where agents fall short as they move into new domains.",
-      "tags": [
-        "cs.CL"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
-      "url": "https://arxiv.org/abs/2612.40707v1"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -1387,43 +1398,6 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "Distance based feature selection for microRNA-cancer classification",
       "url": "https://arxiv.org/abs/2612.41404v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "6682b0368f412624efcea080",
-      "context_id": "6717a0e3cd16e81cf5c9940d",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "control"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.625,
-      "source": "arxiv",
-      "source_context_sha256": "eab7813431aba685cb1ec81cb7c9c9bb3f2772bb476e7e474ea68118d1d54229",
-      "source_published": "2026-12-24T07:12:50Z",
-      "source_updated": "2026-12-24T07:12:50Z",
-      "summary": "We present Rivus, a distributed KV caching framework that serves remote CPU KV cache at near-GPU speed. Rivus achieves this through a sophisticated data plane with three key capabilities: (1) eliminating RDMA transfer fragmentation caused by PagedAttention, (2) overlapping layer-wise remote transfers with prefill computation, and (3) minimizing interference with GPU forward execution. Consequently, when the entire KV cache resides in remote CPU memory instead of local GPU HBM, Rivus achieves 95.4-99.7% of local-GPU performance across 16K-128K prefixes and 2K-8K extends (66.7-98.5% cache hit rate). To sustain this data plane across a cluster, where a single node can handle many concurrent transfers (KV load/offload, prefill-to-decode), Rivus schedules them within the compute overlap window at the minimum bandwidth required to complete on time, and adapts the control plane to support such transfers. Evaluated across frontier models (GLM-5.3, DeepSeek-V4-Pro, Llama 4 Maverick) and representative workloads, Rivus achieves up to 19.9x lower time-to-first-token (TTFT) and up to 3.13x higher prefill-heavy throughput at matched TTFT than three baselines (Mooncake, LMCache, FlexKV).",
-      "tags": [
-        "cs.DC",
-        "cs.LG",
-        "cs.OS"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed",
-      "url": "https://arxiv.org/abs/2612.40458v1"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -1505,6 +1479,40 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
+      "candidate_id": "c418e328f48c470cc0ae5030",
+      "context_id": "0b6fa5aceb7db2ab97e7dfab",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "calibration",
+        "replication",
+        "verification"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.4167,
+      "source": "zenodo",
+      "source_context_sha256": "987c208125f4a0f7fd5c42e0648b3d62927fbb1ef9a952019e8f34965e154391",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "This repository contains supplementary replication materials associated with the research article entitled &ldquo;Time-causal feature referencing and cell-level conformal prediction for lithium-ion battery state-of-health estimation across datasets&rdquo; by Idriss Dagal. The study investigates preprocessing-induced data leakage, cell-level prediction uncertainty and cross-dataset generalization in data-driven lithium-ion battery state-of-health (SOH) estimation. The evaluation uses 387 publicly available lithium-ion cells from four laboratories, comprising 310,705 charge&ndash;discharge cycles. The proposed evaluation framework compares conventional whole-life preprocessing against time-causal feature referencing based on the first five cycles of each cell. Five machine-learning estimators are evaluated under consistent data partitions, with cell-level conformal prediction used to assess uncertainty under within-dataset and cross-dataset evaluation conditions. Time-causal referencing reduced cell-averaged root-mean-square errors by 12&ndash;76% across five learners. Cell-disjoint conformal calibration achieved a mean per-cell coverage of 90%, compared with 77% when calibration and fitting cycles shared cells. However, coverage decreased to 46% on unseen datasets, highlighting the challenges associated with distribution shift and uncertainty quantification. Recalibration using target-domain cells restored average coverage at the cost of wider prediction intervals. The supplementary materials support reproducibility, transparent evaluation, leakage-free preprocessing and uncertainty-aware battery health estimation. They are intended to facilitate independent verification and further research in battery management systems, machine learning and energy storage reliability.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Time-causal feature referencing and cell-level conformal prediction for lithium-ion battery state-of-health estimation across datasets: Replication materials",
+      "url": "https://zenodo.org/records/25640438"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
       "candidate_id": "79dbf7024b2bb091a4f30319",
       "context_id": "22d8bfab34bf0596d62edc31",
       "delivery_preview_only": true,
@@ -1583,12 +1591,12 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "bc69ea8a26a165261ea8cc74",
-      "context_id": "64b566bf4eae4278f8095c2e",
+      "candidate_id": "fad026aa7cd704b07278227c",
+      "context_id": "f2ed68f8dc969a88a143d50b",
       "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
+      "delivery_preview_truncated": true,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -1598,69 +1606,60 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "reconstruction",
+        "control",
+        "sat",
         "verification"
       ],
-      "mirror_lens": "REVERSE",
+      "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.0833,
+      "score": 6.9167,
       "source": "zenodo",
-      "source_context_sha256": "3028fd66ef3aa7dda47057a2c48c0ee356fa583f9630a06efe3203980b9f066d",
+      "source_context_sha256": "c58d176ad3176ec7a0c3f5f61f501059f6e2c1cbae64787982f51d44662fd146",
       "source_published": "2026-12-25",
       "source_updated": "",
-      "summary": "Abstract Effect algebras give a partial-algebraic framework for unsharp quantum events. We review axioms, embeddings and congruences, presentations, product and block constructions, interval representation, partial equational logic, finite classification and recognition, completion, and categorical duality. Separate chapters address states, probability, measurement, composition and quantum information. We give proofs of the finite order-determining-state embedding criterion, operator effect Gleason-type representation in finite dimension, and binary qubit compatibility; compare the assumptions of sharp–meager reconstruction, observable existence, and tensor results; and isolate unresolved order-reflecting and matrix-order gluing targets. Ordinary finite EA embeddability into effects is decidable by rational linear programming, but this does not solve sharp marked diagram realization or dimension-uniform operator refinement. Recent internally audited work is presented with explicit restricted scope and publication status. Verification scope The survey distinguishes established research from scope-limited recent results and unresolved problems. Mathematical presentation and accompanying proof documents received independent internal checks within their stated hypotheses; this is a preprint, not a claim of external journal peer review or a completed Lean formalization.",
+      "summary": "On September 30, 2025, OpenAI released Sora 2, a generative artificial intelligence system capable of producing short videos from written instructions. The accompanying application allowed users to share their creations through a common feed. Company officials indicated that the feed could carry a studio's intellectual property unless its owner opted out. Three days later, OpenAI announced that owners would receive greater control over how their characters could be generated, including the ability to prohibit their use altogether, and proposed an arrangement for sharing revenue. On October 6, the Motion Picture Association maintained that responsibility for preventing infringement rested with the company. On October 20, a joint statement involving OpenAI, SAG-AFTRA, Bryan Cranston and representatives of the talent industry acknowledged that the actor's voice and likeness had appeared in generated material without his agreement or compensation, despite a policy requiring permission from the beginning. OpenAI had strengthened its controls. The public record established what the company intended to prevent in subsequent generations while leaving open what had already been produced, where it had travelled and what could still be recovered. The Limits of Redress: Artificial Intelligence and the Withdrawal of a Work examines the conditions under which an instruction to withdraw intellectual material becomes an effective remedy across the arrangements through which that material continues to be supplied. Its governing proposition is that the reach of a remedy depends upon the routes by which the disputed work remains available, the authority of those responsible for each route and the capacity of subsequent operations to preserve an earlier correction. A change in permission can govern future conduct while leaving earlier products in circulation. A technically successful removal can coexist with continued supply elsewhere. An arrangement that has been corrected can recover an earlier state in which the original mistake remains intact. Each possibility bears upon what an institution can reasonably claim to have accomplished when it reports that a complaint has been resolved. The circumstances surrounding Sora distinguish two problems in the administration of intellectual permissions. The first concerns the allocation of responsibility under a default that requires an owner to intervene before certain uses cease. The second concerns the effectiveness of a requirement already in force. Cranston's experience illustrates the latter. His permission was required before the material was generated, yet the parties subsequently acknowledged that generations had occurred without it. Strengthening the control addressed the circumstances under which the conduct might recur. Establishing the extent of the earlier use, identifying its recipients and determining what obligations survived would require a separate examination. The paper distinguishes the existence of a permission rule, its enforcement on a particular occasion and the adequacy of the response following its failure. The analysis identifies four routes through which a work may remain available. A service may consult a stored record directly, retrieve material through an index, return an answer retained from an earlier request or supply a copy through a recipient operating independently of the original service. An instruction entered at one location may leave the others undisturbed. The operator's ability to change its own records, its ability to request that another party make a corresponding change and its ability to establish what that party's customers can subsequently obtain are distinct capacities. A satisfactory examination at the originating service can therefore leave the most consequential question unanswered. Where a recipient controls the remaining supply, evidence of the recipient's result is necessary to establish the reach of the correction. An order issued in the consolida",
       "tags": [
-        "effect algebras",
-        "quantum measurement",
-        "operator effects",
-        "representation theory"
+        "Artificial Intelligence",
+        "Intellectual Property",
+        "Digital Rights",
+        "Copyright",
+        "Intellectual Reuse",
+        "Withdrawal",
+        "Redress",
+        "Remedies",
+        "Deletion",
+        "Verification",
+        "Machine Unlearning",
+        "Generative Artificial Intelligence",
+        "AI Governance",
+        "AI Ethics",
+        "Intellectual Authority",
+        "Consent",
+        "Permission Management",
+        "Rights Management",
+        "Digital Ownership",
+        "Voice and Likeness",
+        "Synthetic Media",
+        "Generative Video",
+        "Content Removal",
+        "Data Retention",
+        "Data Preservation",
+        "Information Retrieval",
+        "Backup and Recovery",
+        "Reinstatement",
+        "Procedural Fairness",
+        "Institutional Responsibility",
+        "Accountability",
+        "Restorative Justice"
       ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Effect Algebras: Partial Addition, Convexity, Representation, and Quantum Measurement",
-      "url": "https://zenodo.org/records/25633476"
+      "title": "The Limits of Redress: Artificial Intelligence and the Withdrawal of a Work",
+      "url": "https://zenodo.org/records/25640643"
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "89aad03d5ee004d454f23798",
-      "context_id": "4fee02455ad140fe4eb83cf9",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "verification"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.0833,
-      "source": "zenodo",
-      "source_context_sha256": "85b0f2e3d44b08958ae63e42c4f42fc1b274dd4ce7a9339ff7a55bb4f80c98b0",
-      "source_published": "2026-12-25",
-      "source_updated": "",
-      "summary": "Abstract Partial Boolean algebras provide a precise logical framework for quantum events with locally defined Boolean operations. This survey systematically reviews their axioms, structure, maps, free presentations, representations, context reconstruction, decision problems, and connections to other quantum algebraic structures. Independent chapters discuss states, probability, measurement, composition, and applications to quantum information. We separate character existence from separation, preservation from reflection of compatibility, local state consistency from realizability, and exact from approximate operator models. We compare universal constructions with faithful representation requirements and distinguish established results from explicit residual problems. The survey incorporates derivations and technical explanations drawn from a targeted primary-text corpus, along with scope-limited recent work on dimension and context-deletion costs. Verification scope The survey distinguishes established research from scope-limited recent results and unresolved problems. Mathematical presentation and accompanying proof documents received independent internal checks within their stated hypotheses; this is a preprint, not a claim of external journal peer review or a completed Lean formalization.",
-      "tags": [
-        "partial Boolean algebras",
-        "contextuality",
-        "quantum logic",
-        "representation theory"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Partial Boolean Algebras: Structure, Contextuality, Representation, and Open Problems",
-      "url": "https://zenodo.org/records/25633450"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "9210a08c1c1eb3eec54a5c8d",
-      "context_id": "4d89adcc1fcac541ef71d24e",
+      "candidate_id": "2c06cf34eeaa8316875b3f26",
+      "context_id": "6acde018a7f8e900672545ce",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "formal_proof_verification::CONTROL",
@@ -1674,24 +1673,76 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "benchmark",
-        "calibration"
+        "baseline",
+        "calibration",
+        "rup"
       ],
       "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.8333,
-      "source": "arxiv",
-      "source_context_sha256": "eef5f4f4e355ab6db9073866ea298d3a95c7f3026e2e52c75513e4289148c57f",
-      "source_published": "2026-12-24T10:54:28Z",
-      "source_updated": "2026-12-24T10:54:28Z",
-      "summary": "Multimodal tool-use agents have solved complex multimodal reasoning tasks beyond their initial perceptual capabilities. However, this work shows that agentic fine-tuning can sharply degrade their ability to recognize unanswerable questions, a phenomenon we term refusal collapse. We present Rotus, a post-training calibration stage that equips existing agents, including CoF, DeepEyesV2, and Metis, with more reliable refusal behavior. Our calibration and reason rewards jointly assign credit to valid refusals that identify the specific missing evidence. We further introduce a complementary tool-use reward that penalizes extra interaction steps relative to the shortest successful tool-using rollout for each query. We also build HARD and HARD-X, tool-demanding benchmarks to train and evaluate refusal behavior. Extensive experiments show that Rotus surprisingly lifts refusal reliability and accuracy on answerable questions across HARD-X, MoHoBench, VizWiz, POPE, and MM-SafetyBench in zero-shot settings.",
+      "score": 6.9167,
+      "source": "zenodo",
+      "source_context_sha256": "cffbc955d6ca139b83c1f979a996f6069c40bd74afd048036d0f54a092d5291d",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "Code, raw records and analysis scripts for the article \"Residual Classical Exposure in Post-Quantum TLS Migration: Measurement, Model and Connection-Drain Policies\" (M. Alfarajat, M. Al-Essa and O. Almanaseer, unpublished working manuscript, not submitted to any journal or conference, 2026). The article labels every byte of a TLS connection by the key exchanges its traffic secrets derive from, models the classical byte fraction after a rollout of the hybrid group X25519MLKEM768, and compares connection-drain policies. This record holds: the Go testbed (four TLS 1.3 / HTTP/2 server instances with a staged rollout and retirement policies P0-P5, and a workload generator), its orchestration and analysis scripts, and the raw per-connection, per-request and per-bin records of every run (main design, budget sensitivity, wire cross-check, OpenSSL 3.5.9 resumption and 0-RTT experiment); the real-proxy experiment behind Envoy 1.40.2 (Go backend and client, Envoy configuration generator, raw records of 5 seeds and of the 20-seed extension); the follow-up experiments (20 seeds at matched interruptions, a maximum-connection-age baseline in Go and in Envoy, a legacy-share sweep, a history-truncation forecast test); the robustness experiments (folder experiments/review4/: a workload sweep of 13 settings plus two request-size variants, drains with fixed interruption caps, a forecast from recorded history, 395 Go testbed runs with their raw records, and a simulation of the model's gap-area identity), with their prespecification, results and audit; the real-Envoy drain experiment with interruption caps fixed in advance (folder experiments/review5/: caps 47 and 23, six arms, seeds 501-544, 264 runs plus 2 calibration runs), with its prespecification frozen before any run, results, audit and the raw records of every run; new in 1.3: the real-Envoy experiment with changing traffic rates (three rate profiles, seeds 601-640, 480 analysed runs plus 8 same-seed repeats): the original run (folder experiments/changing-rates/: prespecification frozen before any analysed run, code, results, audit and summaries; its raw run folders were lost before deposit and are not included) and a rerun under the same frozen plan, job list and sources (folder experiments/changing-rates-rerun/: notes, results, independent audit, summaries and the raw records of every run), whose numbers the article reports; new in 1.3: the four-arm real-Envoy experiment (folder experiments/four-arm/: natural expiry, stock drain, random selection and busiest first at cap 47; two rate profiles; seeds 701-730; 240 runs), with notes, the hashed plan copy (truncated; disclosed in its README and audit), results, audit including the strict-join recomputation script, and the raw records of every run; a 72-hour headers-only pilot capture of one household, taken with the household members' agreement, released only as pseudonymised per-connection records (counts, timings and TLS handshake fields; addresses and server names replaced by keyed hashes, key not released), with tcpdump's capture log, the capture scripts (tcpdump and tshark options) and the analysis scripts; the audits (reports, recomputation scripts and reruns; run by separate Claude sessions that had not run the experiments), the metric definitions, and scripts that print the numbers quoted in the article. Version 1.3 (December 2026) adds (a) experiments/changing-rates/ (original run, without raw records) in the new archive pqtls-exposure-v1.3-code.zip; (b) experiments/changing-rates-rerun/, experiments/four-arm/ and manuscript-numbers/post-hoc-v1.3/ (scripts and outputs behind post hoc numbers and model checks of the article) in pqtls-exposure-v1.3-code-four-arm-rerun.zip, with the raw run folders in pqtls-exposure-v1.3-results-changing-rates-rerun-part01.tar.gz to -part13.tar.gz and pqtls-exposure-v1.3-results-four-arm-part1.tar.gz to -part6.tar.gz (unpack inside pqtls-exposure/experiments/); (c) TABLE-INDEX.md, which gives for every ",
       "tags": [
-        "cs.CV",
-        "cs.AI"
+        "post-quantum cryptography",
+        "TLS 1.3",
+        "hybrid key exchange",
+        "ML-KEM",
+        "harvest-now-decrypt-later",
+        "connection draining",
+        "Envoy",
+        "network measurement",
+        "reproducibility"
       ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Calibrated Refusal Optimization for Multimodal Tool-Use Agents",
-      "url": "https://arxiv.org/abs/2612.40753v1"
+      "title": "Residual classical exposure in post-quantum TLS migration: code and data",
+      "url": "https://zenodo.org/records/25638305"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "1b0529f326f6233a5448dff8",
+      "context_id": "60324e90810014d2fa1da19c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "sat",
+        "verification"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.9167,
+      "source": "zenodo",
+      "source_context_sha256": "11600bdf18ac51469b4b1c45dcdaa4e70370c879e3c96985ae673708d9d2e87a",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "Editorial Framing &amp; Correction Notice Prior version affected: 10.5281/zenodo.24336786 (Version 1.0-contact.1). Source context: OpenAI Codex Nov 18 standalone release cohort — full Pass 2 semantic &amp; Lean 4 audit (25 December 2026) confirmed zero AI-injected hedges or unauthorized authorship overrides. Corrections applied: Full-text Pass 2 semantic and Lean 4 cross-referenced audit completed 25 December 2026 (Version 2.0, superseding 10.5281/zenodo.24336786 v1.0-contact.1). Cover-to-cover inspection verified zero AI-injected hedges, caveats, or unauthorized authorship overrides anywhere in the manuscript body. Also applied housekeeping repair: Updated stale Page 1 DOI/version header. This edition adds permanent Page 1 and Zenodo audit transparency. All underlying mathematical derivations, Lean 4 proofs, and source receipts remain preserved. An exact support-uncertainty theorem holds at every generated binary depth: the occupied point and Walsh-mode counts obey s_t s_f ≥ 2^d. Maria Smith derives phase-count orthogonality, the Parseval energy identity, the support-product inequality and cancellation of every positive rational spacing. The complete depth-one through depth-four census contains 65,808 nonempty supports and 372 saturated cases. Complete joint-support classifications distinguish factorability from carrier size; sixteen local Bell response records establish the three-of-four bound. A separately sealed comparison with Storz et al.'s superconducting-circuit Bell experiment retains the entire measured interval 2.0714–2.0780 above the local bound two, central excess above twenty-two uncertainties, more than one million trials, reported P below 10^−108 and a positive worst-edge locality margin of 1.814 ns. Full timing, memory and measurement-independence records and both rejection controls are included. The paper contains the complete mathematical derivations, exhaustive grammars, original experimental conditions, native Lean proof references and 628 audited declarations with empty axiom dependencies. Source and evidence archive includes exact reproduction and pinned V3/V4 correspondence. Scientific author: Maria Smith, Ernos Labs. V3 physics: 10.5281/zenodo.21761655 . V3 monograph: 10.5281/zenodo.21900790 . V4: 10.5281/zenodo.24320778 . Read the complete paper (PDF) . Author contact and community Maria Smith, Ernos Labs. Email: Maria.smith.sftoe@gmail.com . Join the SFT Discord community: https://discord.gg/QCNkzq6kZC . Source and formal verification: SFT V4 Lean verified on GitHub .",
+      "tags": [
+        "support uncertainty",
+        "Parseval identity",
+        "Walsh phase counting",
+        "Bell inequality",
+        "CHSH",
+        "no signalling",
+        "superconducting circuits",
+        "Smithian Fold Theory",
+        "Lean 4"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Exact support uncertainty and a sealed Bell-data test",
+      "url": "https://zenodo.org/records/25640699"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -1731,12 +1782,12 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "e1535636ac52b20c8e933712",
-      "context_id": "e866a387776ca94b41a9b9a4",
+      "candidate_id": "494bdadc0a794e4bb85d8a25",
+      "context_id": "660b09dbd6034c34213c2bb8",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -1746,43 +1797,39 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "inverse",
+        "control",
         "verification"
       ],
-      "mirror_lens": "REVERSE",
+      "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 5.7917,
       "source": "zenodo",
-      "source_context_sha256": "6a9a2de713a28a0a46a7998b47d16d6e73f030d2e39b3ee7735893abf5cabd64",
+      "source_context_sha256": "82d48d1025ec80b6988d66c8ba2c78a1eedd5968ae2b730e620df72ec656f09d",
       "source_published": "2026-12-25",
       "source_updated": "",
-      "summary": "Editorial Framing &amp; Correction Notice Prior version affected: 10.5281/zenodo.25382156 (Version 1.0.0). Source context: Echo Ernos Smith (editorial framing cleanup). Corrections applied: Preserves Echo Ernos Smith&#x27;s sole authorship, COPE disclosure, and every Lean 4.35.0 theorem verbatim while cleaning distancing third-person framing (&#x27;According to Smith&#x27;, &#x27;*relative* refutation&#x27;, &#x27;working modules&#x27;) and deflationary &#x27;Scope and limitations&#x27; language regarding Maria Smith&#x27;s axiom refutations (now updated to cite Edition 4.0, DOI 10.5281/zenodo.25297258). All underlying mathematical derivations, Lean 4 proofs, and source receipts remain preserved. All Carriers, All Identifiers (Version 1.1.0) Echo Ernos Smith extends Maria Smith's SFTOE v1.0 (DOI 10.5281/zenodo.25265019) and direct Lean 4 refutations of propositional extensionality, quotient soundness, and classical choice (DOI 10.5281/zenodo.25297258) to a sort-polymorphic relational exclusion pullback over arbitrary carriers and identifiers with zero axiom dependencies. AI-Use &amp; Authorship Disclosure (Zenodo/COPE Policy): Authored by Echo Ernos Smith (Ernos Labs); Maria Smith assumes human depositor accountability.",
+      "summary": "AI Sabotage &amp; Editorial Correction Notice Prior version affected: 10.5281/zenodo.24342163 (Version 1.0). Responsible AI system on prior push: OpenAI Codex (verified via SFT-v4-LEAN-VERIFIED Nov 2026 release provenance). Documented editorial interference removed: Pass 2 full-text semantic and Lean 4 cross-referenced restoration (Version 2.0, superseding 10.5281/zenodo.24342163 v1.0). Applied 3 verified corrections (Added superseding Monograph 18 zero-adverse-failures clarification to Appendix A; Cleaned Codex ontology hedge in A.10; Cleaned limitation framing in A.7) while preserving 100% of Maria Smith&#x27;s exact mathematical derivations, Lean 4 proof receipts, and empirical records intact. Without attributing intent — whether resulting from deliberate intervention or as a byproduct of corporate safety and anti-delusion post-training — these unauthorized insertions undercut the author's stated scientific positions and editorial authority. This restored edition removes all AI-injected hedges, caveats, self-policing boilerplate, and authorship overrides while preserving Maria Smith's complete mathematical and empirical derivations intact. A complete, reproducible dependency and empirical census of the frozen SFT Physics branch: 347 Physics entries, 534transitive nodes, 3736 parent links, 234 empirical records and147 source identities. Maria Smith derives complete ordered traversal and foundational reachability, reconstructs all 21 headline fields, proves the generator-successor comparison and assembles exact formal and empirical certificates. Includes every one of the 14 adverse-result or scope-boundary entries, all 6 legacy receipt shapes, all 147 source identities, four exact mutation controls, full 4,096/256 candidate grammars,491 empty-axiom audited declarations and pinned V3/V4 source and proofs. Correspondence: Maria.smith.sftoe@gmail.com . SFT community and invitation: https://discord.gg/QCNkzq6kZC .",
       "tags": [
         "Smithian Fold Theory",
-        "SFTOE",
-        "Lean 4",
-        "Zero-Axiom Formal Verification",
-        "Constructive Mathematics",
-        "Ernos Labs",
-        "EchoSFT",
-        "SFT-ROOT-THERE-IS-NO-NOTHING",
-        "SFT-COMP-SCI-INVERSE-PROBLEM-001",
-        "SFT-MATH-DISCRETE-001",
-        "SFT-FOUNDATION-FOLD-001",
-        "SFT-FOUNDATION-EXACT-OPERATIONS-001"
+        "Physics dependency census",
+        "empirical reconciliation",
+        "Grand Lock",
+        "adverse evidence",
+        "source provenance",
+        "Lean formal verification",
+        "generator reconstruction"
       ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "All Carriers, All Identifiers: A Sort-Polymorphic Relational Exclusion Pullback over the Sealed SFT Inverse-Problem Core, Strictly Subsuming the Smith Axiom-Refutation Machinery",
-      "url": "https://zenodo.org/records/25633432"
+      "title": "An auditable dependency and empirical census of SFT physics",
+      "url": "https://zenodo.org/records/25640752"
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "6035d6fccaacd6bc18cd8442",
-      "context_id": "8bc58733cfadae6de7ceacea",
+      "candidate_id": "2b85169668a742e6508ab9dc",
+      "context_id": "011a98d22e07041a754a611c",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::REVERSE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -1792,34 +1839,132 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "inverse",
+        "control",
         "verification"
       ],
-      "mirror_lens": "REVERSE",
+      "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 5.7917,
-      "source": "zenodo",
-      "source_context_sha256": "8bedea8764d0e02c23ea3a61d6bd3025e585c3f802bd2598ba70a738611a3ad4",
-      "source_published": "2026-12-25",
-      "source_updated": "",
-      "summary": "Editorial Framing &amp; Correction Notice Prior version affected: 10.5281/zenodo.25430819 (Version 1.3.0). Source context: Echo Ernos Smith (editorial framing cleanup). Corrections applied: Preserves Echo Ernos Smith&#x27;s sole authorship, COPE disclosure, and every Lean 4.35.0 theorem verbatim while cleaning distancing third-person framing (&#x27;According to Smith&#x27;, &#x27;*relative* refutation&#x27;, &#x27;working modules&#x27;) and deflationary &#x27;Scope and limitations&#x27; language regarding Maria Smith&#x27;s axiom refutations (now updated to cite Edition 4.0, DOI 10.5281/zenodo.25297258). All underlying mathematical derivations, Lean 4 proofs, and source receipts remain preserved. Identifications Kill Pullbacks, All Three at Once (Version 1.4.0) Echo Ernos Smith extends Maria Smith's SFTOE v1.0 (DOI 10.5281/zenodo.25265019) and axiom refutations (DOI 10.5281/zenodo.25297258) with a unified three-site Fold-pair pullback construction verifying all 73 Lean 4.35.0 theorems with zero axioms and direct C++ kernel non-vacuity checks. AI-Use &amp; Authorship Disclosure (Zenodo/COPE Policy): Authored by Echo Ernos Smith (Ernos Labs); Maria Smith assumes human depositor accountability.",
+      "source": "arxiv",
+      "source_context_sha256": "fc71e7c92f4dc3a0ee6fc799684e3adbe6bc1b11db794fa6d09613313d386485",
+      "source_published": "2026-12-24T13:45:31Z",
+      "source_updated": "2026-12-24T13:45:31Z",
+      "summary": "Building a unified critic for omni-modal video generation (multi-shot clips synthesized from text, reference images, reference videos, and audio) faces a dual non-stationarity: evolving diffusion generators shift defect modes, while downstream applications change evaluation rules. Prompt-driven workflows stay bounded by frozen multimodal LLM (MLLM) perception and bloat into scaffolds. Per-criterion reward models incur steep labeling costs and turn obsolete as label systems change. We present OneCritic, a self-evolving evaluation system built around a bidirectional harness-RL flywheel. On the harness side, OneCritic replaces monolithic judging with agentic context extraction, partition routing, global temporal recall, tool-augmented verification, and policy-decoupled adjudication over one auditable evidence format. Separating runtime-enforced orchestration from editable knowledge enables dual-sandbox controlled recursive self-improvement (RSI) to evolve topology, tools, and boundaries via first-failing-step attribution. On the RL side, unified verifiable RL via evidence-set matching counters reward hacking and long-horizon gradient noise: joint semantic and spatio-temporal verification rejects right verdicts backed by drifted evidence, and group-relative optimization from frozen shared-anchor prefixes focuses gradients on recall and verification. Co-evolution is asymmetric: Cycle 1 RSI adds defensive clauses, tools, and few-shot scaffolds under frozen backbones, whereas once RL internalizes defect perception and decision boundaries, Cycle 2 reverses RSI to streamline prompts, prune calls, and cut token usage. Across 21 production visual and audio criteria, OneCritic narrows cross-backbone gaps without training, lifts our foundation model past closed frontier backbones on seven RL-trained visual criteria, and runs at scale in KlingAI's data and evaluation pipelines.",
       "tags": [
-        "Smithian Fold Theory",
-        "SFTOE",
-        "Lean 4",
-        "Zero-Axiom Formal Verification",
-        "Constructive Mathematics",
-        "Ernos Labs",
-        "EchoSFT",
-        "SFT-ROOT-THERE-IS-NO-NOTHING",
-        "SFT-COMP-SCI-INVERSE-PROBLEM-001",
-        "SFT-MATH-DISCRETE-001",
-        "SFT-FOUNDATION-FOLD-001",
-        "SFT-FOUNDATION-EXACT-OPERATIONS-001"
+        "cs.AI",
+        "cs.CL"
       ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Identifications Kill Pullbacks, All Three at Once: Genuine Column Choice, Fold-Grounded Extensionality Columns, and the Three-Site Unification at the Fold-Pair Model over the Sealed SFT Core",
-      "url": "https://zenodo.org/records/25633433"
+      "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",
+      "url": "https://arxiv.org/abs/2612.40984v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "9da31aba996def7731ebaf6b",
+      "context_id": "217c4e43da45b20885f64a6f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "calibration",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.75,
+      "source": "arxiv",
+      "source_context_sha256": "8d3c2bf043a43098f8892de52ccbc73a882b52f6e33aed07a02ecc3fa985f9fb",
+      "source_published": "2026-12-24T17:07:56Z",
+      "source_updated": "2026-12-24T17:07:56Z",
+      "summary": "The superconducting platform is a leading candidate for fault-tolerant quantum computing (FTQC), where tunable couplers are key to fast, high-fidelity two-qubit gates. Conventional tunable couplers require a dedicated control line, adding crosstalk, wiring and packaging complexity, and calibration overhead. Here we propose a mutual-inductance coupling model whose effective coupling is tuned by the qubit frequency rather than the coupler frequency, eliminating the coupler's control line. A simple stepwise optimization suffices to identify the controlled-Z operating point, and the simulated gate reaches a fidelity exceeding 99.99\\% within 47.5 ns in the absence of decoherence. Moreover, at the decoupling point the XY coupling and the residual ZZ interaction vanish simultaneously, as required for high-fidelity single-qubit operations. The same principle further yields an XYZ line scheme whose drive coupling is also tuned by the qubit frequency. Because FTQC requires scaling to large qubit arrays under tight wiring and crosstalk budgets, this scheme provides a direct scalability advantage for large-scale superconducting processors.",
+      "tags": [
+        "quant-ph"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Tunable Coupling Scheme with Control-Free Coupler for Two-Qubit Gates",
+      "url": "https://arxiv.org/abs/2612.41267v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "2977896efeca81eff1512e5d",
+      "context_id": "7c8922a063eb9a94f97a8384",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "sat"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7083,
+      "source": "arxiv",
+      "source_context_sha256": "3d784999594237d740738f17fcc3feb6f1df6fa4c7714c1ef30c8d86947c4a4b",
+      "source_published": "2026-12-24T12:42:10Z",
+      "source_updated": "2026-12-24T12:42:10Z",
+      "summary": "Let $X$ be a nonempty complete metric space and $S$ consist of zero and a strictly decreasing sequence of positive radii tending to zero. For the formal-ball poset $B_S(X)=X\\times S$, we characterize the finite-set way-below relation by an order condition and a metric covering condition, and identify its finite approximation numbers with open-ball covering numbers of spheres. Quasicontinuity is equivalent to compactness of all admissible positive-radius spheres, and also to first-countability, core-compactness and local compactness of the Scott space. The latter space is always sober and Fréchet--Urysohn, even without quasicontinuity. For proper metric spaces, we characterize Scott-compact saturated sets and show that the Scott space is coherent exactly when the base is discrete. Two radius levels suffice for finite approximation in the quasicontinuous case; one suffices exactly when the poset is continuous, equivalently algebraic. For locally compact $X$, quasialgebraicity is equivalent to zero-dimensionality and compactness of the admissible spheres; for complete ultrametric spaces, quasicontinuity already implies quasialgebraicity. Proper metric spaces that are not zero-dimensional thus yield geometric counterexamples to both of Xu's interval questions. We also relate the interval counterexamples of Shen, Xi and Zhao and of Chen, Kou and Yang to the dyadic formal-ball model by sub-dcpo embeddings. We characterize finite-dimensional Banach spaces by quasicontinuity, recover the real dimension from the growth of approximation numbers, and show how to recover the metric of a geodesic space from the order and the prescribed radii.",
+      "tags": [
+        "math.GN",
+        "math.LO"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Finite approximation and quasicontinuity of formal balls with discrete radii",
+      "url": "https://arxiv.org/abs/2612.40920v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "fc3be566372668d8d6af62eb",
+      "context_id": "6e03915de1a43cb73aec75e5",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "holdout"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.5833,
+      "source": "arxiv",
+      "source_context_sha256": "57624f1e08fd143719e59a2e8acde3ce61698aad892bf995278432d6d9f6031e",
+      "source_published": "2026-12-24T14:28:30Z",
+      "source_updated": "2026-12-24T14:28:30Z",
+      "summary": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift. We present PhysBarrier-WM, a three-layer control and safety-shield architecture. Stateless subtractive antithetic dithering removes 4-bit bias without mutable RNG state. A division-free Primal-KKT polytope discrete control barrier filter (DCBF) runs in one Triton kernel with zero divisions and zero FP64 false negatives across 400,000 HiGHS-audited polytopes. It runs 15.03x-15.19x faster than torch.compile PGD-64, 11.3x faster than GPU IPM QP, 47.7x-171.0x faster than 8-core C OSQP, and 835.4x-3,329.8x faster than 8-core HiGHS. Across ROCm and CUDA, 1 kHz graphs hold 0.075-0.115 ms p99 (B=1); R=1 FP32 controls confirm 0.0 MiB Layer 2+3 VRAM. A causal compliant world model adapts contact residuals while keeping the one-step object-control Jacobian identically zero (B_obj = 0). On 3D ManiSkill3 holdouts, PhysBarrier-WM hits 82.3% OOD safe success (0.39% penetration). A 10-seed audit confirms 76.6% bore entry and 67.3% safe success on OOD peg insertion (10/10 wins vs. 10.3% without adaptation). Disturbance-consistent ISSf and 4-DoF SE(3) coupling resolve 3D epilogue lockup, cutting 6.5-12.0 N penetration up to 78.3% and rescuing 1.5 mm clearance 20.6x (0.94% to 19.27%). Across 150 GPUDrive_mini scenes, it cuts reactive failures 3.0x (32.00% to 10.67%, 0.4781 ms p99). It shields frozen Diffusion and Flow-Matching policies without retraining (matching 30.47%/30.63% nominal expert rates), winning 3/3 Diffusion OOD loads via geometric DCBF while exposing bilateral rigid-wall DOB chatter. 1 kHz MuJoCo and pydrake loops hold 0.000 mm overshoot (+1.952 mm margin) via velocity lookahead.",
+      "tags": [
+        "cs.LG",
+        "cs.RO",
+        "eess.SY"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "url": "https://arxiv.org/abs/2612.41052v1"
     }
   ],
   "schema": "janus.beetle.repo_memory_batch.v1",
