@@ -1,5 +1,5 @@
 {
-  "batch_id": "5314603ff98d76971e17",
+  "batch_id": "a2fbc2998f947e7959d2",
   "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
   "fragment_count": 1,
   "fragment_index": 1,
@@ -246,6 +246,44 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
+      "candidate_id": "9399e5a04c30e85ecc5f83f6",
+      "context_id": "f7d3d41fb870d1b0ee5c2369",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "sat"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.4167,
+      "source": "zenodo",
+      "source_context_sha256": "c147acfff71bd4972ad4aa489eef16b9d1cd9e9773fe7aa25c92144175ee33e0",
+      "source_published": "2026-12-31",
+      "source_updated": "",
+      "summary": "抄録 For the specified finite-alphabet monadic word-gap presentations, an unbordered complementary right-hand side permits a terminating recursive stack normalizer and an exact finite prefix-reachability oracle, giving decidable left divisibility and word problem on arbitrary original words. The explicit family has unbounded complementary degree. The particular length-decreasing one-rule orientation is confluent iff the right-hand side is unbordered, under the stated distinct initial-letter hypothesis. Lean 4.36.0 fresh complete build verifies exact quotient, transfer, recursive normalization, and converse. Classical monadic rewriting and pushdown saturation are credited; no claim of novel general decidability, or of failure of all larger completion systems. 検証範囲(Lean で形式検証した範囲と未検証部分) Fresh complete Lean4.36.0 warnings-as-errors build; printed roots standard foundational axioms. For the specified finite-alphabet monadic word-gap presentations, an unbordered complementary right-hand side permits a terminating recursive stack normalizer and an exact finite prefix-reachability oracle, giving decidable left divisibility and word problem on arbitrary original words. The explicit family has unbounded complementary degree. The particular length-decreasing one-rule orientation is confluent iff the right-hand side is unbordered, under the stated distinct initial-letter hypothesis. Lean 4.36.0 fresh complete build verifies exact quotient, transfer, recursive normalization, and converse. Classical monadic rewriting and pushdown saturation are credited; no claim of novel general decidability, or of failure of all larger completion systems. Internal independent source and mathematical cross-check completed. No external peer review or absolute novelty claim.",
+      "tags": [
+        "one-relation monoids",
+        "Adian algorithm",
+        "word problem",
+        "Lean 4"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Decidable Monadic Word-Gap Presentations with Unbordered Fixed Complements",
+      "url": "https://zenodo.org/records/25842897"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
       "candidate_id": "81a0ac955e365651c6dd5f3c",
       "context_id": "e0faac87b0797a66a6e3c6fb",
       "delivery_preview_only": true,
@@ -293,8 +331,8 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "11254f67fc455fcac4256bd4",
-      "context_id": "5a574797dc2b2488528ac9b4",
+      "candidate_id": "3cbe3928e918788400d79a94",
+      "context_id": "e47a2c40b4c32772945617ba",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
@@ -308,31 +346,20 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "bias",
-        "drat",
-        "sat",
-        "verification"
+        "failure"
       ],
       "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.9583,
+      "score": 4.2917,
       "source": "zenodo",
-      "source_context_sha256": "07e44ba3fc497b0ecf50f076ac1618aba296e67d9de9360b151a3180dbc7b6fd",
+      "source_context_sha256": "c8d43295d9f3e17641e551a571cd3634e75a9f3615b1b3ebfc754cf9857e15ca",
       "source_published": "2026-12-31",
       "source_updated": "",
-      "summary": "Result. In polarized one-dimensional Hubbard, supersymmetric t-J and isotropic Heisenberg chains, a signed initial crossing count and a coherent rotation together predict the wave on the square-length clock. The count exhausts the regular variance rate of the summed current, but a scalar displacement misses the conversion of the orthogonal quadrature. For an electron-density wave at unit mean filling, opposite pair phases can produce opposite physical hopping currents. Method. On saturated gases, ordered scattering amplitudes select both the crossing law and a quadratic phase. In mixed polarized products, an open spin-exchange identity and averaging over disjoint ranges of operator support give a norm estimate for the torque. Charge tags and two-clock observables distinguish the predicted translation from independent resampling. Scope. The saturated calculation has no reversed carriers in its reference and excludes the t-J rapidity pole. The full-rank calculation uses nonzero axial bias at infinite temperature. For a specified phase-marked Hubbard pulse, five short windows suffice and are necessary at error 0.155 under bounded tilt; an entropy cap alone leaves a positive error at every fixed order. In the full-rank experiments the optimal number of single-copy mean channels for an interval of clocks scales as ε^(−2). Version 1.1.0. Updated the AI disclosure. The scientific results and proofs are unchanged. Files. Preprint.pdf (12 pages); Supplement.pdf (43 pages); Source.zip (LaTeX sources, supporting files and build instructions). Project: Torchbearer . System paper: J. Wen, M. Liu, and C.-K. Duan, Autonomous theoretical research with persistent memory and blinded verification , Zenodo, v1.1.0 (2026). AI disclosure. GPT-6.3 Astra contributed to all mathematical and physical derivations. Gemini 4 Neon contributed to writing the manuscript.",
-      "tags": [
-        "coherent spin waves",
-        "Hubbard model",
-        "Heisenberg spin chain",
-        "supersymmetric t-J model",
-        "eta pairing",
-        "quantum transport",
-        "hydrodynamic fluctuations"
-      ],
+      "summary": "Abstract Sheaf-theoretic gluing asks whether mostly truthful local data assemble into a global section. This paper studies the reverse problem. A decision maker faces many coherent explanations of observed outcomes, most of them tailored by advisors, and a small true part that is offered early and easily set aside. As evidence chosen by the decision maker arrives, explanations are trimmed, glued, set aside and revived. Explanations are models of out- comes grouped into lines of thinking, which are groupoids of models and symmetries. Their evolution is a zigzag of categories, a diagram and not a chain complex, whose persistent part is the information subspace. The results work at three levels: sets and orders, categories, and complexes. There are six main contributions. (1) Truth-preserving trimming and certi- fied decisions. Under honest evidence the truth is never refuted. A wrong certified decision requires the truth to have been set aside, with a regret bound. Claims split canonically into necessary, contingent and impossible. Decision classes that no further evidence separates leave a choice that is exactly a strictly positive private prior, which we call instinct. (2) Information subspaces and transport. Gluing is safe exactly along Fisher-invisible directions, the degree-zero cohomology of a deformation complex. Links between lines carry content only from invisible directions to obstructions, and decoys hide for times of order &epsilon;&minus;2, &epsilon;&minus;4 or forever. The transport theorem of Paper II makes the zigzag well defined. (3) Witness- indexed shattering. A record of claims, relations and compatibility conditions is coloured sound, suspected or false by the admissible explanations of how it may have been altered. Arrivals freeze or unfreeze the colours, and decisions are certified over pairs of explanations and interpretations. Whenever a witness exists, a categorical twist realised by the record is certified rather than merely suspected. Information that arrives but is not assimilated can make a certificate wrong only through an unassimilated reopening. (4) dg descent on records. Four-fold overlaps carry a linear differential that needs continuous symmetries, and an independent categorical twist in degree three. On an alpha complex, a dg-category built from the sources&rsquo; homotopies has a four-fold descent failure that the homotopy category cannot see. Each admissible reading of the record glues on its own, and the readings glue over their union because their algebra is descendable. Whether readings agree on the sound core is a question the dg layer answers and the homotopy category cannot. (5) Probabilis- tic descent and its interface with the categorical one. Refining a credal model by a latent variable descends exactly on rectangular models. A chosen kernel splits the unit of a sep- arable algebra and invents certificates. The decisions a coupled model supports need only the lower values of the payoffs that rebuilding lowers. Any realization of categorical descent data in credal models keeps only isomorphism classes, and positivity is an obstruction the categorical side cannot see. Along a cover of contexts, descent data have no higher coherence, signed descent is always effective, and failure on overlaps and contextuality have separate 1 certificates. Gluing never removes a certificate for a payoff on one context. One test, the matching map at a cell, organises these results: evidence at a cell is redundant, strengthen- ing, obstructed, or leaves room, and evidence that changes nothing on a cell&rsquo;s faces can act at a distance only on cyclic complexes. (6) From evidence to decision: chambers, causes and reasons. For 3 &times; 3 tables, Paper II&rsquo;s crepant chambers are the regions of the nine odds-ratio hyperplanes. Laws reach them through their interaction part, which the margins never see, so an unforeseen interaction is a wall crossing invisible to the margins. A causal reading foliate",
+      "tags": [],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Coherent Spin and Charge Waves on Polarized Quantum Backgrounds",
-      "url": "https://zenodo.org/records/25820328"
+      "title": "Trimming Explanations Paper III: information subspaces under evolving and adversarial evidence",
+      "url": "https://zenodo.org/records/25853040"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -432,40 +459,6 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision",
       "url": "https://arxiv.org/abs/2612.48653v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "4a52a05958a9fce37477864d",
-      "context_id": "2743d3bca77201db9a6c244c",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.2917,
-      "source": "arxiv",
-      "source_context_sha256": "b97783195da2464dc46eec79fd167794d96d0d18a44fc2a6f98399c82c6b001c",
-      "source_published": "2026-12-30T12:33:22Z",
-      "source_updated": "2026-12-30T12:33:22Z",
-      "summary": "In-car agents use large language models (LLMs) to interpret user requests and call services such as vehicle control and navigation. They must choose among tools with similar functions, respect safety constraints as vehicle conditions change, and use dialogue and long-term memory to fill in missing details. We introduce MICAR-bench (Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark), a benchmark of 1,000 Chinese-language tasks grounded in five fictional user profiles, life-event timelines, and 300 simulated trips. Its simulator provides a searchable catalog of 500 logical vehicle tools, dynamic vehicle states, persistent memory, and connected services. A unified protocol supports repeated evaluation and trace analysis across agent architectures. We evaluate eight language models and two agent architectures in 45,000 task runs. Reliable execution across repeated runs remains challenging. The best-performing configuration succeeds in all five runs on 75.2% of tasks. With NaiveAgent, Qwen3.8-27B completes 87.8% of tasks at least once in five runs, compared with 11.4% for Qwen3.5-4B (Pass@5). In a controlled test of simple vehicle-control tasks, Qwen3.5-4B echoed earlier replies when dialogue was retained, claiming completion without acting in no-fault histories and reporting the available target tool as busy after earlier failure reports. MICAR-bench provides a testbed for measuring execution reliability and diagnosing failures in in-car agents. We plan to release the task dataset and simulator source code.",
-      "tags": [
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark",
-      "url": "https://arxiv.org/abs/2612.48363v1"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -697,79 +690,6 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "bcaba689ff93e26bb220f1aa",
-      "context_id": "b99a26ad2cb64b8c6aafb43d",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark",
-        "sat"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.8333,
-      "source": "arxiv",
-      "source_context_sha256": "2f9fe95f9b452ae1107ca3fa9c8ed58422ab57ffa69f56132c9f7fb6589a18a5",
-      "source_published": "2026-12-30T10:37:12Z",
-      "source_updated": "2026-12-30T10:37:12Z",
-      "summary": "Despite efforts to satisfy the information needs of large language model (LLM) agents, search itself can give rise to new needs that go unrecognized. Our analysis shows that dependencies across search steps can reveal these needs before agents actively pursue them. Many approaches rely on LLMs to infer these dependencies from interaction histories, but LLMs often struggle to integrate evidence scattered across long contexts. A similar challenge arises in incremental program analysis, where compilers trace dependencies after a local edit to identify and recheck affected code elsewhere. Drawing on this principle, we propose TraCo, which organizes search trajectories around cross-step dependencies to recognize emerging information needs. Structural analysis links new findings to earlier ones that may warrant reexamination, while semantic analysis reassesses them together to determine what to verify and why. Across three benchmarks and two LLMs, TraCo consistently outperforms the strongest baseline on the primary task metrics by up to 10.45 percentage points. Further analysis shows that TraCo can recognize new reasons for revisiting the same question.",
-      "tags": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "TraCo: Trajectory Compilation for Recognizing Emerging Information Needs in LLM Agents",
-      "url": "https://arxiv.org/abs/2612.48189v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "792ec1986a590c1c99c8df64",
-      "context_id": "792ef31f7f201254b5c80fb2",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark",
-        "sat"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.8333,
-      "source": "arxiv",
-      "source_context_sha256": "deb0f894bd69d19616fc2f9b6859dfdf698084eaa3c5a7bb0c431626fb934a9d",
-      "source_published": "2026-12-30T09:56:58Z",
-      "source_updated": "2026-12-30T09:56:58Z",
-      "summary": "Agents engaged in sustained interactions need to accurately recover dispersed and evolving facts from growing dialogue histories. Existing structured memory systems face two challenges: (1) how to construct memory cost-effectively while preserving fine-grained evidence; and (2) how to reliably obtain sufficient evidence from memory. To address these challenges, we introduce Lightweight Graph Memory (LGMem), a memory framework that combines efficient memory construction with reflection-guided iterative retrieval. During construction, LGMem uses lightweight entity and keyword extraction to incrementally connect original sentences through shared anchors, building graph memory that retains raw dialogue evidence without calls to large language models (LLMs). At query time, LGMem uses local graph propagation to retrieve candidate evidence across sessions and stateful reflection to identify evidence gaps and iteratively refine queries to gather missing evidence. Experiments across multiple benchmarks show consistent QA gains over strong baselines. With GPT-5.6-Luna, LGMem improves QA accuracy on LongMemEval-S by 2.5% relative to the strongest baseline while reducing generative token consumption for memory construction and access by 97.95%. On BEAM, LGMem significantly outperforms the strongest baselines across dialogue histories ranging from 100K to 1M tokens, achieving relative QA score improvements of 8.4%--13.3% and token reductions of 28.2%--84.5%, demonstrating a favorable trade-off between QA performance and token cost.",
-      "tags": [
-        "cs.CL"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "LGMem: Lightweight Graph Memory for Long-Term Conversational Agents",
-      "url": "https://arxiv.org/abs/2612.48131v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
       "candidate_id": "78e68b041e4a715b774fa629",
       "context_id": "9e10ac7401354c425915acb9",
       "delivery_preview_only": true,
@@ -846,6 +766,50 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
       "url": "https://arxiv.org/abs/2612.48936v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "fcd8bd4c7cd0cda419532afb",
+      "context_id": "2664da1d5f5453623c98d2ae",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "zenodo",
+      "source_context_sha256": "ec1e97d94ab658665c0e370bcf085098df295e0773ac3120fded44657f9c7c35",
+      "source_published": "2027-01-01",
+      "source_updated": "",
+      "summary": "Internal register bit-width pruning in cascaded integrator-comb (CIC) decimation filters uses Hogenauer's 1981 rule as the default textbook/industrial baseline, which splits the allowable output quantization variance uniformly across all 2N internal stages. We formulate minimum-cost register bit-width allocation for overflow-free N-stage CIC decimators by retaining Hogenauer's exact L1 MSB growth bound B_max = ceil(N*log2(RM)) + B_in - 1 while minimizing weighted hardware bit cost sum w_j b_j subject to the exact L2 total output noise-variance budget sum sigma_j^2(B_j) &lt;= sigma_max^2. Establishing the box-constrained Karush-Kuhn-Tucker convex relaxation using the exact lower envelope sigma_tilde_j^2(B_j) = (1/12)*F_j^2*(4^{B_j} - 1) yields a rigorous water-filling lower bound showing that optimal stage noise variances scale proportionally to stage weights w_j rather than uniformly. Integer convexity and separability of the marginal noise increment Delta sigma_j^2(B_j) prove that a simple greedy algorithm is globally optimal under box constraints for unweighted register bits (w_j = 1, verified against exact MILP in 120/120 cases) and within 2.05 bits of the continuous KKT lower bound, whereas for non-uniform clock-rate weights (w_j in {R, 1}) greedy is a fast heuristic matching exact MILP in 102/120 cases (max gap 1.01%). To benchmark the allocator on a range of designs, we evaluate 120 standard CIC configurations spanning decimation ratios R in {4, 8, 16, 32, 64}, differential delays M in {1, 2}, filter orders N in {3, 4, 5, 6}, and word lengths 12-16 bits. Small improvements over classical Hogenauer pruning are obtained in all 120 tested configurations, with savings over Hogenauer of 1.41% average (2.50% maximum; 1&ndash;5 bits across all 120 configurations, and 2&ndash;4 bits in the six showcase designs) for the exact unweighted optimum in register area and 2.44% average (4.28% maximum) in clock-rate-weighted switching activity without relaxing the output SNR constraint. Equally importantly, our rigorous box-constrained KKT lower bound certifies that the exact unweighted integer optimum is at most 2.05 bits above the continuous convex-relaxation floor, while classical Hogenauer pruning uses only 1&ndash;5 more register bits than that integer optimum across all 120 tested configurations (2&ndash;4 more bits in the six showcase designs), explaining why aggressive ad-hoc heuristics cannot claim substantially larger savings without violating the noise floor. Numerical bit-exact two's-complement fixed-point simulations across six canonical showcase designs observed zero arithmetic overflows, which retaining B_max guarantees analytically, and empirical output quantization variances within the analytical L2 budget (0.132-0.153 LSB^2). Given any (R, M, N, B_in, B_out) and stage-cost weights, the derived KKT bound, exact unweighted greedy allocator, and MILP-verified weighted solver provide a CPU-reproducible alternative to classical Hogenauer pruning for the designs studied here. CPU-only analytical and numerical study. Code and data are available from the author on request.",
+      "tags": [
+        "CIC decimation filter",
+        "Hogenauer pruning",
+        "fixed-point word-length optimization",
+        "register bit-width allocation",
+        "water-filling lower bound",
+        "greedy integer optimality",
+        "multirate DSP",
+        "VLSI signal processing",
+        "quantization noise",
+        "overflow-free arithmetic"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "L1/L2 Register-Bit-Width Allocation for Overflow-Free CIC Decimation Filters with Exact Unweighted Greedy Pruning",
+      "url": "https://zenodo.org/records/25852988"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -1354,8 +1318,8 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "73dc5bf4a5e960d0e0a7163f",
-      "context_id": "a5cd1d0b0c5549fe5f125de6",
+      "candidate_id": "ecc3aad278950bb65795685e",
+      "context_id": "31ebb290a2b56be433e69181",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "formal_proof_verification::CONTROL",
@@ -1369,24 +1333,30 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "baseline",
+        "benchmark",
         "verification"
       ],
       "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.8333,
-      "source": "arxiv",
-      "source_context_sha256": "06bf6fde9f138eb76b4eddc6e455c0c70553e15f51fad18e473e5e34fb2dbe1b",
-      "source_published": "2026-12-30T10:53:53Z",
-      "source_updated": "2026-12-30T10:53:53Z",
-      "summary": "Two cameras can agree simply because both inspected the wrong rack row. We study how the provenance and spatial alignment of observations constrain a supervisor's decision to rule out a target. TetrisDog XR specifies how an interface should display the selected region, the evidence covering it, and the conclusions that must be withdrawn when a spatial mapping changes. We derive exact check budgets under uncertain registrations and characterize when spending a single trusted reference check preserves the ability to complete verification. In a synthetic rack audit, a shared one-row shift produced 15 false exclusions among 49 possible matches. Accounting for that shift prevented all 15, whereas a larger shift broke the guarantee. In a separate replay of 5,456 recorded ultrasound scans, exact planning reduced the summed worst-case cost of simulated checks in 12 of 36 settings and tied the stronger restricted baseline in the remaining 24. Together, these results identify when a new view can resolve ambiguity and when the supervisor requires a different spatial reference. A single-operator walkthrough illustrates the interface. Comparative human performance and physical recovery remain untested.",
+      "score": 5.875,
+      "source": "zenodo",
+      "source_context_sha256": "4de95834f6444074b76fd0401b478dc8ba70d13bf690476a0577360890928345",
+      "source_published": "2026-12-31",
+      "source_updated": "",
+      "summary": "This unreviewed research monograph examines octonionic associator identities, a spin-one graph-Laplacian gauge model and a conditional construction of Lorentzian signature. It distinguishes exact algebraic results from physical hypotheses. The thermodynamic Maxwell phase remains open. The accompanying archive contains LaTeX source, 31 recovered vector figures, finite-size summary data, independent Python verification scripts, results and checksums. The scripts reproduce the Cayley&ndash;Dickson checks, full-link Gram traces, weighted summary fits and the deterministic L=2 benchmark. They verify the equivalence of the seam and uniform twists and investigate the sensitivity of the stiffness estimate to numerical step size. The higher-volume estimates are archival. The original stochastic histories, historical sampler and original sparse eigensolver are outside this deposit. The summary fits can be checked from the supplied tables. No new stochastic simulations were run. The manuscript, figures, summary data, documentation and results use CC BY 4.0. The independent Python verification scripts use MIT. See LICENSES.md and FILES.tsv in the archive.",
       "tags": [
-        "cs.HC",
-        "cs.RO"
+        "quantum information",
+        "octonions",
+        "associator",
+        "graph Laplacian",
+        "quantum link models",
+        "helicity stiffness",
+        "Lorentzian signature",
+        "relational time"
       ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "TetrisDog XR: Evidence-Based Human Supervision for Physical AI and Embodied Robots",
-      "url": "https://arxiv.org/abs/2612.48208v1"
+      "title": "Information-First Relational Dynamics: Octonionic Foundations, Relational Quantum Structure, and Emergent Lorentzian Causality",
+      "url": "https://zenodo.org/records/25842040"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -1423,49 +1393,6 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "Cross-Layer Cooperative Intelligence in Assistive and Rehabilitative Robots- A Futuristic Perspective",
       "url": "https://arxiv.org/abs/2612.49009v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "592319ecc05fda2fba5ba726",
-      "context_id": "dace576a256cc9df8ece1f1b",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "control",
-        "verification"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.7917,
-      "source": "zenodo",
-      "source_context_sha256": "cf58d7df7808e53fbdf0611a5e946658c31d9b1797d1fa23c7dbbb67ca6d46cd",
-      "source_published": "2026-12-31",
-      "source_updated": "",
-      "summary": "Result. The longitudinal Drude weight of the zero-field easy-axis spin-½ XXZ chain vanishes. An initial spin fluctuation paired with the signed flux of spin-reversal-even fluctuations predicts the full triangular current variance. The displacement variance rate B is finite and strictly positive. The heat coefficient is B/2. Method. Nested projections control the memory of a transfer sweep in a correlated Gibbs state. A comparison between two auxiliary spin sizes bounds the contribution of arbitrarily large labels. A positive source in the equilibrium equations fixes strict positivity. A separate finite twist translates the spin test at diffusion times; the thermal average gives the heat kernel. Scope. The thermodynamic limit precedes the long-time limit and the refinement of the initial probes. The result holds at each fixed finite inverse temperature, including the infinite-temperature trace. It concerns one longitudinal channel and a one-time fluctuation law. Two bounded-likelihood preparations can agree inside every energy block and on any fixed number of windows shorter than the ballistic travel scale, yet differ in the leading spin fluctuation at diffusion times. Version 1.1.0. Updated the AI disclosure. The scientific results and proofs are unchanged. Files. Preprint.pdf (12 pages); Supplement.pdf (33 pages); Source.zip (LaTeX sources, supporting files and build instructions). Project: Torchbearer . System paper: J. Wen, M. Liu, and C.-K. Duan, Autonomous theoretical research with persistent memory and blinded verification , Zenodo, v1.1.0 (2026). AI disclosure. GPT-6.3 Astra contributed to all mathematical and physical derivations. Gemini 4 Neon contributed to writing the manuscript.",
-      "tags": [
-        "XXZ chain",
-        "spin diffusion",
-        "quantum integrability",
-        "hydrodynamic fluctuations",
-        "spin transport",
-        "Drude weight",
-        "Green–Kubo formula",
-        "Gibbs states",
-        "generalized hydrodynamics"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Spin Diffusion from Initial Fluctuations in the Easy-Axis XXZ Chain",
-      "url": "https://zenodo.org/records/25820305"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -1663,46 +1590,6 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "4273a5a569ba88a188edd77c",
-      "context_id": "44223f353c5a2e6a12e5c33d",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "sat"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.5,
-      "source": "zenodo",
-      "source_context_sha256": "03631c0a126e8fed0ae8241277a1640d1230f86e2f788348ed6ab5526ce6a4fc",
-      "source_published": "2026-12-30",
-      "source_updated": "",
-      "summary": "LoessScape is a land-use and land-cover dataset for semantic segmentation of high-resolution remote sensing imagery. It covers two complete, adjacent regions of loess hills and gullies, Region A (about 2,085 km&sup2;) and Region B (about 521 km&sup2;), each at three resolution levels: 0.475, 0.95 and 1.9 m. Each level has its own imagery, and human annotators labelled both regions completely at every level, using 14 classes. The dataset contains 34,472 pairs of image and label tiles. Each tile covers 486.4 m &times; 486.4 m, and tiles do not overlap. Because every tile carries its position, predictions can be reassembled into a map of the entire region and compared with the labels. Either region can be used for training and the other for testing. Files: - images_&lt;region&gt;_&lt;level&gt;.zip (six archives): RGB images, one archive per region and level - labels.zip: labels of both regions at all three levels - metadata.zip: tile tables with the training and validation split, dataset information and class list - README.md, LICENSE and MD5SUMS.txt The underlying base imagery is derived from Google satellite imagery.",
-      "tags": [
-        "land-cover mapping",
-        "semantic segmentation",
-        "benchmark dataset",
-        "cross-region generalization",
-        "domain adaptation",
-        "map quality assessment"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "LoessScape: A Two-Region, Three-Resolution Land-Cover Dataset",
-      "url": "https://zenodo.org/records/25781043"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
       "candidate_id": "c596689eddc623ec2a4432eb",
       "context_id": "3439eee3a8dd97a705fea3a7",
       "delivery_preview_only": true,
@@ -1843,6 +1730,111 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "Emergency Silent Engines -- A Design Study of Fully Autonomous Computing for Fire Services, Emergency Medical Services, and Civil Protection",
       "url": "https://arxiv.org/abs/2612.49048v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "9ff23046e99ebf226429b6cb",
+      "context_id": "4a8bb4efc3d80c2f7818d52a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "zenodo",
+      "source_context_sha256": "87e868856ca8cc371e990214cd48ab106c5a26d939d514286aebdd15979d4710",
+      "source_published": "2026-12-31",
+      "source_updated": "",
+      "summary": "Data, code and documents that reproduce the results of the study \"Recruitment, tax incentives, sponsor experience and country choice for industry-sponsored multinational clinical trials in 27 countries: a preregistered registry-based study\". The study treats each industry-sponsored multinational phase II&ndash;III trial registered in ClinicalTrials.gov and started in 2010&ndash;2024 as a choice among 27 candidate countries (11,913 trials) and relates a country's inclusion to its recruitment performance, its research and development tax subsidy rate and the sponsor's earlier trials in the country. The protocol and its two amendments are registered on the Open Science Framework (https://doi.org/10.17605/OSF.IO/3GNWM). Contents of the zip file: code/ holds the Python scripts (scripts 01, 04, 05, 06, 07, 08 and 09 run from the package and write the result files; the files ending in _AS_RUN.py are the record of the downloads and of the other steps); data/ holds the source data as downloaded on 28 December 2026 (ClinicalTrials.gov, OECD, World Bank) and two derived inputs; results/ holds the result files, tables and figures reported in the article; docs/ holds the registered protocol, the two amendments, the log of deviations and the supplementary appendix; README.md explains how to run the scripts, what each file is and the checks made. Licence: the author's own material (code, derived data, results and documents) is under CC BY 4.0. The source data belong to their providers and are redistributed, with attribution, only so that the results can be reproduced: ClinicalTrials.gov (U.S. National Library of Medicine), OECD and World Bank; they are not covered by that licence. The ClinicalTrials.gov files are a fixed copy of 28 December 2026 and are not kept up to date; the current records are at https://clinicaltrials.gov. The README describes the fields kept and the modifications. The analysis code and the documents were prepared with the assistance of a generative AI tool (Claude, Anthropic) under the author's supervision, as declared in the article. Version 1.0.1 (31 December 2026): one sponsor name replaced by a neutral text, corrected appendix, new check script 09; no result of the models changed. The changes are listed at the end of the README.",
+      "tags": [
+        "clinical trials",
+        "country selection",
+        "patient recruitment",
+        "research and development tax incentives",
+        "sponsor experience",
+        "ClinicalTrials.gov",
+        "preregistration",
+        "replication package"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Replication package for \"Recruitment, tax incentives, sponsor experience and country choice for industry-sponsored multinational clinical trials in 27 countries: a preregistered registry-based study\"",
+      "url": "https://zenodo.org/records/25838628"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "5972a522d69bf57b5426cb62",
+      "context_id": "07cdf5fba934ca175447378a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "zenodo",
+      "source_context_sha256": "d3bf1f0a61f1e60abadb959d31cd7c3d8102220fcf150dbac95ec86801160563",
+      "source_published": "2026-12-31",
+      "source_updated": "",
+      "summary": "No description provided.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "MarcoNZreal/gmsvar-replication: v1.7",
+      "url": "https://zenodo.org/records/25852881"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "69ecd34d86a095b4a5f44938",
+      "context_id": "e1a832515df7a51a24a8c85a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "zenodo",
+      "source_context_sha256": "d3378057a4baa1b0abb2ec056de41139b771a002ee13663b4c72740f4436504a",
+      "source_published": "2026-12-31",
+      "source_updated": "",
+      "summary": "Restricted material of the ForestBench benchmark: the hidden test cases, the reference programs, the seeded errors and the code delivered by the models in 502 sessions. The files would reveal the answers of the benchmark and could enter the training data of future models. Editors and reviewers receive access during peer review; other researchers can request access for research. Please do not publish the files or paste them into online AI services. The open material (task cards, scoring software and results) is available at https://doi.org/10.5281/zenodo.25822206.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "ForestBench: hidden test cases, reference programs, seeded errors and delivered code (restricted)",
+      "url": "https://zenodo.org/records/25822261"
     }
   ],
   "schema": "janus.beetle.repo_memory_batch.v1",
