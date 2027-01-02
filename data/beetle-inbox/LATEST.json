@@ -1,9 +1,496 @@
 {
-  "batch_id": "7cc3f008461b1adc5132",
+  "batch_id": "f925e04c72140ea94f03",
   "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
   "fragment_count": 1,
   "fragment_index": 1,
   "items": [
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "15ce6447a1702f8e4eb97635",
+      "context_id": "e97a6734728889bc54fa3b97",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::REVERSE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "inversion",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.25,
+      "source": "zenodo",
+      "source_context_sha256": "e10d4a64d737783b562e4f3ac2f23416d443a1407c897f77dc430f5fe438787b",
+      "source_published": "2027-01-01",
+      "source_updated": "",
+      "summary": "The distinction between regular geometry, constrained state reconstruction and dynamical stability motivates a continuation of the Raumenergietheorie (RET) research on regular black holes. We extend the published treatment of conserved matter and radial stability to massless kinetic photon populations, optical trapping, angular-momentum response and physically admissible coupling of inner and outer effective sources. A spherical Einstein&ndash;Vlasov photon shell provides a reference core with regular local geometry and separated optical turning branches. Conserved charge&ndash;vacuum matching and exact conditional energy-condition certificates give effective two-horizon and inner-extremal continuations. A global radius bound excludes preservation of specified original exterior parameters under a restricted energy-condition contract; varying the exterior parameters gives a constructive conditional alternative. First-order axial frame dragging is derived from the kinetic distribution, while axial conservation prevents spontaneous generation of net angular momentum in a closed initially unbiased population. The angular normal-stress mismatch of a rotating collar is converted into an inverse positivity problem, and stronger pressure-generation bounds quantify the available radial energy budget. A vacuum-preserving alternative changes the collar mass gradient rather than increasing vacuum density. Its initial pressure-only junctions are further developed into freely closed second photon shells with smooth spectral weights and separated optical barriers, without a prescribed reflecting wall. Two-shell weak axial coupling produces a symmetric positive response matrix with negative cross terms, and the narrow optical gaps constrain the admitted biases. Finite-moment calculations identify departures from linear pressure and density response requiring a future even-parity metric calculation. The results are conditional mathematical and numerical statements for explicitly declared source models. Their contribution is the connected RET reconstruction and admissibility analysis, not a derivation of new Einstein equations, a proof of spontaneous nuclear formation, or universal nonlinear stability. Direct predecessor: https://doi.org/10.5281/zenodo.25863888. Foundational RET publications: https://doi.org/10.5281/zenodo.25857260 and https://doi.org/10.5281/zenodo.25861041. Independent research preprint, 117 pages, 13 chapters, 206 numbered equation groups, 55 tables, 14 figures and 33 references. Includes editable manuscript and reproducibility archive with 165 source files and verified SHA-256 manifests. No independent peer review, endorsement or new astronomical observations are claimed.",
+      "tags": [
+        "Raumenergietheorie",
+        "Regular black holes",
+        "Einstein–Vlasov system",
+        "Photon shells",
+        "Optical trapping",
+        "Inner extremality",
+        "Frame dragging",
+        "Angular momentum",
+        "Energy conditions",
+        "State reconstruction",
+        "Spectral inversion"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Self-Gravitating Photon Cores and Inner-Extremal Regular Black Holes: An Integrated RET Study of Energy–Geometry Reconstruction, Conserved Kinetic Sources, Optical Confinement and Coupled Axial Response",
+      "url": "https://zenodo.org/records/25866627"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "7791993a30249c0753adbe8c",
+      "context_id": "5342eb3d9d3c0e55c58d303c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::REVERSE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.1667,
+      "source": "arxiv",
+      "source_context_sha256": "d46054e1108f8e201530bacf57285e84072ebee64d39fa85c72e7c20f79dbfce",
+      "source_published": "2026-12-31T15:33:15Z",
+      "source_updated": "2026-12-31T15:33:15Z",
+      "summary": "We study whether conditional entropy determines the finite, fixed-length memory needed to attain a specified decision risk. Embedding established regular hypergraph constructions in strictly positive, doubly stochastic two-level transition matrices gives channels with identical row and column probability multisets and equal Shannon capacity. Nevertheless, their optimal memory budgets differ. We derive exact finite-menu risk curves: for $n = 6 \\times 2^q$ states, the two constructions require $q+1$ and $q+2$ bits, respectively, through an explicit range of regret tolerances in this class. For a four-bit random-access problem with a fixed three-bit archive, we prove that four canonical reconstruction sets suffice for every conditional posterior. This exact exclusion-cost realization separates irreducible historical uncertainty from compression regret. At age two, two four-state processes with matching conditional entropy yield optimal one-bit excess errors of 0.4525 and 0.5500 percentage points. Their minimum memory budgets at a tolerance of 0.5 percentage points are one and two bits, respectively. Independent exhaustive computation reproduces all 96 analytical conditions. A fixed-seed replay of 24 paired simulation batches reproduces the archived records, consistent with the predicted one-bit risk difference. The examples identify how decision compatibility, rather than posterior entropy alone, can determine finite task-specific memory requirements.",
+      "tags": [
+        "cs.IT"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Equal Entropy, Unequal Memory: Decision Compatibility and an Exact Random-Access Counterexample",
+      "url": "https://arxiv.org/abs/2612.50709v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "338ef69f002d96420cbdc7bb",
+      "context_id": "103c4d840a29f40d4b941d89",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::REVERSE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "inversion"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "arxiv",
+      "source_context_sha256": "8391214739a0ae832b6f5ff0a8b337ae498564558f429087101c07a4b613b369",
+      "source_published": "2026-12-31T18:53:58Z",
+      "source_updated": "2026-12-31T18:53:58Z",
+      "summary": "Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute derivatives, making them incompatible with current state-of-the-art derivative-based Bayesian inference techniques such as advanced MCMC methods, like Hamiltonian Monte Carlo, or methods that parameterize the posterior (Variational Inference). We address this critical issue by introducing a modular approach that combines black-box variational inference (BBVI) with deep generative priors, enabling efficient and accurate high-dimensional Bayesian inversion with a black-box forward map. Our methodology introduces a novel gradient correction term and sampling strategy tailored for BBVI, which collectively diminish gradient errors by several orders of magnitude, even with minimal batch sizes. This results in significant reduction in the number of forward model evaluations required. Furthermore, integrating our method with Generative Adversarial Network (GAN)-based priors enables the solution of high-dimensional inverse problems. We validate our algorithm's effectiveness on multiple physics-based inverse problems using both simulated and experimental data, including a problem of hydraulic tomography. In comparison to Markov Chain Monte Carlo (MCMC) methods, our approach consistently delivers superior accuracy and substantial improvements in both statistical and computational efficiency, often by an order of magnitude.",
+      "tags": [
+        "stat.ML",
+        "cs.CE",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+      "url": "https://arxiv.org/abs/2612.51164v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "4d6be03433aaf6607c7c968a",
+      "context_id": "c66498f32a55fe97650f3c09",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::REVERSE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction",
+        "sat",
+        "verification"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.2083,
+      "source": "zenodo",
+      "source_context_sha256": "b364af4e0a25fdc3f02245467346430e23fb78d2400da17cb5da856c26867a69",
+      "source_published": "2027-01-02",
+      "source_updated": "",
+      "summary": "This preprint gives an algebraic construction of 25 equiangular lines in six complex dimensions. All 300 pairwise overlap magnitudes equal 1/&radic;z &asymp; 0.365942012542152, where z is the real root of z&sup3; &minus; 16z&sup2; + 83z &minus; 144 = 0. Two exact arithmetic checks establish the pair identities and the rank-six Gram representation. The construction responds to Dustin G. Mixon&rsquo;s question about James Kelly&rsquo;s numerical configuration, which builds on Shivang Goria&rsquo;s 24-line result. Thirteen accompanying worksheets investigate whether the maximum overlap can be lowered. They establish local exclusions and rule out a strict improvement in fifteen specified families where one common complex linear transformation acts on fifteen original lines and the other ten lines may be chosen freely. They also derive necessary conditions on the relative phases of any better arrangement. Global optimality remains open in this work. Version 1.0 includes a collected PDF and a companion archive with exact data, proof notes, verification programs and nine interactive explorers. Lisa Michelle Doumbouya proposed the phase and optimisation investigations. ChatGPT developed the algebraic reconstruction, mathematical arguments, code and explanatory materials. The work is offered for independent review.",
+      "tags": [
+        "Equiangular lines",
+        "Complex projective line packing",
+        "Relative phase",
+        "Gram matrices",
+        "Computer-assisted proof"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "25 Equiangular Lines in Six Complex Dimensions: An Exact Construction and Optimisation Tests",
+      "url": "https://zenodo.org/records/25871369"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "405ac446820369a9e5e9c594",
+      "context_id": "8f4c352f8397b48d6512575a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::REVERSE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction",
+        "sat",
+        "verification"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.2083,
+      "source": "zenodo",
+      "source_context_sha256": "535f817befe40b9f1a34d753dfe053545cf738403fab8cd18a943319b6cbcc67",
+      "source_published": "2027-01-02",
+      "source_updated": "",
+      "summary": "This preprint constructs an explicit integral basis for all linear relations among the chromatic symmetric functions (and formal cut polynomials) of caterpillars, determines the Smith normal form of internal six-term relations on caterpillars, locates the sharp branching threshold for bounded six-term generation, proves superpolynomial growth of the first-layer binary obstruction, and establishes sharp uniform support bounds for integral corrections. Main results: 1. Integral caterpillar kernel basis &amp; internal Smith form (Theorems 1.3 and 1.4, Corollary 10.1): Two explicit families of spine differences form an integral basis for all linear relations among caterpillars (addressing the direction posed in M. Tang's 2026 Ph.D. dissertation, Section 3.4, p. 44). In formal cut coordinates the construction works over every unital commutative ring. The complete Smith normal form, free rank, and 2-torsion structure of the six-term lattice confined to caterpillars are determined. 2. Sharp branching threshold &amp; superpolynomial obstruction (Theorems 1.1, 1.2, 7.4, 7.5, and 11.1): Deleting all original leaves simultaneously once defines the branching excess e(T) = sum_{v in D(T)} max{deg_{D(T)}(v) - 2, 0}. For every bound j &gt;= 2, six-term rows satisfying e &lt;= j on each of the six displayed trees, before cancellation, generate the full restriction J &cap; V_j = J_j over every unital commutative ring. At j = 1 this fails in every order n &gt;= 11 over Z and every ring in which 2 is a nonunit, with superpolynomial binary defect growth liminf_{n -&gt; infty} log_2(b_n - d_n) / (log_2 n)^2 &gt;= 1/4 persisting even when a single core vertex of arbitrary branching degree is permitted (Theorem 11.1). 3. Sharp uniform support bounds (Theorem 9.1, Corollary 13.1, Proposition 13.2): Over every unital commutative ring in which 2 is a nonunit, the least uniform support bound per additional integral correcting row (for the full kernel or any positive excess layer) is six when restricted to caterpillars and four when a trivalent core vertex is permitted. Both lower bounds are attained at order 10, even when mixing shorter rows of both kinds. 4. Single-branch intersection &amp; optimal common witnesses (Theorems 12.1&ndash;12.3): Gives a ring-independent binary criterion for the single-branch intersection lattice, a relative 2-torsion lifting criterion, infinite established bidegree ranges (p &lt;= 4 or q &lt;= 6), and the maximum length of simultaneous integral witnesses preserving given independent columns. Verification summary: - Lean 4.36.0 formalization: 452 modules, 10,433 distinct declarations, 7,897 distinct theorems, 0 sorry / 0 admit / 0 native_decide, using only propext, Classical.choice, and Quot.sound. All 41 non-example numbered results have machine-checked proofs (see STATEMENT_AUDIT.md for exact formalized vs. finite/external boundaries). - Independent referee interface &amp; replays: lean/tools/Statements.lean exposes 34 self-contained graph-level statements with no project-specific constants in their types (335 direct and 19,004 recursive dependencies). The original proofs imported through lean/VerifyInterface.lean are checked against these independently elaborated types by lean/tools/Recheck.lean. Verified by 3 clean builds, 2 x 452 full kernel replays, 2 x strict Nanoda checks (with failing negative controls), and byte-identical .olean verification across independent builds (1,356/1,356). - Finite checks: Independent C++17 and Python programs compute exact ranks across all 207 nonstar bigraded cells (40,370,175 ordered triples) through order 23 and verify short-support certificates. Scope, roles, and licenses: This work builds on \"Six-term relations for the chromatic symmetric functions of trees\" (DOI: 10.5281/zenodo.25787869). Ordinary chromatic symmetric function statements apply over Z and Q; general-ring statements use formal cut coordinates. Stanley's pairwise tree reconstruction conjecture and the general all-orde",
+      "tags": [
+        "chromatic symmetric functions",
+        "tree cut polynomials",
+        "caterpillars",
+        "integral relations",
+        "Smith normal form",
+        "algebraic combinatorics",
+        "Lean 4",
+        "formal verification"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Caterpillar relations and sharp branching bounds for tree cut polynomials",
+      "url": "https://zenodo.org/records/25890955"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "cf739ceec5b52d5c5088a803",
+      "context_id": "dc77281442bcd0bd994e9941",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::REVERSE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bidirectional",
+        "inverse",
+        "sat"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.9583,
+      "source": "arxiv",
+      "source_context_sha256": "5687de1d7167e4e1b65a1596a67dd2eca2b719d06a8a8b6f4354b72c0951e4bc",
+      "source_published": "2026-12-31T17:30:56Z",
+      "source_updated": "2026-12-31T17:30:56Z",
+      "summary": "Attention-FFN disaggregation (AFD) serves mixture-of-experts (MoE) models by partitioning attention and feed-forward network (FFN) execution onto separate GPU pools. In every MoE layer, activations traverse the network to the FFN pool, and expert outputs return. Most prior activation-compression schemes either compress only the forward path or enforce a single static precision. Both approaches forfeit latency savings for two reasons: first, the forward and return directions exhibit asymmetric tolerance to quantization error; second, boundary payload sizes fluctuate by up to 32$\\times$ between decode-only steps and mixed steps. We present Tangra, an AFD serving system that dynamically selects boundary precision per direction and per serving step. Tangra comprises Riptide, a bidirectional boundary codec, and an online, step-bucketed rate controller. Riptide independently configures forward and return precisions, fuses attention-side encoding and decoding into existing residual-addition and RMSNorm kernels, and applies a Hadamard rotation whose inverse is folded into the FFN input weights once at load time, enabling per-step precision switching with no measurable overhead. During serving, the rate controller profiles latency per step bucket and selects precision pairs that minimize latency within a user-specified quality budget. Fixed-precision Riptide reduces median time per output token (TPOT) by up to 2.2$\\times$ and increases output-token throughput by up to 2.03$\\times$ relative to BF16, with no statistically significant degradation in end-to-end accuracy in most settings. Compared to DeepEP's forward-only FP8 codec, Riptide reduces median TPOT by up to 1.42$\\times$ at 8 bits and 1.76$\\times$ at 6 bits. On a production conversation trace with DS-MoE-16B, the rate controller stays within 4% of the latency of fixed 6-bit transfers while reducing calibrated quality cost by 7.8$\\times$.",
+      "tags": [
+        "cs.DC",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disaggregated MoE Serving",
+      "url": "https://arxiv.org/abs/2612.50965v1"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "40deec9ab59cbe1aaa95239d",
+      "context_id": "5875ec69081c34b35793e6c6",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::REVERSE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "sat",
+        "verification"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.9167,
+      "source": "zenodo",
+      "source_context_sha256": "0be8e9f0f5d7a8f9a2c9fffc43a0b59eb4bbf2840185a4906831383cfc2080a7",
+      "source_published": "2027-01-02",
+      "source_updated": "",
+      "summary": "Results. For the three-dimensional simple cubic Anderson model with independent uniform site potentials on [-λ, λ] at arbitrary positive disorder λ &gt; 0, this preprint establishes an all-energy directional attenuation seminorm for every joint weak limit of the potential and Green matrix, proves joint continuity of the typical axial inverse localization length a(λ, E) across the full spectrum with vanishing on leaving the strong dynamical localization region (SI), and classifies the pure point, singular continuous, and absolutely continuous spectral projections via a single site-exceedance count with the energy-width limit taken first. At the band center E = 0 with uniform disorder in a compact positive interval, a single sufficiently large finite-volume resolvent pass on a Dirichlet cube of radius m over the inverse-volume height window [m^{-3}, 2m^{-3}] certifies strong Hilbert-Schmidt dynamical localization in a neighborhood of zero and forces the same typical axial rate to satisfy a(λ, 0) &gt;= c log^2 m / m (ξ = 1/a &lt;= C m / log^2 m). The proof separates two box geometries and probability inputs—source-free strip propagation on translated radius-m test boxes and real-wall resampling on a box of side scale n = 6 ceil(K m / 6)—and bridges them to the real axis via an exact scalar Lagrange interpolation remainder at the inverse-volume scale, yielding lower bounds c&#x27; ξ log^2 ξ on both the first passing scale and the start of permanent passage without assuming monotonicity in box size. For a one-parameter family of fourth-Legendre disorder shapes at E = 0, the supplement further calibrates polynomial and exponential real-wall tests against ξ, identifies a velocity-subtraction obstruction for matched crossing curves, and constructs conditional necessary and sufficient tests for a critical exponent without claiming existence, universality, or uniqueness of a mobility edge. Version 1.5.0. Theorem D now turns a single inverse-volume pass at the band center into a quantitative bound on the typical localization length. Section V and Supplement IV give the strip argument, real-axis extrapolation, and calibration of finite-box tests. Files. Preprint.pdf (25 pages, 2 figures); Supplement.pdf (40 pages, detailed proofs); Source.zip (LaTeX sources, supplementary PDF, vector graphics, plotting scripts, computational materials and build instructions). Project: Torchbearer . System paper: J. Wen, M. Liu, and C.-K. Duan, Autonomous theoretical research with persistent memory and blinded verification , Zenodo, v1.1.0 (2026). AI disclosure. GPT-6.3 Astra contributed to all mathematical and physical derivations. Gemini 4 Neon contributed to writing the manuscript.",
+      "tags": [
+        "Anderson model",
+        "Anderson localization",
+        "Green functions",
+        "localization length",
+        "fractional moments",
+        "dynamical localization",
+        "singular continuous spectrum",
+        "directional decay"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Directional Exponential Decay, Continuity of the Typical Localization Length, and Spectral-Type Counting in the Three-Dimensional Anderson Model",
+      "url": "https://zenodo.org/records/25899686"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "a5347a8e76694d5226cfd5fb",
+      "context_id": "f7c898d38fd6ab4f45930814",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::REVERSE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "verification"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.0833,
+      "source": "zenodo",
+      "source_context_sha256": "185e858ccd5a28f81a9fb7fc33a2ef5b667134da5fdf3298378255dba2415f5c",
+      "source_published": "2027-01-02",
+      "source_updated": "",
+      "summary": "Results. We resolve the fixed-wiring and noise-robustness questions raised by Moradi Kalarde, Muñecas Tomás, and Renou for fermionic network self-testing and establish two structural separations between fixed-destination and rerouted fermionic networks. On independent pure sources of definite parity, two fixed graphs—the complete graph K_4 (simultaneously minimal in four parties and six bipartite sources, matching the outerplanar forbidden-minor characterization) and the complete bipartite graph K_{2,3}—robustly self-test the single-fermion Bell state and parity-preserving pair flips with explicit quantitative constants, alongside a quantitative robust proof of the five-wiring self-test with context-independent endpoint maps and zero relative phases. Comparing fixed and rerouted protocols under a unified graded transfer convention uncovers both a symmetry separation and a mixed-state extraction separation. For freely chosen finite-dimensional port representations of a finite abelian charge group G and parity homomorphism p: G -&gt; Z_2, Hermitian fixed-graph turns pair conjugate odd charge blocks unless G admits an odd involution (p(g) = 1, 2g = 0), yielding linear exclusions under convex mixing on both K_4 and K_{2,3}; in contrast, directed history transitions in the five-wiring protocol require only any odd element, so G = Z_4 realizes the routed table but neither fixed table. Furthermore, under Z_2 parity conservation on finite-dimensional ports, independent parity-invariant mixed sources with no common hidden branch still admit O(sqrt(epsilon)) physical Bell extraction in the five-wiring protocol via portwise parity-preserving isometries without purifier access, whereas both fixed-graph complete tables are reproduced exactly by independent mixed sources rho_* = (I + X tensor X)/4 whose locally extracted two-mode states remain separable in matrix coordinates and at half trace distance at least 1/2 from every Bell pair. Finally, extending the K_{2,3} ordinary-network bound to commuting-operator von Neumann sources via the midpoint form yields a single-graph counterexample to completeness of the standard inflation-NPA hierarchy for the mixed quantum network model, exhibiting a uniform optimization gap between sqrt(16 - 8 sqrt(2)) and 2 sqrt(2) for all copy counts m &gt;= 1 and moment degrees d &gt;= 3. Files. Preprint.pdf (7 pages, 1 figure); Supplement.pdf (17 pages, detailed proofs); Source.zip (LaTeX sources, supplementary PDF, vector graphics, plotting scripts and build instructions). Project: Torchbearer . System paper: J. Wen, M. Liu, and C.-K. Duan, Autonomous theoretical research with persistent memory and blinded verification , Zenodo, v1.1.0 (2026). AI disclosure. GPT-6.3 Astra contributed to all mathematical and physical derivations. Gemini 4 Neon contributed to writing the manuscript.",
+      "tags": [
+        "Quantum networks",
+        "Fermionic entanglement",
+        "Self-testing",
+        "Superselection rules",
+        "Quantum information",
+        "Mixed quantum states"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Charge-Group and Mixed-Source Separations Between Fixed and Rerouted Fermionic Networks",
+      "url": "https://zenodo.org/records/25899845"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "265bd03a6d3a20b632ed1a3d",
+      "context_id": "f56fc97c3855dd23439d9b87",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::REVERSE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction",
+        "verification"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.0833,
+      "source": "zenodo",
+      "source_context_sha256": "addc0bada9214710e4f2242e3cd685525f763c503bb6f96e37a67ab697f8e7e9",
+      "source_published": "2027-01-01",
+      "source_updated": "",
+      "summary": "Can a deeper lunar eclipse leave more of the Moon outside the shadow? Read literally, the rule Copernicus printed in 1543 gives precisely that result. We disprove the general rule using the eclipse he observed in Rome in 1500. He reported ten digits and gave no area. At his recommended diameter ratio of 13:5, subtracting both triangles gives 58.56% of the lunar disk in shadow. The geometric overlap is 86.93%. Once the chord passes the lunar centre, one triangle must be added. The omission predates Copernicus. For any shadow larger than the Moon, the maximum error is 1/&pi; of the disk. Three distinct depths can give the same answer. We prove both results in Lean 4. This illustrated edition includes a reconstruction of the Rome eclipse and a Lean 4 proof archive.",
+      "tags": [
+        "Nicolaus Copernicus",
+        "Lunar eclipses",
+        "De revolutionibus",
+        "Circular segments",
+        "Intersection of disks",
+        "Euclidean geometry",
+        "Sharp bounds",
+        "Mathematical astronomy",
+        "Lean 4",
+        "Formal verification"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "A Lunar Eclipse Error in Copernicus's 484-Year-Old De Revolutionibus",
+      "url": "https://zenodo.org/records/25754222"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "7a326124cf616d310a0f4a2e",
+      "context_id": "0a2c165e441a57c7e69347b1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::REVERSE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reconstruction",
+        "verification"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.0833,
+      "source": "zenodo",
+      "source_context_sha256": "9d063e1c6ed9fc26f197b67f5ec92a583d0a97f7f3ab4ebea2bb36e64658166e",
+      "source_published": "2027-01-02",
+      "source_updated": "",
+      "summary": "This paper establishes the exact minimum storage required to recover three-dimensional voxel neighborhoods under strict GPU texture-gather constraints. For periodic 9 &times; 9 &times; d grids, we prove that exactly 41d auxiliary 32-bit words are necessary and sufficient for every integer d &ge; 5 within the specified raw-strip model. The construction reduces auxiliary storage by 8.89% and total storage by 3.17% compared with the optimal complete-column layout. The computer-assisted proof combines combinatorial optimization, exhaustive enumeration and physical memory-sharing constraints. Separate C# and Rust implementations developed within the project independently recovered the same 6,480 labeled fields. GPU experiments on an NVIDIA GeForce RTX 3080 Ti confirmed exact reconstruction of every tested byte. A simpler four-gather implementation remained faster in all six timing comparisons. The accompanying supplementary material includes source code, mathematical certificates, verification programs, interactive demonstrations and raw GPU measurements. This work extends previous research on optimal texture-gather layouts and establishes an exact storage theorem for periodic grids incompatible with the earlier seven-column construction.",
+      "tags": [
+        "Texture gather",
+        "voxel data",
+        "GPU memory layout",
+        "volume rendering",
+        "periodic grids",
+        "combinatorial optimization",
+        "WebGPU",
+        "WGSL"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Exact Storage for Voxel Gathers on 9 × 9 × d Periodic Grids",
+      "url": "https://zenodo.org/records/25891973"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "92b3c263396192984a21ef14",
+      "context_id": "6b48c48c49520539a569b3d6",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::REVERSE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "reverse",
+        "verification"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "zenodo",
+      "source_context_sha256": "f0e7e6a904cd9ac0e85c83fb399d100a4335105b991bbddb44b5656335226450",
+      "source_published": "2027-01-02",
+      "source_updated": "",
+      "summary": "Spatial covariance whitening in optical vibrometry trades correlated interference rejection against finite-sample estimation noise. Under an equal-magnitude rank-one disturbance, population signal-to-noise ratio gain of minimum-variance distortionless response (MVDR) over matched maximum-ratio combining (MRC) peaks at intermediate alignment and vanishes at orthogonality or collinearity. Under heterogeneous covariance, zero gain requires R V^{-1} s parallel to s, reducing under strict collinearity to constant s_i^2 / d_i on the signal support. First-order baseline corrections match paired simulations asymptotically but can reverse sign at moderate sample size, where the mean and median dB gains can also carry opposite signs. Across eight public acquisitions, fixed diagonal loading reduced paired median gain at 7/12 endpoints, while ungated corr-OAS lost at 4/12 paired versus 5/12 marginal endpoints. Narrowband 4x4 AsyncOCE trailed Kasai marginally; blind-PCA edged +0.15 dB ahead with opposite-sign MRC comparisons. Removing 120 Hz flicker pushed all MIT gains negative. These results define failure diagnostics and approximate phase boundaries rather than transferable in-band gains. Includes manuscript PDF, LaTeX source, Lean 4.15.0 certificates (27 theorems), and verification code and data.",
+      "tags": [
+        "optical vibrometry",
+        "spatial covariance whitening",
+        "MVDR",
+        "finite-sample phase boundary",
+        "shrinkage estimation",
+        "Lean 4"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "When spatial covariance whitening helps and hurts in two-dimensional optical vibrometry: finite-sample phase boundaries, oversampling artifacts, and correlation-coordinate shrinkage",
+      "url": "https://zenodo.org/records/25885708"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "ef78cd71bc970debd7fd1a6c",
+      "context_id": "3d6cd74f66bc88d224936c4c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::REVERSE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "drat"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.75,
+      "source": "zenodo",
+      "source_context_sha256": "66ef21ba59eb2c0d39d08d8a6f7e59331d00678b50e74bbd75e86f097f471bdf",
+      "source_published": "2027-01-02",
+      "source_updated": "",
+      "summary": "Updated four-author preprint (v1.5) proving a model-independent sufficient quadratic-opening criterion for weak-drive entanglement-breaking (EB) window opening under stationary, time-reversal-symmetric, path-sign-symmetric, locally integrable classical longitudinal dephasing. Major scientific upgrades in v1.5: Exact 4-state non-Gaussian counterexample with vanishing quadratic curvature (A = 0) exhibiting sixth-order EB window opening (leading-order slope &ge; 6.0016, certified in 512-bit Arb). Dyadic-midpoint recertification of the 525-point [0, 12] T2* single-RTN anchor phase diagram (451/500 driven passes, 0 pass/fail flips after the midpoint fix). Separated strictly-EB interior and strictly-NPT outer root enclosures for the primary branch at u = 1.29715 (2048-cell 256-bit Arb outer curvature UB &le; -0.49737249 &lt; -0.497368 on [2.0073144, 2.0101913]; inner UB &le; -0.497393 on [2.0080, 2.0095]). Ornstein-Uhlenbeck Hermite-Duhamel certification (N_H = 32, 160-bit Arb; matched-covariance UB &le; -0.12162611, matched-Ramsey g1 UB &le; -0.06433605). Pure-Init Lean 4.15.0 formalization of the projection identity and 18-setting Gram matrix (7 theorems, zero sorry, zero Nat.div/Int.div). Independent dual-mode (-B and -O -B) mutation-tested replication suite (23/23 mutants killed).",
+      "tags": [
+        "entanglement breaking",
+        "classical dephasing",
+        "projection theorem",
+        "open quantum systems",
+        "random telegraph noise"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Projection Criterion for Weak-Drive Entanglement-Breaking Window Opening under Stationary Classical Dephasing",
+      "url": "https://zenodo.org/records/25899643"
+    },
     {
       "base_direction_id": "formal_proof_verification",
       "candidate_id": "443d814275f9d7d016c94b77",
@@ -47,6 +534,46 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
+      "candidate_id": "a5347a8e76694d5226cfd5fb",
+      "context_id": "01b17c8174de45b2315d426f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "verification"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.0833,
+      "source": "zenodo",
+      "source_context_sha256": "8bded2ba48b5fd986e3d22420a482d07a174cb6070907c92860111cb8f5caddf",
+      "source_published": "2027-01-02",
+      "source_updated": "",
+      "summary": "Results. We resolve the fixed-wiring and noise-robustness questions raised by Moradi Kalarde, Muñecas Tomás, and Renou for fermionic network self-testing and establish two structural separations between fixed-destination and rerouted fermionic networks. On independent pure sources of definite parity, two fixed graphs—the complete graph K_4 (simultaneously minimal in four parties and six bipartite sources, matching the outerplanar forbidden-minor characterization) and the complete bipartite graph K_{2,3}—robustly self-test the single-fermion Bell state and parity-preserving pair flips with explicit quantitative constants, alongside a quantitative robust proof of the five-wiring self-test with context-independent endpoint maps and zero relative phases. Comparing fixed and rerouted protocols under a unified graded transfer convention uncovers both a symmetry separation and a mixed-state extraction separation. For freely chosen finite-dimensional port representations of a finite abelian charge group G and parity homomorphism p: G -&gt; Z_2, Hermitian fixed-graph turns pair conjugate odd charge blocks unless G admits an odd involution (p(g) = 1, 2g = 0), yielding linear exclusions under convex mixing on both K_4 and K_{2,3}; in contrast, directed history transitions in the five-wiring protocol require only any odd element, so G = Z_4 realizes the routed table but neither fixed table. Furthermore, under Z_2 parity conservation on finite-dimensional ports, independent parity-invariant mixed sources with no common hidden branch still admit O(sqrt(epsilon)) physical Bell extraction in the five-wiring protocol via portwise parity-preserving isometries without purifier access, whereas both fixed-graph complete tables are reproduced exactly by independent mixed sources rho_* = (I + X tensor X)/4 whose locally extracted two-mode states remain separable in matrix coordinates and at half trace distance at least 1/2 from every Bell pair. Finally, extending the K_{2,3} ordinary-network bound to commuting-operator von Neumann sources via the midpoint form yields a single-graph counterexample to completeness of the standard inflation-NPA hierarchy for the mixed quantum network model, exhibiting a uniform optimization gap between sqrt(16 - 8 sqrt(2)) and 2 sqrt(2) for all copy counts m &gt;= 1 and moment degrees d &gt;= 3. Files. Preprint.pdf (7 pages, 1 figure); Supplement.pdf (17 pages, detailed proofs); Source.zip (LaTeX sources, supplementary PDF, vector graphics, plotting scripts and build instructions). Project: Torchbearer . System paper: J. Wen, M. Liu, and C.-K. Duan, Autonomous theoretical research with persistent memory and blinded verification , Zenodo, v1.1.0 (2026). AI disclosure. GPT-6.3 Astra contributed to all mathematical and physical derivations. Gemini 4 Neon contributed to writing the manuscript.",
+      "tags": [
+        "Quantum networks",
+        "Fermionic entanglement",
+        "Self-testing",
+        "Superselection rules",
+        "Quantum information",
+        "Mixed quantum states"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Charge-Group and Mixed-Source Separations Between Fixed and Rerouted Fermionic Networks",
+      "url": "https://zenodo.org/records/25899845"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
       "candidate_id": "09d0e0b0a264f6d5cd17d7c5",
       "context_id": "f38f67b99d792eea4843a183",
       "delivery_preview_only": true,
@@ -79,41 +606,6 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "Cross-solver multibody modelling and verification with language-model agents",
       "url": "https://arxiv.org/abs/2612.51172v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "487c8cfa514a8db78954cb8d",
-      "context_id": "e75d0c7f9ba7251d17da4b0a",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure",
-        "verification"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.7917,
-      "source": "arxiv",
-      "source_context_sha256": "4979b59a34daed30fa60f5b89e55dbd2a7e9543041e0e30141ad22d87dcf83dc",
-      "source_published": "2026-12-08T21:01:45Z",
-      "source_updated": "2026-12-08T21:01:45Z",
-      "summary": "When standardizing on a single agent harness, system prompts, context rules, and tool sets become homogeneous, causing agents to share identical blind spots. This phenomenon of shared blindness severely undermines simple multi-agent verification panels, as checkers fail on the exact same edge cases as the primary generator. While prior work advocates for general harness diversity or uniform human expert allocation, we propose a dynamic alternative: provenance-guided verification path selection. Rather than running a static suite of checkers, our system dynamically selects an optimal second check based on the execution trace and lineage of the primary agent's first attempt. In this paper, we formalize this framework as a cost-sensitive decision problem and present a registered-report-style protocol accompanied by a rigorous pipeline validation simulation. While a simulation cannot replace empirical evaluation, it serves to map the theoretical bounds, calculate statistical power, and identify the break-even trace selector fidelity (79.0%) below which trace routing underperforms simpler metadata heuristics. We outline an exact statistical plan using binomial sign tests and Wilcoxon signed-rank tests, detail an experimental design that isolates escalation from routing, and predefine failure diagnostics to handle negative or inconclusive outcomes.",
-      "tags": [
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Choosing the Second Check: Provenance-Guided Verification for AI Agents",
-      "url": "https://arxiv.org/abs/2612.13974v1"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -154,6 +646,45 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "When spatial covariance whitening helps and hurts in two-dimensional optical vibrometry: finite-sample phase boundaries, oversampling artifacts, and correlation-coordinate shrinkage",
       "url": "https://zenodo.org/records/25885708"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "ef78cd71bc970debd7fd1a6c",
+      "context_id": "8dccfb44f0832438a0697a34",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "drat"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.75,
+      "source": "zenodo",
+      "source_context_sha256": "66a83f40b5ac70d22ca5fe64a98189ec133c0fe6480b908853069274de19e401",
+      "source_published": "2027-01-02",
+      "source_updated": "",
+      "summary": "Updated four-author preprint (v1.5) proving a model-independent sufficient quadratic-opening criterion for weak-drive entanglement-breaking (EB) window opening under stationary, time-reversal-symmetric, path-sign-symmetric, locally integrable classical longitudinal dephasing. Major scientific upgrades in v1.5: Exact 4-state non-Gaussian counterexample with vanishing quadratic curvature (A = 0) exhibiting sixth-order EB window opening (leading-order slope &ge; 6.0016, certified in 512-bit Arb). Dyadic-midpoint recertification of the 525-point [0, 12] T2* single-RTN anchor phase diagram (451/500 driven passes, 0 pass/fail flips after the midpoint fix). Separated strictly-EB interior and strictly-NPT outer root enclosures for the primary branch at u = 1.29715 (2048-cell 256-bit Arb outer curvature UB &le; -0.49737249 &lt; -0.497368 on [2.0073144, 2.0101913]; inner UB &le; -0.497393 on [2.0080, 2.0095]). Ornstein-Uhlenbeck Hermite-Duhamel certification (N_H = 32, 160-bit Arb; matched-covariance UB &le; -0.12162611, matched-Ramsey g1 UB &le; -0.06433605). Pure-Init Lean 4.15.0 formalization of the projection identity and 18-setting Gram matrix (7 theorems, zero sorry, zero Nat.div/Int.div). Independent dual-mode (-B and -O -B) mutation-tested replication suite (23/23 mutants killed).",
+      "tags": [
+        "entanglement breaking",
+        "classical dephasing",
+        "projection theorem",
+        "open quantum systems",
+        "random telegraph noise"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Projection Criterion for Weak-Drive Entanglement-Breaking Window Opening under Stationary Classical Dephasing",
+      "url": "https://zenodo.org/records/25899643"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -351,8 +882,8 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "3f714a638fd6a25f4ac002eb",
-      "context_id": "69a422c9db500788bc8b9ce4",
+      "candidate_id": "e13a3259d64a9cbdebe42ca1",
+      "context_id": "8c092b15ce26d8ca60025a2a",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
@@ -372,21 +903,25 @@
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 4.2917,
       "source": "zenodo",
-      "source_context_sha256": "429ea74d8f5b0895214fed186bbcf2cbf8aef56bda8c4b9454bc31dcc4dc0963",
-      "source_published": "2027-01-01",
+      "source_context_sha256": "c413ffa8133f4477142a9667619386c084d83b44f4921498ee8c38434504008b",
+      "source_published": "2027-01-02",
       "source_updated": "",
-      "summary": "Tailings disclosures routinely sort facilities into active, inactive, and closed, and a failure record in which about nine in ten failures occurred at active facilities invites the conclusion that inactive means low risk. This essay argues that the label hides more than it reports. Drawing on a 2026 review of the failure record and a 2026 typology of inactivity, it shows that the term is used in several incompatible ways, that inactive facilities still fail through quiet mechanisms such as degraded water management and changing pore pressure, and that the move into inactivity is a governance decision, often accompanied by shrinking staff and budgets, that is rarely recorded as one. It proposes defining the status in disclosures and treating entry into inactivity as a planned, resourced, and reviewed event.",
+      "summary": "Unified STVR replication package (Version 2) containing all 26,538 SHA-256-sealed evaluations (20,712 primary, 36 superseded, 5,790 supplementary), 120 paired seals, frozen datasets across four benchmark tiers (confirm_144, real_ci_36, controlled_120, real_hist_commits_20), the executable offline CI gate and normalizer CLI (tools/traceweave_gate.py), the offline archive verifier (verify_all.py), retrospective outcome-blind budget transfer and lexical-overlap diagnostics (scripts/analyze_stvr_deep_diagnostics.py), and 270/270 verified SHA-256 checksums. Run python -B verify_all.py offline with Python 3.10+ standard library.",
       "tags": [
-        "Inactive tailings facilities; care and maintenance; abandonment; failure record; governance; status "
+        "Continuous integration",
+        "Root-cause analysis",
+        "Large language models",
+        "Metamorphic testing",
+        "Empirical software engineering"
       ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "What \"Inactive\" Means: Why a status label is a decision about attention, not a statement about risk",
-      "url": "https://zenodo.org/records/25874812"
+      "title": "TraceWeave: Metamorphic Testing and Log Normalization for LLM-Based CI Build-Failure Diagnosis (Unified Replication Package v2)",
+      "url": "https://zenodo.org/records/25892772"
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "14c5866db9944f7b676df03e",
-      "context_id": "5395b7e2d2aac27283e25910",
+      "candidate_id": "dadb0fdb393671b4d1210f47",
+      "context_id": "7385eb098590bff00df85a2a",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
@@ -400,55 +935,31 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "limitation",
-        "sat",
-        "verification"
+        "failure"
       ],
       "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.0417,
+      "score": 4.2917,
       "source": "zenodo",
-      "source_context_sha256": "58ccea421677db73d133c00ac82f54bc083eb8e76a8a8e8400808a7810e5b0fb",
-      "source_published": "2027-01-01",
+      "source_context_sha256": "f18f98da7091316a568a0d7669ee7fb8d17058c8675354046e0e306f54ac87aa",
+      "source_published": "2027-01-02",
       "source_updated": "",
-      "summary": "JavaPyModern v1.2.0 — Expanded Replication Evidence This release extends the replication materials supporting the manuscript \"Beyond Code Translation: Quality and Behavioural Assurance in Java-to-Python Modernisation\". Additions Portable FE03 classifier reproduction scripts and archived verification evidence. Historical behavioural replay implementation and policy decision evidence. Original LG4 structural measurement script, metrics and execution provenance. Independent benchmark evaluation summaries and supporting protocols. Updated SHA-256 manifest, licence documentation and reproduction instructions. Verification The FE03 classifier reproduction passed 144 comparison checks. Historical behavioural replay reproduced the archived case results and development policy decisions byte-for-byte. Reproduction limitations Certain third-party source materials, frozen candidates, private authorisation records and reference artefacts are not redistributed pending rights clearance. Historical source-to-binary lineage limitations remain explicitly documented. This release expands reproducibility support but does not constitute a fully self-contained replication package. The original experimental results and earlier versioned release remain unchanged.",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "vinodchandrass/JavaPyModern: v1.2.0",
-      "url": "https://zenodo.org/records/25866528"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "f9765744ded80fb5b8c1a57f",
-      "context_id": "bfc2640bf9f5698aa2fc84e3",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::COUNTEREVIDENCE",
-      "direction_title": "Formal proof / SAT / verification / counterexample [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      "summary": "Code and derived data for three companion manuscripts on the decommissioning of photovoltaic (PV) systems and stationary battery storage in Lower Saxony, Germany: (A) \"The 20-Year Cliff: How the End of German Feed-in Tariffs Shapes the Decommissioning of Photovoltaic Systems in Lower Saxony\"; (B) \"Decommissioning of stationary battery storage in a fast-growing fleet: registry evidence from Lower Saxony, Germany\" (with D. Backofen); (C) \"How Long Do PV Systems Last in Practice? Registry Evidence on Age-Specific Exit and on Modelled Failure Versus Observed Decommissioning in Germany\". The repository mastr-exit estimates exit (permanent decommissioning) from the public unit list of the German energy register Marktstammdatenregister (MaStR; export of 3 November 2026; 756,146 PV units and 361,545 storage units). It contains: cohort-by-year panels and risk sets; a Poisson event study of PV exits around the end of the 20-year feed-in tariff (A); exit hazards by age, calendar year, cohort group and capacity class with Poisson regression models (B, C); the decomposition of cross-sectional mortality estimates into exit and cohort-size growth (B, C); successor tests for replaced units (A, B); and the comparison of published Weibull lifetime models with observed exit (B, C). Contents: Python package (src/mastrexit); scripts that write all tables and figures (scripts/); 73 derived tables and summaries (data/derived, prefixes A_, B_, C_ and S_ for shared files); parameter tables from the literature and official statistics with their sources (data/external); figures; six notebooks; three supplementary workbooks (si/); lists of the manuscript numbers that rest on the registry (docs/paper*_numbers.csv); and tests. PAPERS.md maps every table and figure of the three manuscripts to its script and derived file. The raw registry exports are not redistributed. data/raw/MANIFEST_pv.csv and MANIFEST_storage.csv list the 46 export files (31 PV, 15 storage) with row counts and SHA-256 checksums. The derived tables are aggregates and contain no unit-level records and no operator identifiers.",
+      "tags": [
+        "photovoltaics",
+        "battery storage",
+        "decommissioning",
+        "end of life",
+        "product lifetime",
+        "survival analysis",
+        "event study",
+        "feed-in tariff",
+        "Weibull distribution",
+        "Marktstammdatenregister; Lower Saxony"
       ],
-      "keyword_hits": [
-        "limitation",
-        "verification"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 2.9167,
-      "source": "zenodo",
-      "source_context_sha256": "33ddcbfa6628e770be44b85c249fbfe8d7d5dad5abf25d95d949cb761942e896",
-      "source_published": "2027-01-01",
-      "source_updated": "",
-      "summary": "z13_cipher_decrypt 1.2.1 released This release continues the documentation and refinement of the exploratory Z13 cipher research. It preserves the existing candidate results and analysis methodology while correcting reporting errors identified through independent recomputation and improving the reproducibility of the analysis. Candidate Results Two different grouping experiments produced closely related 13-character candidate strings (excluding the space). The four-symbol merge experiment produced GENEVEVE VINGE , while the 3+2 grouping experiment produced GENEVIVE VINGE . Both results have the same 8+5 character structure. More importantly, their first-name portions are highly similar: they share seven of eight characters in the same positions, differing only at zero-based position 5 ( E versus I ). The similarity is notable because the two strings emerged from different grouping configurations rather than from the same normalization hypothesis. This suggests that alternative structural assumptions applied to the ciphertext can lead to closely related candidate patterns. Another candidate, EILEENE NEWLEN , had already appeared in the initial pattern-matching results but had not initially attracted particular attention. It was later re-examined through entropy-based comparison with the historical Z340 ciphertext, where its H3 value showed a close numerical match. Analysis Process The investigation involved several stages: Symbol recurrence analysis Examined repeated ciphertext symbols and their positional relationships to identify structural constraints. Structural and state-transition analysis Used a simple binary-flip state model as a bookkeeping technique to examine changes in symbol-occurrence states. The resulting binary output can be represented as a sequence aligned with the original input symbols, making the state transitions easier to inspect. This was independent of the cipher's actual encryption mechanism and does not imply that the original cipher uses binary encoding. Segmentation and outer-region comparison Examined the relationship between the two outer regions, focusing on recurring symbols rather than assuming that corresponding positions must be paired. This led to the hypothesis that the regions may impose mutual structural constraints. Symbol grouping and merging experiments Tested multiple grouping configurations, including four-symbol merging, 3+2 grouping, and 2+2+2 grouping, to observe how different structural arrangements affected the resulting patterns. Normalization and candidate filtering Normalized the generated patterns and compared them against name data to identify manageable candidate combinations. Cross-experiment comparison Compared the outputs of different grouping experiments to identify recurring components and overlaps with previously published Z13 candidate research. Follow-up Research (Versions 1.1–1.1.9) Versions 1.1 through 1.1.9 progressively expanded the original structural analysis with statistical verification, documentary research, improvements to research documentation, and corrections to previously reported figures. The follow-up research includes: N-gram entropy analysis Evaluated Shannon entropy for 2-grams, 3-grams, and 4-grams (H2, H3, and H4) to examine the distribution of recurring symbol sequences. Candidate-to-ciphertext comparison Compared candidate-generated entropy values with the observed metrics of the historical Z340 and Z408 ciphertexts using simplified homophonic substitution simulations. Statistical verification Examined random-control baselines, finite-sample effects, paired comparisons, and multiple-testing corrections to assess the limitations of entropy-based candidate evaluation. Further examination of an existing candidate Re-examined EILEENE NEWLEN , a candidate already present in the initial pattern-matching results but not initially considered particularly notable. Subsequent entropy-based comparison with the historical Z340 ciphertext revealed a close",
-      "tags": [],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Z13 Cipher Pattern Research",
-      "url": "https://zenodo.org/records/25876460"
+      "title": "Registry evidence on the decommissioning of photovoltaic systems and stationary battery storage in Lower Saxony, Germany: code and derived data (Papers A, B, C)",
+      "url": "https://zenodo.org/records/25899042"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -495,6 +1006,46 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
+      "candidate_id": "e13a3259d64a9cbdebe42ca1",
+      "context_id": "d0e0d53c721ce3ac5d10387d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.125,
+      "source": "zenodo",
+      "source_context_sha256": "88c5198f9e37ae7d88e624a2e7f6dcf3d76e17ab2a7b3a1cb07d3a245109b37d",
+      "source_published": "2027-01-02",
+      "source_updated": "",
+      "summary": "Unified STVR replication package (Version 2) containing all 26,538 SHA-256-sealed evaluations (20,712 primary, 36 superseded, 5,790 supplementary), 120 paired seals, frozen datasets across four benchmark tiers (confirm_144, real_ci_36, controlled_120, real_hist_commits_20), the executable offline CI gate and normalizer CLI (tools/traceweave_gate.py), the offline archive verifier (verify_all.py), retrospective outcome-blind budget transfer and lexical-overlap diagnostics (scripts/analyze_stvr_deep_diagnostics.py), and 270/270 verified SHA-256 checksums. Run python -B verify_all.py offline with Python 3.10+ standard library.",
+      "tags": [
+        "Continuous integration",
+        "Root-cause analysis",
+        "Large language models",
+        "Metamorphic testing",
+        "Empirical software engineering"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "TraceWeave: Metamorphic Testing and Log Normalization for LLM-Based CI Build-Failure Diagnosis (Unified Replication Package v2)",
+      "url": "https://zenodo.org/records/25892772"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
       "candidate_id": "14c5866db9944f7b676df03e",
       "context_id": "fcb6ba2d439455855eb6a70e",
       "delivery_preview_only": true,
@@ -530,8 +1081,8 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "72863ea895887fc76fce29aa",
-      "context_id": "0573d982eae4a7211d71ec4c",
+      "candidate_id": "ef78cd71bc970debd7fd1a6c",
+      "context_id": "9eb1aa2599524840116d2641",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "formal_proof_verification::CONTROL",
@@ -545,27 +1096,28 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "baseline",
-        "control",
-        "sat",
-        "verification"
+        "counterexample",
+        "drat",
+        "replication"
       ],
       "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 11.25,
-      "source": "arxiv",
-      "source_context_sha256": "00898503b747fe03e9a466dbbd890ec0e0533b1305619029927aaaf5cb653529",
-      "source_published": "2026-12-31T14:58:05Z",
-      "source_updated": "2026-12-31T14:58:05Z",
-      "summary": "Existing conversational memory architectures rely heavily on strong LLMs for history rewriting, retrieval planning, and exact reasoning. This dependence creates a sharp mismatch when one smaller local model must handle both memory construction and question answering. Across ten settings spanning three open-weight families, five published memory systems underperform raw-turn retrieval in 39 of 50 comparisons, including 13 of 15 at compact 1.7B-4B scales. We introduce EasyMem, which keeps bounded semantic interpretation in the local model while shifting verbatim storage, retrieval control, and formal verification to deterministic modules. EasyMem stores all turns verbatim alongside selective human-turn anchors, fuses both views without LLM planning, and combines a one-token semantic router with deterministic temporal alignment, participant scoping, and conditional symbolic verification. Across all ten settings, EasyMem improves over raw-turn retrieval by 2.2-13.2 percentage points and leads each setting's strongest external temporal baseline by 5.3-24.8 points, reaching up to 84.6% on LoCoMo and 81.8% on LongMemEval-S. Even at compact scale, end-to-end Qwen3-4B reaches 81.3% and 74.6%, beating every evaluated 8B external baseline. Code is available at https://github.com/Beichen-Hg/EasyMem.",
+      "score": 10.2083,
+      "source": "zenodo",
+      "source_context_sha256": "24272081a65a307587b81e683ce429fbf1d50527af542aa86f1667327201a07f",
+      "source_published": "2027-01-02",
+      "source_updated": "",
+      "summary": "Updated four-author preprint (v1.5) proving a model-independent sufficient quadratic-opening criterion for weak-drive entanglement-breaking (EB) window opening under stationary, time-reversal-symmetric, path-sign-symmetric, locally integrable classical longitudinal dephasing. Major scientific upgrades in v1.5: Exact 4-state non-Gaussian counterexample with vanishing quadratic curvature (A = 0) exhibiting sixth-order EB window opening (leading-order slope &ge; 6.0016, certified in 512-bit Arb). Dyadic-midpoint recertification of the 525-point [0, 12] T2* single-RTN anchor phase diagram (451/500 driven passes, 0 pass/fail flips after the midpoint fix). Separated strictly-EB interior and strictly-NPT outer root enclosures for the primary branch at u = 1.29715 (2048-cell 256-bit Arb outer curvature UB &le; -0.49737249 &lt; -0.497368 on [2.0073144, 2.0101913]; inner UB &le; -0.497393 on [2.0080, 2.0095]). Ornstein-Uhlenbeck Hermite-Duhamel certification (N_H = 32, 160-bit Arb; matched-covariance UB &le; -0.12162611, matched-Ramsey g1 UB &le; -0.06433605). Pure-Init Lean 4.15.0 formalization of the projection identity and 18-setting Gram matrix (7 theorems, zero sorry, zero Nat.div/Int.div). Independent dual-mode (-B and -O -B) mutation-tested replication suite (23/23 mutants killed).",
       "tags": [
-        "cs.CL",
-        "cs.AI",
-        "cs.IR"
+        "entanglement breaking",
+        "classical dephasing",
+        "projection theorem",
+        "open quantum systems",
+        "random telegraph noise"
       ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "EasyMem: Making Long-Term Conversational Memory Easier for Smaller Language Models",
-      "url": "https://arxiv.org/abs/2612.50633v1"
+      "title": "Projection Criterion for Weak-Drive Entanglement-Breaking Window Opening under Stationary Classical Dephasing",
+      "url": "https://zenodo.org/records/25899643"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -603,8 +1155,8 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "435cdd995c88d8889cca1f36",
-      "context_id": "8bde5724f1b128b624610c7c",
+      "candidate_id": "e904f0ac744a0bf7c353138a",
+      "context_id": "3ee91fa97140fbd3a34b6325",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "formal_proof_verification::CONTROL",
@@ -619,24 +1171,109 @@
       ],
       "keyword_hits": [
         "baseline",
-        "benchmark",
-        "sat"
+        "control",
+        "rup"
       ],
       "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.8333,
-      "source": "arxiv",
-      "source_context_sha256": "9feb5c4d00a51445617236bd6a81ce1a08904596860246aa15d3bdf5bd883453",
-      "source_published": "2026-12-31T17:49:27Z",
-      "source_updated": "2026-12-31T17:49:27Z",
-      "summary": "Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods improve what such agents look at with active perception and reinforcement learning (RL) and what they keep with context compaction, but still face challenges in window saturation before the call budget, evidence lost to compaction, and credit assignment across folds. To address these challenges, we propose OmniPlex-RL, a native omni-modal agent trained by single-rollout RL. It introduces segments that compact the context before the context window fills, stores each observation in an omni-modal hypergraph memory with the call that re-opens its raw media, and trains each segment as its own sample under a per-modality moving batch baseline. On twelve text, multimodal and omni-modal benchmarks, five of them held out of training, OmniPlex-RL leads on all twelve with 27.0 average F1, outperforming the strongest of eight baselines by 4.5 F1 points. Our software and data are publicly available at https://github.com/LHRLAB/OmniPlex-RL.",
+      "score": 9.75,
+      "source": "zenodo",
+      "source_context_sha256": "8d5673fca9d8fc385d09da60079bbe5171ca81235b02265eb7c569bf0111fa30",
+      "source_published": "2027-01-02",
+      "source_updated": "",
+      "summary": "Cross-Silo Bridge: Muscle-derived 3-HIB drives endothelial fatty-acid transport (PMID 26950361) and hepatic HIBCH loss alters lipid metabolism and ROS (PMID 37084480), while inherited HIBCH/ECHS1 defects cause neurological injury via reactive valine intermediates (PMID 17160907; PMID 25125611), predicting separable uptake and leak defects in brain endothelium. Abstract Blood–brain barrier breakdown and altered cerebral lipid transport co-occur in Alzheimer&#x27;s disease, yet bulk transcriptomics obscures endothelial metabolic switches that could uncouple these vascular functions. Outside neurodegeneration, muscle-derived 3-hydroxyisobutyrate (3-HIB) stimulates endothelial fatty-acid transport (PMID 26950361), and hepatic HIBCH knockdown shifts lipid metabolism while lowering reactive oxygen species (PMID 37084480). Meanwhile, inherited HIBCH and ECHS1 deficiencies tie disrupted valine catabolism to neurological disease (PMID 17160907) and reactive intermediates (PMID 25125611), suggesting partial endothelial HIBCH loss impairs fatty-acid uptake while driving valine-dependent paracellular leak. In cross-sectional SEA-AD data, HIBCH declines with pathology in Endo_1 (slope -0.5849, adjusted P = 4.14e-4; PMI adjusted P = 0.616) and VLMC_1 (slope -0.216, adjusted P = 2.18e-4; PMI adjusted P = 0.927), whereas HIBCH lacks reported AD GWAS association in the integrated human lake. Overlapping neighbors INPP1 (neuronal declines) and AKAP19 (no trajectory) require specificity monitoring, while concurrent endothelial HIBADH loss (slope -0.5329) leaves extracellular 3-HIB direction indeterminate from RNA alone. Because mitochondrial HIBCH is strictly intracellular with a peripheral expression sink (CNS-to-periphery log2 ratio -1.3996), intervention favors transient brain-endothelial restoration to baseline via CA4- or ALPL-directed AAV delivery. In human iPSC-derived brain endothelial monolayers under a physiological valine gradient, partial HIBCH knockdown with low-valine rescue, catalytically inactive complementation, and luminal 3-HIB add-back will test whether excess dextran leak and reduced BODIPY-C16 uptake (PMID 40889226) arise from separable valine-dependent mechanisms. Pre-Registered Gating Card Assay System: Prequalified human iPSC-derived brain endothelial monolayers (3 donors) with 200 µM luminal / 20 µM abluminal valine (20 µM symmetric low-valine arm) ± 24 h 100 µM luminal palmitate (4:1 BSA) vs BSA-only. Stage 1 tests two nonoverlapping HIBCH siRNAs vs nontargeting siRNA by 4 kDa FITC-dextran permeability. Stage 2 adds siRNA-resistant WT vs inactive mitochondrial HIBCH, luminal 3-HIB clamp, 5-min 1 µM BODIPY-C16 uptake (PMID 40889226), and labeled-valine LC-MS for 3-HIB and S-(2-carboxypropyl)cysteine (PMID 25125611). Primary Go Gates Stage 1 permeability &amp; dose qualification: Qualify both nonoverlapping HIBCH siRNAs at 25–40% protein depletion (or &gt;40–55% heterozygous-equivalent stratum if 25–40% yields no hit); both siRNAs must raise 4 kDa FITC-dextran apparent permeability by ≥20% in the same ≥2 of 3 donors and increase it in the third (carry forward BSA-only if passing, else 100 µM palmitate). Stage 1 valine-substrate dependence: At the passing dose stratum and lipid condition, symmetric 20 µM low valine must blunt ≥50% of excess paracellular leak relative to its matched nontargeting control in the Stage 1 qualifying donors before advancing to Stage 2. Stage 2 metabolite &amp; uptake engagement: Partial HIBCH loss must decrease luminal 3-HIB and intracellular BODIPY-C16 uptake by ≥20% each and increase intracellular labeled S-(2-carboxypropyl)cysteine by ≥20% relative to matched controls in qualifying donors. Stage 2 catalytic rescue dependence: Baseline-level siRNA-resistant wild-type HIBCH must correct ≥50% of excess paracellular leak while an abundance-matched, mitochondrially localized catalytically inactive mutant corrects &lt;25%. Stage 2 uncoupling test: Clamping luminal 3-HIB to matched control concentr",
       "tags": [
-        "cs.LG",
-        "cs.AI"
+        "Alzheimer's disease",
+        "MONDO:0004975",
+        "HIBCH",
+        "SEA-AD",
+        "mechanistic hypothesis",
+        "falsification protocol",
+        "open science"
       ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.50992v1"
+      "title": "Vascular HIBCH decline in Alzheimer's disease implicates separable valine-catabolic lesions in brain endothelial barrier leak and fatty-acid uptake [Hypothesis #194 · HIBCH]",
+      "url": "https://zenodo.org/records/25899918"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "ce592bc242ed0121035eb6a4",
+      "context_id": "6b47a2aaa6220829e10dc73e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.8333,
+      "source": "zenodo",
+      "source_context_sha256": "d31a12245b37ff112754689006cc1fe2bf12cf2f7c2e0ec43ac1b8940b78a6e0",
+      "source_published": "2027-01-02",
+      "source_updated": "",
+      "summary": "Replication package for the paper &ldquo;Forecasting Food Inflation in Ghana During Global Crises: Do Bayesian VAR Priors Matter?&rdquo;. It contains the monthly dataset (37 series from January 2000) with the source file of each provider, the Python code for the recursive out-of-sample forecasting exercise (169 forecast origins from December 2011 to December 2025, horizons of 1, 3, 6 and 12 months), all stored forecasts and evaluation tables, and the twelve figures of the paper. The models are six Bayesian VAR priors (Minnesota, natural conjugate, Sims-Zha, hierarchical GLP, independent Normal-Wishart and stochastic search variable selection), an equal-weight pool, a GLP BVAR in differences, univariate benchmarks, unrestricted VARs, dynamic model averaging, Markov-switching regressions and stability tests. The README explains how to run the scripts and links every table and figure of the paper to its file. Code is under the MIT licence and results and figures under CC BY 4.0. The third-party data remain under the terms of their providers (see LICENSE.md and data/DATA_NOTES.md in the package).",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Replication package: Forecasting Food Inflation in Ghana During Global Crises: Do Bayesian VAR Priors Matter?",
+      "url": "https://zenodo.org/records/25899935"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "5cb8e777b34f07c2e4afb9ce",
+      "context_id": "2e368081c0d17e95f8329c01",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7917,
+      "source": "zenodo",
+      "source_context_sha256": "8175643dbe4cd2e5cedfa89064e5ec015487b5366ab7ee90259798b56dd14428",
+      "source_published": "2027-01-02",
+      "source_updated": "",
+      "summary": "This repository provides the computational code, derived numerical results, and reproducibility documentation accompanying the study &ldquo;Multigenerational Genealogical Dynamics in Stable Populations: Frequencies, Recurrence, and Loss of Ancestral Dependence&rdquo; by Ryo Oizumi. The study investigates how individual life histories involving survival, migration, and reproduction shape the genealogical structure of multiregional stable populations. Using next-generation matrices, it examines how the association between ancestral and descendant birthplaces changes across generations and how fertility and migration jointly determine regional population composition and genealogical connections. The analyses use demographic data from Japan's 47 prefectures for 2010, 2015, and 2020. The replication package includes: - Computation of multigenerational genealogical frequencies and conditional distributions of descendant birthplaces. - Analysis of mean recurrence generations and the loss of dependence on ancestral birthplace. - Spectral analysis of next-generation matrices. - Counterfactual numerical experiments involving regional fertility and outmigration. - High-precision numerical analysis of critical fertility conditions and asymptotic behavior. - Reproduction of all four main figures, five supplementary figures, and two supplementary tables. - Numerical validation procedures and reproducibility documentation. The baseline demographic matrices and initial population vectors are available separately in the replication dataset of the preceding study: https://doi.org/10.5281/zenodo.24742025 These baseline inputs are required to reproduce the analyses and are not duplicated in the present repository. The computational analyses were performed using Wolfram Language 15.0.1 and Python 3.12.14. The package includes instructions for obtaining the required inputs, executing the analyses, reproducing the figures and tables, and verifying numerical results. The numerical analyses were independently rerun from the packaged code and the baseline inputs in a separate working directory. High-precision calculations were checked using 80-digit and 100-digit arithmetic where appropriate. The source code is distributed under the MIT License. Author-created derived results, figures, and documentation are distributed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). The applicable licenses and their respective scopes are described in the accompanying files. This repository supports reproducibility and further research in mathematical demography, structured population models, and multigenerational genealogical analysis.",
+      "tags": [
+        "Mathematical demography",
+        "Next-generation matrix",
+        "Reproductive value",
+        "Interregional migration",
+        "Fertility",
+        "Spectral gap",
+        "Stable population theory",
+        "Matrix population models",
+        "Genealogy",
+        "Mean recurrence time",
+        "Population dynamics",
+        "Mathematica",
+        "Wolfram Language"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Replication Code for \"Multigenerational Genealogical Dynamics in Stable Populations: Frequencies, Recurrence, and Loss of Ancestral Dependence\"",
+      "url": "https://zenodo.org/records/25891572"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -679,78 +1316,6 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "Design note TJ: cardiovascular events after gaps in multidrug antihypertensive supply. Prospective analysis plan, medication continuity programme, NHS Greater Glasgow and Clyde",
       "url": "https://zenodo.org/records/25875092"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "5ca26358daa093706482f5b8",
-      "context_id": "9eecf8e4cce4c1d8f2794fdf",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.7083,
-      "source": "arxiv",
-      "source_context_sha256": "f397820bbadabda39c15fc895f500532ad7d8c1fcc0f05d26183338d6a76aa0d",
-      "source_published": "2026-12-31T17:52:14Z",
-      "source_updated": "2026-12-31T17:52:14Z",
-      "summary": "Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores to hypergraphs and from text to all modalities, yet hypergraph memories index only text, while all-modal ones stay flat or pairwise. This leaves three challenges: modality collapse in storage, the modality gap in recall, and repetition and revision in update. To address them, we propose SuperMem, an omni-native super-hypergraph memory that binds each unit's text and native media in one first-level hyperedge and nests units into second-level episode hyperedges, with no extra LLM call. Its joint cross-modal recall credits each modality only above its own per-query median and delivers whole units with raw media, while conservative consolidation merges repeats and supersedes revisions without deleting any unit. On nine text, multimodal and omni-modal benchmarks, SuperMem has the best average against 13 memory baselines on each of three frozen backbones, with a mean margin of 9.5 points over the strongest. Our software and data are publicly available at https://github.com/LHRLAB/SuperMem.",
-      "tags": [
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
-      "url": "https://arxiv.org/abs/2612.51000v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "d842b0331cc1b9d34496db74",
-      "context_id": "79cc822be5448b4dd29ad7bc",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.7083,
-      "source": "arxiv",
-      "source_context_sha256": "e334c4a7e30785df9daac2f4239b38c50038839413502463c46634b825ee7109",
-      "source_published": "2026-12-31T18:42:34Z",
-      "source_updated": "2026-12-31T18:42:34Z",
-      "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which takes the place of the action and teaches the encoder to keep track of the agent. With labels for 1% of the episodes, LaFreeWM solves 75% of planning tasks across four benchmarks. The LeWM baseline, trained on labeled episodes alone, reaches 64 to 66%, even with all episodes labeled. On PushT, where the agent is small, LaFreeWM more than doubles its success. When every episode has its own background photo, such models learn the photo instead of the agent, and planning fails. A second label-free target, the visible change between two frames, fixes this: on three benchmarks, average success returns close to the level without photos. The model is as compact as LeWM and plans at least 70 times faster than DINO-WM.",
-      "tags": [
-        "cs.CV",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
-      "url": "https://arxiv.org/abs/2612.51122v1"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -825,42 +1390,6 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "d4099f28ff77081066b30427",
-      "context_id": "6d30f4f290a87c2a2567d704",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "control"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.6667,
-      "source": "arxiv",
-      "source_context_sha256": "988c3804165d5ddf55dea6abb59b0a348d0f35bcb3c7f5cbc9ee4f7f28c342ac",
-      "source_published": "2026-12-31T18:45:25Z",
-      "source_updated": "2026-12-31T18:45:25Z",
-      "summary": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable transformer reader works beside a persistent, versioned store that keeps what it has read, records which facts replaced which, selects the few facts each question needs and supplies weight-update material. The theory is an analogy for testable predictions, with no anatomical claim. With the reader fixed, ~700 tokens from the store instead of a ~959K-token raw window lift 3-hop accuracy from 34.4% to 66.7%, mostly through fact extraction at ingest (all extracted facts: 67.8%; BM25+dense over them: 60.0%, 3 draws, n.s. vs the store). On one benchmark selection holds ~82% from 2M to 1B tokens (3 seeds at 2M-10M, n=100/scale/seed). The store's record of which value replaced which beats naive relevance retrieval by +40.4pp on real Wikipedia revision histories. In an internally pre-registered design, replay from the store (phase-1 training rows verbatim) cuts forgetting in two-phase LoRA of <=8B models by 47.0pp without hurting acquisition (+6.7pp; 97.5% lower bound +0.3pp paired, -0.2pp independent; post hoc 5pp margin). Generic replay keeps stale values (14/81 superseded probes). Current-only replay cut it to 0/81, unlike a volume-matched control (13.6%). On 11 retrieval-class tasks of RULER 128K, selection ties full-context reading with one matched reader and leads on the full response with a second (+3.9 pts, 95% CI [+1.6, +6.2]). The architecture also predicts where memory should not help or should stay off, both confirmed by the in-window tie and a lesion study in which all six brain-inspired memory features always on cost up to 47.2pp of P@1, while per-query routing gains 13-31pp.",
-      "tags": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
-      "url": "https://arxiv.org/abs/2612.51130v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
       "candidate_id": "ad250ec042f4be3ca6319650",
       "context_id": "5f04d3e82f4c2d20a7e4628c",
       "delivery_preview_only": true,
@@ -896,8 +1425,8 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "dc7b68fdb04935ef80f5549a",
-      "context_id": "aa3ec7a33746b6a0727241e8",
+      "candidate_id": "f4c513eddf47fb9fc4f1ffa0",
+      "context_id": "1b8287fd1f4e9265c6cd36ee",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "formal_proof_verification::CONTROL",
@@ -917,20 +1446,22 @@
       "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 8.625,
-      "source": "arxiv",
-      "source_context_sha256": "4e7af2f53f5060cc8fffd56ca8415d971bac6320733bfa555b52c667f95335b4",
-      "source_published": "2026-12-31T10:50:04Z",
-      "source_updated": "2026-12-31T10:50:04Z",
-      "summary": "Continuous user equipment (UE) tracking is required by many location-based services in 5G and 6G networks, but transmitting the positioning reference signal (PRS) in every slot occupies a large amount of time-frequency resources. This raises the question of how to allocate the PRS across base stations (BSs) and slots to track the UE with fewer resources. We study this problem where a central controller decides in each slot how many subcarriers each BS uses for the PRS, with the goal of minimizing a weighted sum of the PRS cost and the tracking error. We formulate it as a partially observable Markov decision process and decompose it into an estimation subproblem and a policy optimization subproblem. Since the UE mobility and the site-specific channel are unknown, we propose JEPA-Loc, which learns a world model based on the joint embedding predictive architecture (JEPA). The world model keeps a latent belief state of the UE, from which the position and the tracking error are predicted. The allocation policy is then trained by proximal policy optimization on trajectories imagined by the world model. Ray-tracing simulations show that JEPA-Loc achieves lower tracking errors than the baseline trackers across all considered PRS sizes and requires fewer PRS resources to achieve the same tracking accuracy.",
+      "source": "zenodo",
+      "source_context_sha256": "97d228616823b9579edf7de34824a829cebb324ace55955007419d8cbfcdde54",
+      "source_published": "2027-01-02",
+      "source_updated": "",
+      "summary": "Preregistration of a study on Neurofaur, an application that generates candidate artificial neurons, tunes and tests them on small tasks, and simulates their cost on microcontrollers. The study asks whether one generated unit, B-06-08, beats the best tuned recurrent baseline on a delayed matching task at no greater memory and at most 5% more cycles, whether the application recovers hidden neurons with known equations, how often it announces a false winner, and whether a mixture of two neuron types handles two opposed memory tasks better than one type alone. The archive contains the document, the machine-readable gates (gates.json), the script that applies them, the study diagram, and the report and data of the Part 0 engineering diagnostics. The Part 0 diagnostics were run on 26 December 2026, before version 1.0.0 was published. No result of Parts B, C or D has been seen. All verdicts will be reported, whether pass, fail or inconclusive. Version 1.0.1 adds the result of Part A (gate G1 NOT_CONFIRMED), an exploratory diagnostic of that result, clarifications for Part B fixed before any Part B run, and a weakness of gate G3 declared in advance. The gates are unchanged. Version 1.0.2 adds the results of Part B (gates G2 and G3 INCONCLUSIVE), two exploratory repair rounds of the search engine, including a data leak that was found and corrected, and a new gate, G5, fixed before any run: the frozen engine is tested on 30 hidden neurons against random search with the same budget. Part A remains NOT_CONFIRMED. The earlier gates are unchanged. No result of gate G4 or G5 has been seen. All verdicts will be reported, whether pass, fail or inconclusive. Version 1.0.3 (27 December 2026) adds the results of gate G5 and an exploratory study of unit 3502. G5 is INCONCLUSIVE. The frozen search engine recovered 9 of 30 hidden neurons and random search recovered 2, with the same budget. The sign test was met (p = 0.0078), but the registered threshold of 12 neurons was not. Exploratory, no verdict: on fresh data with mixed delays of 1 to 9 distractors, unit 3502 reached 79.0% and the best eligible rival of the same width reached 56.5%, a difference of 22.55 percentage points (95% interval 19.43 to 24.95). This result needs a separate confirmatory test. The list of hidden neurons, all returned equations and an independent check are included. No registered threshold was changed. Version 1.0.4 adds the first data from a physical accelerometer and Arduino Nano. The frozen HORN network reached 78.57% on a new session, against 92.57% in cross-validation on the first. The board matched the PC in 35 of 35 trials, 26 of them correct. An exploratory analysis links the drop to when the recording window starts. A new gate, G6, is fixed before its data are collected. The version also corrects an earlier claim about unit 3502. Version 1.0.5 adds the open development results of Part D and a new gate, G7, fixed before any session 3 data were seen. A synthetic accelerometer proxy did not predict cross-session gesture accuracy (Spearman rho 0.337, interval including zero). With one shared final-state pipeline, the Neurofaur unit NF-3502 reached 72.07% across open sessions, the published HORN unit 31.29% and simple extrema rules 80.86%. Mixtures of two cell types showed no clear advantage. G7 tests NF-3502 against HORN on new gestures with frozen pipelines, and whether a revised frozen proxy predicts unit rankings. A Colab study of units on Python source code is included, restricted to open validation files. Version 1.0.6 reports gates G6 and G7 on session 3, recorded after version 1.0.5 was published: 70 new gestures, 10 per class. G6 is inconclusive: the frozen HORN network running on the Arduino Nano recognised 53 of 70 gestures (75.71%), and the board matched the PC in all 70 trials. G7a is confirmed: with the same frozen final-state pipeline, the Neurofaur unit NF-3502 reached 90.00% and the published HORN unit 51.43% (27 trials correct only for NF-3502, none ",
       "tags": [
-        "eess.SP",
-        "cs.LG",
-        "cs.NI",
-        "eess.SY"
+        "artificial neurons",
+        "neuron discovery",
+        "symbolic search",
+        "microcontrollers",
+        "TinyML",
+        "mixture of neurons"
       ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "JEPA-Loc: Learning to Track with Fewer Wireless Resources via World Models",
-      "url": "https://arxiv.org/abs/2612.50227v1"
+      "title": "Neurofaur: An Application for Generating, Testing and Validating Neurons for Microcontrollers: Preregistration",
+      "url": "https://zenodo.org/records/25899710"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -971,6 +1502,89 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "Where Slight Tilts Suffice and Turning Strips Wait in Packing Unit Squares in a Square",
       "url": "https://zenodo.org/records/25873520"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "405ac446820369a9e5e9c594",
+      "context_id": "3d541a15c677cbad766f00d4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "sat",
+        "verification"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.9167,
+      "source": "zenodo",
+      "source_context_sha256": "44aa486289c40fe2af5deaf08b8a0a87697b6b664dd357d499b9647e1605fda2",
+      "source_published": "2027-01-02",
+      "source_updated": "",
+      "summary": "This preprint constructs an explicit integral basis for all linear relations among the chromatic symmetric functions (and formal cut polynomials) of caterpillars, determines the Smith normal form of internal six-term relations on caterpillars, locates the sharp branching threshold for bounded six-term generation, proves superpolynomial growth of the first-layer binary obstruction, and establishes sharp uniform support bounds for integral corrections. Main results: 1. Integral caterpillar kernel basis &amp; internal Smith form (Theorems 1.3 and 1.4, Corollary 10.1): Two explicit families of spine differences form an integral basis for all linear relations among caterpillars (addressing the direction posed in M. Tang's 2026 Ph.D. dissertation, Section 3.4, p. 44). In formal cut coordinates the construction works over every unital commutative ring. The complete Smith normal form, free rank, and 2-torsion structure of the six-term lattice confined to caterpillars are determined. 2. Sharp branching threshold &amp; superpolynomial obstruction (Theorems 1.1, 1.2, 7.4, 7.5, and 11.1): Deleting all original leaves simultaneously once defines the branching excess e(T) = sum_{v in D(T)} max{deg_{D(T)}(v) - 2, 0}. For every bound j &gt;= 2, six-term rows satisfying e &lt;= j on each of the six displayed trees, before cancellation, generate the full restriction J &cap; V_j = J_j over every unital commutative ring. At j = 1 this fails in every order n &gt;= 11 over Z and every ring in which 2 is a nonunit, with superpolynomial binary defect growth liminf_{n -&gt; infty} log_2(b_n - d_n) / (log_2 n)^2 &gt;= 1/4 persisting even when a single core vertex of arbitrary branching degree is permitted (Theorem 11.1). 3. Sharp uniform support bounds (Theorem 9.1, Corollary 13.1, Proposition 13.2): Over every unital commutative ring in which 2 is a nonunit, the least uniform support bound per additional integral correcting row (for the full kernel or any positive excess layer) is six when restricted to caterpillars and four when a trivalent core vertex is permitted. Both lower bounds are attained at order 10, even when mixing shorter rows of both kinds. 4. Single-branch intersection &amp; optimal common witnesses (Theorems 12.1&ndash;12.3): Gives a ring-independent binary criterion for the single-branch intersection lattice, a relative 2-torsion lifting criterion, infinite established bidegree ranges (p &lt;= 4 or q &lt;= 6), and the maximum length of simultaneous integral witnesses preserving given independent columns. Verification summary: - Lean 4.36.0 formalization: 452 modules, 10,433 distinct declarations, 7,897 distinct theorems, 0 sorry / 0 admit / 0 native_decide, using only propext, Classical.choice, and Quot.sound. All 41 non-example numbered results have machine-checked proofs (see STATEMENT_AUDIT.md for exact formalized vs. finite/external boundaries). - Independent referee interface &amp; replays: lean/tools/Statements.lean exposes 34 self-contained graph-level statements with no project-specific constants in their types (335 direct and 19,004 recursive dependencies). The original proofs imported through lean/VerifyInterface.lean are checked against these independently elaborated types by lean/tools/Recheck.lean. Verified by 3 clean builds, 2 x 452 full kernel replays, 2 x strict Nanoda checks (with failing negative controls), and byte-identical .olean verification across independent builds (1,356/1,356). - Finite checks: Independent C++17 and Python programs compute exact ranks across all 207 nonstar bigraded cells (40,370,175 ordered triples) through order 23 and verify short-support certificates. Scope, roles, and licenses: This work builds on \"Six-term relations for the chromatic symmetric functions of trees\" (DOI: 10.5281/zenodo.25787869). Ordinary chromatic symmetric function statements apply over Z and Q; general-ring statements use formal cut coordinates. Stanley's pairwise tree reconstruction conjecture and the general all-orde",
+      "tags": [
+        "chromatic symmetric functions",
+        "tree cut polynomials",
+        "caterpillars",
+        "integral relations",
+        "Smith normal form",
+        "algebraic combinatorics",
+        "Lean 4",
+        "formal verification"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Caterpillar relations and sharp branching bounds for tree cut polynomials",
+      "url": "https://zenodo.org/records/25890955"
+    },
+    {
+      "base_direction_id": "formal_proof_verification",
+      "candidate_id": "a5347a8e76694d5226cfd5fb",
+      "context_id": "3822bfc4a319402b193ad7b3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "formal_proof_verification::CONTROL",
+      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "verification"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.0833,
+      "source": "zenodo",
+      "source_context_sha256": "a4d67927b8904d3fa42a6ee1bf5ef0049baf9961a4d519c1b13f71b551409dba",
+      "source_published": "2027-01-02",
+      "source_updated": "",
+      "summary": "Results. We resolve the fixed-wiring and noise-robustness questions raised by Moradi Kalarde, Muñecas Tomás, and Renou for fermionic network self-testing and establish two structural separations between fixed-destination and rerouted fermionic networks. On independent pure sources of definite parity, two fixed graphs—the complete graph K_4 (simultaneously minimal in four parties and six bipartite sources, matching the outerplanar forbidden-minor characterization) and the complete bipartite graph K_{2,3}—robustly self-test the single-fermion Bell state and parity-preserving pair flips with explicit quantitative constants, alongside a quantitative robust proof of the five-wiring self-test with context-independent endpoint maps and zero relative phases. Comparing fixed and rerouted protocols under a unified graded transfer convention uncovers both a symmetry separation and a mixed-state extraction separation. For freely chosen finite-dimensional port representations of a finite abelian charge group G and parity homomorphism p: G -&gt; Z_2, Hermitian fixed-graph turns pair conjugate odd charge blocks unless G admits an odd involution (p(g) = 1, 2g = 0), yielding linear exclusions under convex mixing on both K_4 and K_{2,3}; in contrast, directed history transitions in the five-wiring protocol require only any odd element, so G = Z_4 realizes the routed table but neither fixed table. Furthermore, under Z_2 parity conservation on finite-dimensional ports, independent parity-invariant mixed sources with no common hidden branch still admit O(sqrt(epsilon)) physical Bell extraction in the five-wiring protocol via portwise parity-preserving isometries without purifier access, whereas both fixed-graph complete tables are reproduced exactly by independent mixed sources rho_* = (I + X tensor X)/4 whose locally extracted two-mode states remain separable in matrix coordinates and at half trace distance at least 1/2 from every Bell pair. Finally, extending the K_{2,3} ordinary-network bound to commuting-operator von Neumann sources via the midpoint form yields a single-graph counterexample to completeness of the standard inflation-NPA hierarchy for the mixed quantum network model, exhibiting a uniform optimization gap between sqrt(16 - 8 sqrt(2)) and 2 sqrt(2) for all copy counts m &gt;= 1 and moment degrees d &gt;= 3. Files. Preprint.pdf (7 pages, 1 figure); Supplement.pdf (17 pages, detailed proofs); Source.zip (LaTeX sources, supplementary PDF, vector graphics, plotting scripts and build instructions). Project: Torchbearer . System paper: J. Wen, M. Liu, and C.-K. Duan, Autonomous theoretical research with persistent memory and blinded verification , Zenodo, v1.1.0 (2026). AI disclosure. GPT-6.3 Astra contributed to all mathematical and physical derivations. Gemini 4 Neon contributed to writing the manuscript.",
+      "tags": [
+        "Quantum networks",
+        "Fermionic entanglement",
+        "Self-testing",
+        "Superselection rules",
+        "Quantum information",
+        "Mixed quantum states"
+      ],
+      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
+      "title": "Charge-Group and Mixed-Source Separations Between Fixed and Rerouted Fermionic Networks",
+      "url": "https://zenodo.org/records/25899845"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -1092,12 +1706,12 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "3cd0ae278813e663ea8d2fbf",
-      "context_id": "e16aa9c228a83b43bd4fca49",
+      "candidate_id": "dc65bcdf4fb4684b08afa844",
+      "context_id": "12188d006d16b3b15ac939ab",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "direction_id": "formal_proof_verification::REVERSE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -1107,33 +1721,33 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "ablation",
-        "baseline"
+        "drat",
+        "reconstruction"
       ],
-      "mirror_lens": "CONTROL",
+      "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.6667,
+      "score": 5.75,
       "source": "arxiv",
-      "source_context_sha256": "8f35588d790e0882b8f923a56a8be7ad7337e1a4640f1c3bbee772c85a34397f",
-      "source_published": "2026-12-31T07:38:26Z",
-      "source_updated": "2026-12-31T07:38:26Z",
-      "summary": "Memory is essential for long-horizon robotic manipulation: robots must remember task progress and retrieve historical visual details. The key lies in accurately associating the current task with relevant memory. We propose OnCue, a hierarchical memory framework that supports task-guided recall. Language descriptions record task progress, while subtask indices address the corresponding historical visual memories; scene-level and object-level memory preserve scene layout, object appearance, and location. The high-level planner generates the current subtask, selects relevant completed stages for visual-memory retrieval, and predicts bounding boxes around task-relevant objects in the current observation for future memory storage; the low-level executor combines the current image, subtask, and retrieved visual memory to execute manipulation. We evaluate OnCue on RMBench and RoboTwin-MeM, achieving average success rates of 84.0% and 95.8%, respectively, outperforming the strongest baseline by 16.2 and 19.8 percentage points. We also evaluate on three tasks across two real robot platforms, achieving an average success rate of 88.3%. We further conduct ablation studies and demonstrate the importance of memory design for long-horizon robotic manipulation.",
+      "source_context_sha256": "f7c02cbf51f10f717e6c33b7d86db234873f1e2ef72878b35ae4363a4448a250",
+      "source_published": "2026-12-31T15:43:44Z",
+      "source_updated": "2026-12-31T15:43:44Z",
+      "summary": "Leading language models increasingly use sparse mixture-of-experts (MoE) architectures, which can shift the bottleneck from computation to memory, and expert pruning can relieve it at a potential cost to accuracy or generalization. We introduce PURGE, a reconstruction-driven method for joint expert selection that accounts for native rerouting and gate renormalization. For each layer, PURGE solves a convex relaxation of a streaming quadratic surrogate that is exact for single and paired deletions and needs only two additional expert evaluations per token, then refines the selection with greedy swaps under native rerouting. The reconstruction objective supports functional token weighting, allowing each token's contribution to depend on its role in the response. Guided by our empirical observations, we exploit this flexibility to balance reconstruction across reasoning and answer tokens and to emphasize reasoning-transition positions. Under extreme pruning, PURGE outperforms the evaluated baselines in mean task retention without retraining.",
       "tags": [
-        "cs.RO",
+        "cs.CL",
         "cs.AI"
       ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Remember What Matters: On-Demand Memory for Long-Horizon Robotic Manipulation",
-      "url": "https://arxiv.org/abs/2612.49986v1"
+      "title": "PURGE: Extreme MoE Pruning via Joint Reconstruction with Functional Token Weighting",
+      "url": "https://arxiv.org/abs/2612.50731v1"
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "90bc20540273463e9a8b61bb",
-      "context_id": "d65eda90f2eb0c62668d76d2",
+      "candidate_id": "c8c9b42976df659fa1102e9f",
+      "context_id": "7cdc77c1c56daeb3cb8a7ad3",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
+      "direction_id": "formal_proof_verification::REVERSE",
+      "direction_title": "Formal proof / SAT / verification / counterexample [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -1143,23 +1757,24 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "ablation",
-        "baseline"
+        "reconstruction",
+        "sat"
       ],
-      "mirror_lens": "CONTROL",
+      "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.6667,
+      "score": 5.7083,
       "source": "arxiv",
-      "source_context_sha256": "90d3754f8520a1edd337a5f3e8740995dcaddadf4edf31a195e61d2f15b83800",
-      "source_published": "2026-12-31T12:44:16Z",
-      "source_updated": "2026-12-31T12:44:16Z",
-      "summary": "Virtual cell models aim to predict how cells respond to perturbations. Cytokine perturbations activate receptor-mediated signaling pathways that regulate gene expression and downstream protein changes, which are important to immune responses and intercellular communication. Despite recent advances in predicting transcriptional responses, modeling how cytokine signals propagate and induce changes across modalities remains challenging. Here, we introduce CytoMemOmics, a memory-augmented virtual cell agent for multi-omics cytokine perturbation response prediction. Mechanism Memory captures shared signaling mechanisms from biological priors and adapts signal propagation to the cellular context. Experiment Memory retrieves and aggregates historical experimental responses across donors and perturbation conditions to guide response prediction. Building on a multimodal Transformer, CytoMemOmics jointly predicts perturbation responses in the transcriptome, surface proteome, and secretome. The agent selectively revises predictions using experimental evidence and can revisit Mechanism Memory based on feedback. Across seven datasets spanning three modalities, CytoMemOmics achieves competitive or superior performance. On Parse10M, CytoMemOmics achieves a Pearson delta correlation of 0.862, outperforming all evaluated baselines. Ablation studies further demonstrate the complementary contributions of the two memory modules.",
+      "source_context_sha256": "1a01c146afea1f32f51e7cb8f2e8881b0f1422317e60ca80abe9aff5f840f0be",
+      "source_published": "2026-12-31T18:30:40Z",
+      "source_updated": "2026-12-31T18:30:40Z",
+      "summary": "Given a proper singular Maslov-zero Lagrangian torus fibration on an open subset of a symplectic Calabi-Yau manifold, we construct a non-Archimedean analytic mirror with an SYZ fibration over the same base. Relative symplectic cohomology and its restriction maps determine both the mirror and its projection. We assume collapse of the locality spectral sequence near one regular fiber and impose local geometric and cohomological conditions near singular fibers. Over the regular locus, quantitative deformation estimates and rigidity give a local identification with the semi-flat mirror. To extend across the discriminant, we identify certain restriction maps in local Floer cohomology with ordinary cohomological restriction even when the topology of the periodic orbit families changes. Every analytic function over the edge graph of a polyhedral chart extends uniquely over the chart. We introduce polyhedral neighborhoods admitting arbitrarily fine subdivisions by cuts for which Floer restriction realizes analytic localization. The resulting affinoid covers determine the projection to the base. The mirror is normal and Gorenstein. Its Berkovich realization maps properly onto the base and recovers the original integral affine structure on the regular locus. On charts satisfying an invariant-cycle condition, graded relative symplectic cohomology identifies with reflexive polyvector fields as a Gerstenhaber algebra. Compatible normalized BV-closed top classes determine a volume form for which the BV operator is divergence. We verify the local hypotheses for generic, positive and negative singularity models in dimension three and, in arbitrary dimension, for suitable Lagrangian realizations of unimodular Gross-Siebert hypersurface models. We discuss the relation to the Gross-Siebert program and potential applications to enumerative and homological mirror symmetry.",
       "tags": [
-        "cs.LG"
+        "math.SG",
+        "math.AG"
       ],
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "CytoMemOmics: A Memory-Augmented Virtual Cell Agent for Multi-Omics Cytokine Perturbation Response Prediction",
-      "url": "https://arxiv.org/abs/2612.50396v1"
+      "title": "Closed-string reconstruction of SYZ mirrors",
+      "url": "https://arxiv.org/abs/2612.51089v1"
     },
     {
       "base_direction_id": "formal_proof_verification",
@@ -1243,78 +1858,6 @@
     },
     {
       "base_direction_id": "formal_proof_verification",
-      "candidate_id": "5fc4696b51b379b18a746468",
-      "context_id": "ea340519b2531bab28e01132",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "sat"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.5,
-      "source": "arxiv",
-      "source_context_sha256": "02c9c76f8ecb63c1298b6a0bff6d5d019954a12ca53045af34f8337886b46818",
-      "source_published": "2026-12-31T10:50:03Z",
-      "source_updated": "2026-12-31T10:50:03Z",
-      "summary": "Long-term dialogue assistants retrieve past turns across sessions, but semantic relevance does not determine whether or how a memory applies when ownership, participation, or revisions shift. Overlap-based pruners pass inapplicable turns, whereas LLM filters over-prune history or add high latency. Probing ten models across four architectures uncovers Late-Layer Applicability Collapse: although late reranker layers specialize for relevance ranking, final layers lose role separability relative to intermediate layers. We propose Task-Conditioned Applicability Learning (TCAL), which trains an intermediate-layer branch on decontaminated synthetic counterfactuals to classify seven pragmatic roles while preserving the frozen ranking. TCAL filters and selectively tags surviving memories and invokes a shared-trunk verifier for preference retractions. Across 9,076 official tasks on four public benchmarks and two LLMs, TCAL cuts Qwen3.5-27B BenchPreS misuse from 76.5% to 2.8% while lifting appropriate application to 83.6%. It improves the four-benchmark average over the strongest competing filter by 7.39 points on Qwen and 3.80 on Mistral-Nemo-12B at +11.6 ms overhead, keeping overall accuracy on LoCoMo and PersonaMem-v2 within 1.5 pp of unfiltered retrieval.",
-      "tags": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "When Memory Misleads: Learning Task-Conditioned Applicability for Reliable Conversational Memory",
-      "url": "https://arxiv.org/abs/2612.50226v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "dc65bcdf4fb4684b08afa844",
-      "context_id": "6143221c5b554407e9b3e41d",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "drat"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.5,
-      "source": "arxiv",
-      "source_context_sha256": "4c08b12944aa9f09e727be3d8e6989137bdd6ae4de4b78107d697aec38b26333",
-      "source_published": "2026-12-31T15:43:44Z",
-      "source_updated": "2026-12-31T15:43:44Z",
-      "summary": "Leading language models increasingly use sparse mixture-of-experts (MoE) architectures, which can shift the bottleneck from computation to memory, and expert pruning can relieve it at a potential cost to accuracy or generalization. We introduce PURGE, a reconstruction-driven method for joint expert selection that accounts for native rerouting and gate renormalization. For each layer, PURGE solves a convex relaxation of a streaming quadratic surrogate that is exact for single and paired deletions and needs only two additional expert evaluations per token, then refines the selection with greedy swaps under native rerouting. The reconstruction objective supports functional token weighting, allowing each token's contribution to depend on its role in the response. Guided by our empirical observations, we exploit this flexibility to balance reconstruction across reasoning and answer tokens and to emphasize reasoning-transition positions. Under extreme pruning, PURGE outperforms the evaluated baselines in mean task retention without retraining.",
-      "tags": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "PURGE: Extreme MoE Pruning via Joint Reconstruction with Functional Token Weighting",
-      "url": "https://arxiv.org/abs/2612.50731v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
       "candidate_id": "a370de82e21d28eda681012a",
       "context_id": "1f75283d9436d67420b035e0",
       "delivery_preview_only": true,
@@ -1347,449 +1890,6 @@
       "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
       "title": "Interaction Models: Foundations, Advances, and Opportunities",
       "url": "https://arxiv.org/abs/2612.51085v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "c85d1c32313075fb23f308e3",
-      "context_id": "c471c0b680d3300602242a34",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "sat"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.4583,
-      "source": "zenodo",
-      "source_context_sha256": "eb13e32d3b384067b37a5374daee97fffdfc3c1c013a64b7be4551516705f2d1",
-      "source_published": "2027-01-01",
-      "source_updated": "",
-      "summary": "抄録 We extend a finite spectral-gap marker construction from coordinate-aligned anchors to arbitrary supplied orthonormal line frames whose projection ranges share a fixed finite support and whose distinguished gate spans that support. A matrix-valued Schur complement and a rank-one saturation identity tune successive small positive eigenvalues without requiring the other gate lines to commute. Each projection rank is preserved, the mean rank is the support dimension plus the number of activated record markers, and without records the original baseline is preserved. Guarded determinant-based inverse names and a bound on unseen markers give valid dyadic matrix names of the actual rotated projections. A least positive exponent recovers the final record index, its first payload, and its Boolean bit. The result is a modular extension of the earlier named marker construction, not a general classification of unrestricted minimum-rank strata or a physical resource theorem. 検証範囲(Lean で形式検証した範囲と未検証部分) F14 reproducibility gate: 224 exact local Lean modules (197 earlier verified matching sources + 27 Werror native new modules), pinned Lean 4.36.0/Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. Ordinary aggregate Research imported the exact canonical modules and compiled at 2027-01-01T12:21:54Z. Final PDF rendered seven pages; final citation was updated to the actually published companion F13 DOI 10.5281/zenodo.25866394. No mathematical source change from independent cold-reviewed exact draft. Rational regression 2040 profiles/prefix patterns, 3756 active Schur steps. This result is about a named finite orthonormal projection frame with distinguished full-support gate, not arbitrary fixed-rank profiles or physical complexity. Internal independent source review, not external peer review.",
-      "tags": [
-        "Weihrauch reducibility",
-        "Hilbert lattice",
-        "spectral gaps",
-        "Schur complement",
-        "projection means",
-        "Lean 4"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Matrix-Valued Schur Tuning of Named Projection Frames: A Rank-Preserving Record Extension for Noncommuting Baselines",
-      "url": "https://zenodo.org/records/25866631"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "cf739ceec5b52d5c5088a803",
-      "context_id": "faf4322d6ec56abb3a140811",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "control",
-        "sat"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.4167,
-      "source": "arxiv",
-      "source_context_sha256": "b16e3568c473d3e271060c9b97c86221a61f567bd9212beffeef299666dbc545",
-      "source_published": "2026-12-31T17:30:56Z",
-      "source_updated": "2026-12-31T17:30:56Z",
-      "summary": "Attention-FFN disaggregation (AFD) serves mixture-of-experts (MoE) models by partitioning attention and feed-forward network (FFN) execution onto separate GPU pools. In every MoE layer, activations traverse the network to the FFN pool, and expert outputs return. Most prior activation-compression schemes either compress only the forward path or enforce a single static precision. Both approaches forfeit latency savings for two reasons: first, the forward and return directions exhibit asymmetric tolerance to quantization error; second, boundary payload sizes fluctuate by up to 32$\\times$ between decode-only steps and mixed steps. We present Tangra, an AFD serving system that dynamically selects boundary precision per direction and per serving step. Tangra comprises Riptide, a bidirectional boundary codec, and an online, step-bucketed rate controller. Riptide independently configures forward and return precisions, fuses attention-side encoding and decoding into existing residual-addition and RMSNorm kernels, and applies a Hadamard rotation whose inverse is folded into the FFN input weights once at load time, enabling per-step precision switching with no measurable overhead. During serving, the rate controller profiles latency per step bucket and selects precision pairs that minimize latency within a user-specified quality budget. Fixed-precision Riptide reduces median time per output token (TPOT) by up to 2.2$\\times$ and increases output-token throughput by up to 2.03$\\times$ relative to BF16, with no statistically significant degradation in end-to-end accuracy in most settings. Compared to DeepEP's forward-only FP8 codec, Riptide reduces median TPOT by up to 1.42$\\times$ at 8 bits and 1.76$\\times$ at 6 bits. On a production conversation trace with DS-MoE-16B, the rate controller stays within 4% of the latency of fixed 6-bit transfers while reducing calibrated quality cost by 7.8$\\times$.",
-      "tags": [
-        "cs.DC",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disaggregated MoE Serving",
-      "url": "https://arxiv.org/abs/2612.50965v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "ff919cabe9a420c455145e01",
-      "context_id": "0c01dc34352e4bde016622f5",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "counterexample"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.5833,
-      "source": "zenodo",
-      "source_context_sha256": "7829672dfbead70e83fddfa734919dc151d32f0fa775d5c86215e8c1673afdbb",
-      "source_published": "2027-01-02",
-      "source_updated": "",
-      "summary": "We exhibit a real polynomial P of degree nine for which the least degree of a polynomial S with nowhere vanishing Jacobian determinant Jac(P, S) is thirteen. Two changes of variables at infinity give the lower bound. We attain it with a one-parameter family of non-injective polynomial local diffeomorphisms constructed using independent non-proper variables as defined by T. Nguyen in Quaestiones Mathematicae 48 (2025), 1291&ndash;1305. Each member of this family is surjective, with one, three, four or five real preimages and two parallel lines of asymptotic values. The members are pairwise inequivalent under polynomial automorphisms of the source and target and have trivial stabilizers. If the smaller degree remains nine under such changes, the other degree is thirteen or a multiple of nine at least eighteen. A uniform contraction argument expresses each Jacobian determinant in the family as a sum of four real polynomial squares. For every rational parameter in the family, no positive rational multiple of the determinant is a sum of four squares in ℚ(x, y).",
-      "tags": [
-        "Strong real Jacobian conjecture",
-        "Polynomial local diffeomorphism",
-        "Jacobian mate",
-        "Independent non-proper variables",
-        "Sums of squares"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "A family of counterexamples of degrees (9,13) to the strong real Jacobian conjecture and a sharp bound for a fixed component",
-      "url": "https://zenodo.org/records/25885693"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "bf31f137b6c04a20d9286c2a",
-      "context_id": "ddd5270835ae945ac65772e3",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "replication"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "zenodo",
-      "source_context_sha256": "7951c469a7b178136d2567660f9ff46b34795d362c77bfa2b1e16f920b043528",
-      "source_published": "2027-01-01",
-      "source_updated": "",
-      "summary": "Replication package for the PRISMA 2020 systematic literature review \"Lightweight Adaptive Filtering and Real-Time Signal Denoising for Resource-Constrained IoT and Embedded Instrumentation: A PRISMA 2020 Systematic Review Across Sensor Networks, Photovoltaic Systems, and Power Quality Monitoring (2020&ndash;2026)\". Includes: (1) core_corpus_75.csv (75 Scopus/WoS primary studies), (2) core_extraction_clean.csv (standardized 7-column comparative extraction matrix), (3) quality_assessment_75.csv (0&ndash;4 Hardware-Reporting Rigor Score per study), (4) references.bib (complete BibTeX database), and (5) reproducible Python scripts for OpenAlex identification, PRISMA deduplication/screening, figure generation, and non-parametric statistical auditing (Chi-square, Cram&eacute;r's V, Spearman, Mann-Kendall). Datasets licensed under CC-BY-4.0; scripts under MIT License.",
-      "tags": [
-        "PRISMA 2020",
-        "Adaptive filtering",
-        "Real-time signal denoising",
-        "Embedded instrumentation",
-        "Resource-constrained IoT",
-        "Photovoltaic systems",
-        "Power quality"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Replication Package: Lightweight Adaptive Filtering and Real-Time Signal Denoising for Resource-Constrained IoT and Embedded Instrumentation (PRISMA 2020, 2020–2026)",
-      "url": "https://zenodo.org/records/25875176"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "09762eb7641e8470fa6f4c0e",
-      "context_id": "aaa051878c8251b87d65444d",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "replication"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "zenodo",
-      "source_context_sha256": "ebb11428da89ed50c8536cb6a089ee5641553252150c8596a14e9c4b64bb6450",
-      "source_published": "2027-01-01",
-      "source_updated": "",
-      "summary": "Data, programs and coded passages of a preregistered study of 7,016 open access articles that use data from Twitter, Reddit or YouTube. The tables give the age of the data, the use of existing datasets and the statements on the loss of access after free access to Twitter ended in 2023. The protocol was registered before the main analysis (https://doi.org/10.5281/zenodo.25874284). The file README_replication.md describes each table and program. Full texts are not redistributed.",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Replication package: After the platform leaves, how research reorganises when a private infrastructure withdraws access to data",
-      "url": "https://zenodo.org/records/25875116"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "a5c74cc2005f8a168a1927ba",
-      "context_id": "78d857607d3b0ecbf32fb107",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.375,
-      "source": "zenodo",
-      "source_context_sha256": "dbb5856bd414373a57d03c3a83f1091974b3a95f88e50650bd10ebd9021d7e71",
-      "source_published": "2027-01-01",
-      "source_updated": "",
-      "summary": "Code, configuration and result tables (summary, rank stability, preprocessing tests) for the cross-network benchmark of six unsupervised anomaly detectors on four NetFlow-v3 datasets. Datasets are not redistributed.",
-      "tags": [],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Cross-network transfer benchmark for unsupervised intrusion detectors",
-      "url": "https://zenodo.org/records/25866418"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "a2119f1e06004a7144a890f2",
-      "context_id": "412469c6263bdd6853d066b8",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.375,
-      "source": "arxiv",
-      "source_context_sha256": "82b17479c82531cd8da2d393f972a8d775b73515c49eebba8de7980e704768fa",
-      "source_published": "2026-12-31T18:16:51Z",
-      "source_updated": "2026-12-31T18:16:51Z",
-      "summary": "AI evaluation shapes users', researchers', and policymakers' expectations of AI systems, yet the evaluation literature often overlooks evaluating AI systems' difficult-to-predict generalization. To address this, we introduce generalization surprise, a metric approximating how surprised people would be by an AI system's performance on a new problem, given reported evaluation results. Using a model of human expectations, we evaluate five families of AI systems on a new suite of 81 diverse benchmarks, GeneralBench, and demonstrate our metric's useful properties. First, generalization surprise can identify AI systems that generalize better than others, even if they appear indistinguishable based on standard benchmark scores. Second, our metric can penalize inflated performance that cannot generalize (e.g., reward hacking, overfitting to the test set). Third, generalization surprise provides a scalable approach to identifying surprising failure patterns. We create SurpriseBench, a collection of problems on which frontier AI systems score at most 22% and fail in ways not apparent from frontier evaluations. Fourth, our metric exposes gaps in frontier model cards and identifies improvements to reduce surprise. We hope these contributions advance the frontier of AI evaluation toward generalized AI systems that match human expectations.",
-      "tags": [
-        "cs.AI",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Fighting Goodhart's Law: Measuring Generalization Surprise in AI",
-      "url": "https://arxiv.org/abs/2612.51058v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "c8874567f8bed286519a9317",
-      "context_id": "0fd85c326aee69f08cf72f24",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.375,
-      "source": "arxiv",
-      "source_context_sha256": "71465ffadd9bb08be64839c1ea0eca71e564cde12fd9fca3e0a2853739ba1346",
-      "source_published": "2026-12-31T17:18:35Z",
-      "source_updated": "2026-12-31T17:18:35Z",
-      "summary": "Rotary position embedding (RoPE) rotates bands of query and key embeddings at frequencies spanning several orders of magnitude. In this work, we ask whether all bands in RoPE are always necessary. For each band and context distance, we analyze whether a model uses it to keep track of position or content, or does not use it at all. We find that for distant tokens, high- and mid-frequency bands can be omitted, and for near tokens, they mainly provide a static distance bias in attention. Building on these findings, we propose LoFaR (Low-Frequency Far-field RoPE), a position encoding that removes the disposable bands for distant tokens, calibrates attention with the sink tokens as a reference, and assumes a fixed distance for distant tokens. LoFaR can extend the context window of RoPE-based LLMs without any training, while reducing memory and compute. We evaluate our approach on six models with different training context lengths and architectures, including full-attention and hybrid models. Against seven training-free context-extension methods, LoFaR achieves the best average rank over seven long-context benchmarks for five of the six models. It achieves the highest multi-needle pass rate at the longest lengths for four models, and extends Llama-3-8B to 4M tokens on passkey retrieval, 512x its training window.",
-      "tags": [
-        "cs.CL",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "LoFaR: Understanding RoPE and Extending Models Far Beyond Their Training Length Efficiently",
-      "url": "https://arxiv.org/abs/2612.50938v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "025a48eecc4bc4f4f35b78c7",
-      "context_id": "0efddeac184f2d4128e45ec2",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.375,
-      "source": "zenodo",
-      "source_context_sha256": "362754d3a647b38f8343400ac9df493296cb6021537a3de7d0ae012188800c0b",
-      "source_published": "2027-01-01",
-      "source_updated": "",
-      "summary": "Ordinary and mirror particles can share light neutrinos. We ask whether a small difference between their Higgs vacuum values can generate the solar mass splitting. One of eight exchange symmetry cases requires this difference. At equal values the masses are $(\\mu,\\mu,0)$. The term that splits the pair vanishes at equality. For linear dependence, a smaller difference requires stronger Higgs couplings, enhancing invisible decays. Allowing arbitrary mixing of the two nearby Higgs bosons, we use the ATLAS 95\\% limit on invisible decays as a benchmark. The required relative difference is at least $1.9\\times10^{-13}$ for inverted ordering and $1.1\\times10^{-11}$ for normal ordering. This excludes the linear mechanism throughout the range $10^{-15}$ to $10^{-13}$ considered here. The other seven cases fit both orderings at equality.",
-      "tags": [
-        "mirror neutrinos",
-        "mirror matter",
-        "neutrino mass splittings",
-        "exchange symmetry",
-        "invisible Higgs boson decays"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Shared mirror neutrinos, exchange symmetries and an invisible Higgs decay bound",
-      "url": "https://zenodo.org/records/25860929"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "273ec279e0e9102a5f9ca7cc",
-      "context_id": "e37ae7687a44c31297e2fda2",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.3333,
-      "source": "arxiv",
-      "source_context_sha256": "0db99d471867f5ce9cf056d7c15d227baa49e837468fa18d6f8b8972f5079ffd",
-      "source_published": "2026-12-31T18:23:02Z",
-      "source_updated": "2026-12-31T18:23:02Z",
-      "summary": "Long-term memory systems have moved well beyond single-step retrieval, yet the retriever remains virtually the only reusable component, leaving strong mechanisms across systems unable to work together. We propose RED, a framework partitioning memory access by consumed inputs and output purpose into three independently designable, reusable units: Retrieve (R), Expand (E), and Decide (D). Changing the design unit requires evaluation to change in step: rather than relying mainly on question-answering (QA) accuracy, which entangles stages, we measure candidate-pool and final-delivery completeness on fixed upstream inputs alongside QA. With this distinction, redesigning HippoRAG 2 and SimpleMem through RED exposes attribution errors while surpassing both native systems in QA and cutting build-and-query API cost by over 92%. Across 18 single-pass cross-system combinations, R, E, and D main effects explain 88.8% of delivery variance, with ReFind-style expansion consistently beating deeper retrieval on multi-hop queries. Comparing pointwise rerankers, SetR-style prompting, and decision models inside D guides two systems: RED-Compose for multi-hop-heavy settings and RED-Direct when multi-hop queries are less common. Both surpass all three native baselines on the 469-question suite; on an expanded 997-question LoCoMo evaluation, RED-Compose leads all native baselines on both readers, cutting SimpleMem's frontier-reader cost by 56% overall and gaining +5.7-8.2 pp on all 280 multi-hop items. In designing memory access, the central question is no longer how to build a whole system from scratch, but how to design, advance, and compose R, E, and D.",
-      "tags": [
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access",
-      "url": "https://arxiv.org/abs/2612.51072v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "6557fa4b38e34455d205eaed",
-      "context_id": "d2e176b8cebd13755b0bfd4a",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.3333,
-      "source": "arxiv",
-      "source_context_sha256": "dad22bec468a1db0198dec84f47eb152d6938b0809072c31eaadb8aa9e7f8fc3",
-      "source_published": "2026-12-31T09:02:33Z",
-      "source_updated": "2026-12-31T09:02:33Z",
-      "summary": "Retrieval-Augmented Generation (RAG) enables reasoning language models to answer knowledge-intensive queries, but it also introduces an inference-cost attack surface in which a single injected passage induces excessively long chains of thought. Existing stealthy cost attacks optimize passages by decoding full responses during reward evaluation, coupling training time directly to output length. We investigate whether signals of extended reasoning can instead be read from prefill activations before decoding begins. From length-matched factual-contradiction and deliberative-style contrasts on an open-weight proxy model, we extract two nearly orthogonal Conflict-Induced Hesitation (CIH) directions. Positive steering along these directions expands response length on held-out reasoning queries, and their prefill projections correlate with clean-relative output-length shifts across five unseen frontier target models without length supervision. Our attack method, Hesitation-Aware RAG Poisoning (HARP), uses this prefill signal as a surrogate reward, accelerating reward scoring by 106.6x and full reinforcement learning by 5.69x while matching a decoded-reward baseline in cost amplification and answer accuracy. Our defense, CIH-Shield, applies the same frozen directions with benign-calibrated thresholds to screen retrieved contexts in 95 ms and isolate flagged passages. It reduces excess output cost by 23%-46% under overt cost and answer-poisoning attacks, and by 5.6%-10.4% under covert RL attacks.",
-      "tags": [
-        "cs.CL",
-        "cs.AI",
-        "cs.CR",
-        "cs.IR"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation",
-      "url": "https://arxiv.org/abs/2612.50090v1"
-    },
-    {
-      "base_direction_id": "formal_proof_verification",
-      "candidate_id": "39a307c6ebce4297affccf68",
-      "context_id": "9ee93671bf2cfb3475c5f035",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "formal_proof_verification::CONTROL",
-      "direction_title": "Formal proof / SAT / verification / counterexample [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.3333,
-      "source": "zenodo",
-      "source_context_sha256": "4beb5f348f62ead03fea6f4a66168586b09c9f8b27b514d964a0a60c09c8d833",
-      "source_published": "2027-01-01",
-      "source_updated": "",
-      "summary": "This record holds the preregistration of a two-arm, parallel-group randomized experiment conducted fully online in Singapore. The study compares 2 online sessions, each given once, for adults who report difficulties in managing their emotions. One session teaches skills for noticing and building positive emotions. The other session guides the factual logging of daily activities and routines. Over 3 years, 1,500 adults will be enrolled and randomized. They comprise 1,200 community adults aged 21 to 64 years and 300 National University of Singapore (NUS) students aged 18 to 64 years. Seven outcomes are assessed at baseline and at 1, 2, and 3 weeks after randomization. They are depressive symptoms, anxiety symptoms, transdiagnostic cognitive risk, mindfulness, positive affect, negative affect, and anhedonia. The preregistration follows the OSF Preregistration template. It states the hypotheses, design, sampling plan, variables, and analysis plan before data collection. The file is under embargo until data collection has ended, so that participants do not learn the hypotheses before they take part.",
-      "tags": [
-        "positive affect",
-        "single-session intervention",
-        "emotion dysregulation",
-        "depression",
-        "anxety",
-        "mindfulness",
-        "transdiagnostic cognitive risk",
-        "self-monitoring",
-        "coaching",
-        "digital mental health",
-        "randomized experiment",
-        "Singapore"
-      ],
-      "target_repository": "Hawkar-usls/Fast-CAT-SHAiTan",
-      "title": "Preregistration: A Single-Session Online Positive Affect Intervention for Emotion Dysregulation Within an Experimental Study",
-      "url": "https://zenodo.org/records/25866031"
     }
   ],
   "schema": "janus.beetle.repo_memory_batch.v1",
